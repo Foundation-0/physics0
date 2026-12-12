@@ -1,0 +1,6 @@
+{"capacity":2,"casimir":0,"energy":"-1","j":"0","n":1,"orbital":1,"oscillator":1,"shifts":["-2"]}
+{"capacity":8,"casimir":3,"energy":"-1/4","j":"1/2","n":2,"orbital":4,"oscillator":3,"shifts":["-1/4","-1/12"]}
+{"capacity":18,"casimir":8,"energy":"-1/9","j":"1","n":3,"orbital":9,"oscillator":6,"shifts":["-2/27","-2/81","-2/135"]}
+{"capacity":32,"casimir":15,"energy":"-1/16","j":"3/2","n":4,"orbital":16,"oscillator":10,"shifts":["-1/32","-1/96","-1/160","-1/224"]}
+{"capacity":50,"casimir":24,"energy":"-1/25","j":"2","n":5,"orbital":25,"oscillator":15,"shifts":["-2/125","-2/375","-2/625","-2/875","-2/1125"]}
+{"capacity":72,"casimir":35,"energy":"-1/36","j":"5/2","n":6,"orbital":36,"oscillator":21,"shifts":["-1/108","-1/324","-1/540","-1/756","-1/972","-1/1188"]}
