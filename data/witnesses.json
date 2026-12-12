@@ -1,0 +1,47 @@
+{
+  "binary32_mass_change_1024_steps": "51/8388608",
+  "burgers_speeds_L2_R0": {
+    "advective": "0",
+    "conservative": "1"
+  },
+  "expansion": {
+    "M1": "1/2",
+    "M2_squared": "7",
+    "entropy_ratio_power_5": "823543/4194304",
+    "gamma": "7/5",
+    "p2": "5/56",
+    "residuals": {
+      "lab energy": "0",
+      "lab momentum": "0",
+      "mass": "0",
+      "normal momentum": "0",
+      "tangential momentum": "0",
+      "total enthalpy": "0"
+    },
+    "rho2": "2/7",
+    "u2": "7/4"
+  },
+  "near_sonic": {
+    "M1": "33554433/33554432",
+    "binary32_M1_squared_minus_one": "0",
+    "pressure_ratio_minus_one": "469762055/6755399441055744"
+  },
+  "rejected_density_ratios": {
+    "2": [
+      "3",
+      "4"
+    ],
+    "4/3": [
+      "7",
+      "8"
+    ],
+    "5/3": [
+      "4",
+      "5"
+    ],
+    "7/5": [
+      "6",
+      "7"
+    ]
+  }
+}
