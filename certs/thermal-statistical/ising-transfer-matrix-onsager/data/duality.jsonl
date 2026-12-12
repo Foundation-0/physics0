@@ -1,0 +1,6 @@
+{"basis":["1","sqrt(2)"],"exp_2Kc":["1","1"],"residuals":{"conjugate":["0","0"],"exp_negative":["0","0"],"exp_positive":["0","0"],"fixed":["0","0"],"quadratic":["0","0"],"root":["0","0"],"sinh_double":["0","0"],"sinh_rational":["0","0"]},"sinh_2Kc":["1","0"],"v_c":["-1","1"]}
+{"exp_minus_2K_star":"9/41","sinh_2K":"369/800","sinh_2K_star":"800/369","v":"9/41","v_star":"16/25","x":"5/4"}
+{"exp_minus_2K_star":"7/25","sinh_2K":"175/288","sinh_2K_star":"288/175","v":"7/25","v_star":"9/16","x":"4/3"}
+{"exp_minus_2K_star":"5/13","sinh_2K":"65/72","sinh_2K_star":"72/65","v":"5/13","v_star":"4/9","x":"3/2"}
+{"exp_minus_2K_star":"3/5","sinh_2K":"15/8","sinh_2K_star":"8/15","v":"3/5","v_star":"1/4","x":"2"}
+{"exp_minus_2K_star":"4/5","sinh_2K":"40/9","sinh_2K_star":"9/40","v":"4/5","v_star":"1/9","x":"3"}
