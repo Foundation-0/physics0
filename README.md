@@ -18,7 +18,13 @@ it grows beyond that (code, certificates, verifiers, data), it gets its own repo
 | [wwssn-microseisms](https://github.com/Foundation-0/wwssn-microseisms) | Did ocean wave energy, recorded as seismic microseisms, change between 1962–78 and today? | Not started. |
 
 
+## Connections across Foundation0
+
+[Research note: geometry, recurrence and independent constraints](notes/convergences-20261112.md) connects this repository to the 12 November 2026 convergence study. It separates published evidence, model calculations and proposed tests.
+
 ## Where next
+
+[Galactic acceleration and cosmic expansion](acceleration-evolution.md) connects the gravity study's testable evolution model to model assumptions, known pair production, and falsification conditions. Status: reproducible predictions and published-summary audit; no new raw-data fit or fundamental theory.
 
 The [continued cross-repository tests](research/continuation-20261112/) link the AeST response, fixed-angle mechanics, KMOS calibration diagnostic and Witness Map correction, with their current evidence and remaining gates.
 
@@ -52,3 +58,7 @@ Text and data (this README, `AREAS.md` and `data/`):
 [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0) (CC BY 4.0).
 Project repositories carry the same pair of licences unless they say otherwise.
 
+
+## Research value assessment
+
+The [12 November assessment](research/value-assessment-20261112/) records the bounded next study, evidence and stopping gates.

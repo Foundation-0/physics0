@@ -1,0 +1,8 @@
+{"first_k":1,"labels":[6,0,4,2,6,2],"prefactor_squared":[96,5],"terms":[[-1,8],[1,12]],"value":[-1,[1,30]]}
+{"first_k":0,"labels":[4,2,4,-2,6,0],"prefactor_squared":[81,10],"terms":[[1,4],[-1,36]],"value":[1,[2,5]]}
+{"first_k":0,"labels":[5,1,4,0,5,1],"prefactor_squared":[72,35],"terms":[[1,8],[-1,2],[1,24]],"value":[-1,[8,35]]}
+{"first_k":0,"labels":[2,0,2,0,2,0],"prefactor_squared":[1,8],"terms":[[1,1],[-1,1]],"value":[0,[0,1]]}
+{"first_k":0,"labels":[4,0,2,0,4,0],"prefactor_squared":[2,3],"terms":[[1,2],[-1,2]],"value":[0,[0,1]]}
+{"first_k":0,"labels":[6,4,6,-4,4,0],"prefactor_squared":[1600,21],"terms":[[1,24],[-1,24]],"value":[0,[0,1]]}
+{"first_k":0,"labels":[3,1,6,2,7,3],"prefactor_squared":[2560,21],"terms":[[1,24],[-1,24]],"value":[0,[0,1]]}
+{"first_k":0,"labels":[9,5,15,5,16,10],"prefactor_squared":[119190926131200000,19],"terms":[[1,1045094400],[-1,104509440],[1,116121600]],"value":[0,[0,1]]}

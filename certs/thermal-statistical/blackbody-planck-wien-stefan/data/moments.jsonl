@@ -1,0 +1,15 @@
+{"factorial":1,"m":1,"moment":"1/6","zeta":"1/6"}
+{"factorial":2,"m":2,"moment":null,"zeta":null}
+{"factorial":6,"m":3,"moment":"1/15","zeta":"1/90"}
+{"factorial":24,"m":4,"moment":null,"zeta":null}
+{"factorial":120,"m":5,"moment":"8/63","zeta":"1/945"}
+{"factorial":720,"m":6,"moment":null,"zeta":null}
+{"factorial":5040,"m":7,"moment":"8/15","zeta":"1/9450"}
+{"factorial":40320,"m":8,"moment":null,"zeta":null}
+{"factorial":362880,"m":9,"moment":"128/33","zeta":"1/93555"}
+{"factorial":3628800,"m":10,"moment":null,"zeta":null}
+{"factorial":39916800,"m":11,"moment":"176896/4095","zeta":"691/638512875"}
+{"factorial":479001600,"m":12,"moment":null,"zeta":null}
+{"factorial":6227020800,"m":13,"moment":"2048/3","zeta":"2/18243225"}
+{"factorial":87178291200,"m":14,"moment":null,"zeta":null}
+{"factorial":1307674368000,"m":15,"moment":"3703808/255","zeta":"3617/325641566250"}
