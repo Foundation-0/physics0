@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1170 536" role="img">
+<title>Kepler energy error versus accumulated apsidal precession</title>
+<desc>Both axes are log base ten. Small errors are toward the lower left in each panel.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#233750;font-size:13px}.h{font-size:23px;font-weight:700}.t{font-size:17px;font-weight:650}.grid{stroke:#d9e2e9;stroke-width:1}.lab{font-size:12px;font-weight:650;paint-order:stroke;stroke:white;stroke-width:3px}circle:hover{stroke:#1c3548;stroke-width:3}</style>
+<rect width="1170" height="536" rx="12" fill="#f7fafb"/>
+<text x="42" y="39" class="h" text-anchor="start">Kepler  ·  10,000 periods</text>
+<text x="42" y="64" class="" text-anchor="start">Each point is a completed run within 15% of the time target. Both errors improve toward the lower left.</text>
+<text transform="translate(20 292) rotate(-90)" text-anchor="middle">Peak sampled relative energy error</text>
+<text x="77" y="103" class="t" text-anchor="start">e = 0.50</text>
+<text x="377" y="103" class="" text-anchor="end">140 ms</text>
+<rect x="77" y="122" width="300" height="300" fill="#fff"/>
+<path class="grid" d="M77.0 122v300"/>
+<text x="77.0" y="444" class="" text-anchor="middle">1e-4</text>
+<path class="grid" d="M119.85714285714286 122v300"/>
+<text x="119.85714285714286" y="444" class="" text-anchor="middle">1e-3</text>
+<path class="grid" d="M162.71428571428572 122v300"/>
+<text x="162.71428571428572" y="444" class="" text-anchor="middle">1e-2</text>
+<path class="grid" d="M205.57142857142858 122v300"/>
+<text x="205.57142857142858" y="444" class="" text-anchor="middle">1e-1</text>
+<path class="grid" d="M248.42857142857142 122v300"/>
+<text x="248.42857142857142" y="444" class="" text-anchor="middle">1e0</text>
+<path class="grid" d="M291.2857142857143 122v300"/>
+<text x="291.2857142857143" y="444" class="" text-anchor="middle">1e1</text>
+<path class="grid" d="M334.14285714285717 122v300"/>
+<text x="334.14285714285717" y="444" class="" text-anchor="middle">1e2</text>
+<path class="grid" d="M377.0 122v300"/>
+<text x="377.0" y="444" class="" text-anchor="middle">1e3</text>
+<path class="grid" d="M77 122h300"/>
+<text x="70" y="126" class="" text-anchor="end">1e0</text>
+<path class="grid" d="M77 182h300"/>
+<text x="70" y="186" class="" text-anchor="end">1e-2</text>
+<path class="grid" d="M77 242h300"/>
+<text x="70" y="246" class="" text-anchor="end">1e-4</text>
+<path class="grid" d="M77 302h300"/>
+<text x="70" y="306" class="" text-anchor="end">1e-6</text>
+<path class="grid" d="M77 362h300"/>
+<text x="70" y="366" class="" text-anchor="end">1e-8</text>
+<path class="grid" d="M77 422h300"/>
+<text x="70" y="426" class="" text-anchor="end">1e-10</text>
+<circle cx="95.94" cy="378.23" r="4.8" fill="#087c72" stroke="white"><title>BM11, 139.008 ms, energy 2.877e-09, precession 0.0002766 rad</title></circle>
+<text x="103.94" y="382.23" class="lab" text-anchor="start">BM11</text>
+<circle cx="101.64" cy="360.06" r="4.8" fill="#087c72" stroke="white"><title>BM6, 139.167 ms, energy 1.161e-08, precession 0.0003758 rad</title></circle>
+<text x="109.64" y="364.06" class="lab" text-anchor="start">BM6</text>
+<circle cx="134.63" cy="346.71" r="4.8" fill="#db582b" stroke="white"><title>Lift4, 138.922 ms, energy 3.233e-08, precession 0.002212 rad</title></circle>
+<text x="142.63" y="350.71" class="lab" text-anchor="start">Lift4</text>
+<circle cx="158.14" cy="331.71" r="4.8" fill="#28699e" stroke="white"><title>Y6, 142.263 ms, energy 1.023e-07, precession 0.007822 rad</title></circle>
+<text x="166.14" y="335.71" class="lab" text-anchor="start">Y6</text>
+<circle cx="158.62" cy="330.20" r="4.8" fill="#28699e" stroke="white"><title>Chin4, 141.291 ms, energy 1.148e-07, precession 0.008026 rad</title></circle>
+<path d="M158.62221463999603 330.2041603118218 L128.62221463999603 313.2041603118218" stroke="#28699e" fill="none"/>
+<text x="105.62" y="316.2" class="lab" text-anchor="start">Chin4</text>
+<circle cx="197.70" cy="303.59" r="4.8" fill="#db582b" stroke="white"><title>FG4, 152.630 ms, energy 8.849e-07, precession 0.06551 rad</title></circle>
+<text x="205.7" y="307.59" class="lab" text-anchor="start">FG4</text>
+<circle cx="179.39" cy="301.92" r="4.8" fill="#28699e" stroke="white"><title>PEFRL, 139.020 ms, energy 1.006e-06, precession 0.02449 rad</title></circle>
+<text x="127.39" y="305.92" class="lab" text-anchor="start">PEFRL</text>
+<circle cx="219.98" cy="282.27" r="4.8" fill="#28699e" stroke="white"><title>Y4, 136.268 ms, energy 4.545e-06, precession 0.2169 rad</title></circle>
+<text x="227.98" y="286.27" class="lab" text-anchor="start">Y4</text>
+<circle cx="216.75" cy="271.77" r="4.8" fill="#db582b" stroke="white"><title>FG6, 145.954 ms, energy 1.018e-05, precession 0.1823 rad</title></circle>
+<text x="224.75" y="259.77" class="lab" text-anchor="start">FG6</text>
+<circle cx="286.61" cy="237.59" r="4.8" fill="#28699e" stroke="white"><title>LF, 153.028 ms, energy 0.0001403, precession 7.777 rad</title></circle>
+<text x="294.61" y="241.59" class="lab" text-anchor="start">LF</text>
+<circle cx="155.21" cy="215.99" r="4.8" fill="#28699e" stroke="white"><title>RK4, 160.335 ms, energy 0.0007359, precession 0.006684 rad</title></circle>
+<text x="163.21" y="219.99" class="lab" text-anchor="start">RK4</text>
+<circle cx="339.47" cy="196.12" r="4.8" fill="#db582b" stroke="white"><title>FG8, 134.480 ms, energy 0.003383, precession 133.1 rad</title></circle>
+<text x="290.47" y="200.12" class="lab" text-anchor="start">FG8</text>
+<text x="452" y="103" class="t" text-anchor="start">e = 0.90</text>
+<text x="752" y="103" class="" text-anchor="end">1.5 s</text>
+<rect x="452" y="122" width="300" height="300" fill="#fff"/>
+<path class="grid" d="M452.0 122v300"/>
+<text x="452.0" y="444" class="" text-anchor="middle">1e-4</text>
+<path class="grid" d="M494.85714285714283 122v300"/>
+<text x="494.85714285714283" y="444" class="" text-anchor="middle">1e-3</text>
+<path class="grid" d="M537.7142857142857 122v300"/>
+<text x="537.7142857142857" y="444" class="" text-anchor="middle">1e-2</text>
+<path class="grid" d="M580.5714285714286 122v300"/>
+<text x="580.5714285714286" y="444" class="" text-anchor="middle">1e-1</text>
+<path class="grid" d="M623.4285714285714 122v300"/>
+<text x="623.4285714285714" y="444" class="" text-anchor="middle">1e0</text>
+<path class="grid" d="M666.2857142857142 122v300"/>
+<text x="666.2857142857142" y="444" class="" text-anchor="middle">1e1</text>
+<path class="grid" d="M709.1428571428571 122v300"/>
+<text x="709.1428571428571" y="444" class="" text-anchor="middle">1e2</text>
+<path class="grid" d="M752.0 122v300"/>
+<text x="752.0" y="444" class="" text-anchor="middle">1e3</text>
+<path class="grid" d="M452 122h300"/>
+<text x="445" y="126" class="" text-anchor="end">1e0</text>
+<path class="grid" d="M452 182h300"/>
+<text x="445" y="186" class="" text-anchor="end">1e-2</text>
+<path class="grid" d="M452 242h300"/>
+<text x="445" y="246" class="" text-anchor="end">1e-4</text>
+<path class="grid" d="M452 302h300"/>
+<text x="445" y="306" class="" text-anchor="end">1e-6</text>
+<path class="grid" d="M452 362h300"/>
+<text x="445" y="366" class="" text-anchor="end">1e-8</text>
+<path class="grid" d="M452 422h300"/>
+<text x="445" y="426" class="" text-anchor="end">1e-10</text>
+<circle cx="479.76" cy="340.29" r="4.8" fill="#087c72" stroke="white"><title>BM11, 1445.049 ms, energy 5.293e-08, precession 0.0004445 rad</title></circle>
+<text x="487.76" y="344.29" class="lab" text-anchor="start">BM11</text>
+<circle cx="498.52" cy="323.57" r="4.8" fill="#db582b" stroke="white"><title>Lift4, 1348.344 ms, energy 1.911e-07, precession 0.001218 rad</title></circle>
+<text x="506.52" y="327.57" class="lab" text-anchor="start">Lift4</text>
+<circle cx="474.85" cy="319.74" r="4.8" fill="#087c72" stroke="white"><title>BM6, 1491.590 ms, energy 2.563e-07, precession 0.0003413 rad</title></circle>
+<text x="482.85" y="310.74" class="lab" text-anchor="start">BM6</text>
+<circle cx="539.20" cy="298.78" r="4.8" fill="#28699e" stroke="white"><title>Y6, 1505.916 ms, energy 1.281e-06, precession 0.01083 rad</title></circle>
+<text x="547.2" y="302.78" class="lab" text-anchor="start">Y6</text>
+<circle cx="530.04" cy="297.67" r="4.8" fill="#28699e" stroke="white"><title>Chin4, 1423.876 ms, energy 1.394e-06, precession 0.00662 rad</title></circle>
+<path d="M530.0380235099042 297.6747550734818 L547.0380235099042 322.6747550734818" stroke="#28699e" fill="none"/>
+<text x="547.04" y="325.67" class="lab" text-anchor="start">Chin4</text>
+<circle cx="564.22" cy="276.51" r="4.8" fill="#db582b" stroke="white"><title>FG4, 1543.137 ms, energy 7.073e-06, precession 0.04153 rad</title></circle>
+<text x="515.22" y="277.51" class="lab" text-anchor="start">FG4</text>
+<circle cx="553.85" cy="266.43" r="4.8" fill="#28699e" stroke="white"><title>PEFRL, 1501.756 ms, energy 1.533e-05, precession 0.0238 rad</title></circle>
+<text x="592.85" y="273.43" class="lab" text-anchor="start">PEFRL</text>
+<circle cx="580.97" cy="263.00" r="4.8" fill="#28699e" stroke="white"><title>Y4, 1530.617 ms, energy 1.996e-05, precession 0.1021 rad</title></circle>
+<path d="M580.9668831616357 262.99631716461454 L590.9668831616357 244.99631716461454" stroke="#28699e" fill="none"/>
+<text x="590.97" y="248.0" class="lab" text-anchor="start">Y4</text>
+<circle cx="533.93" cy="253.99" r="4.8" fill="#db582b" stroke="white"><title>FG6, 1364.298 ms, energy 3.985e-05, precession 0.008159 rad</title></circle>
+<path d="M533.9269028376453 253.98730206068015 L521.9269028376453 237.98730206068015" stroke="#db582b" fill="none"/>
+<text x="498.93" y="240.99" class="lab" text-anchor="start">FG6</text>
+<circle cx="532.49" cy="183.03" r="4.8" fill="#28699e" stroke="white"><title>RK4, 1526.661 ms, energy 0.009242, precession 0.007554 rad</title></circle>
+<text x="540.49" y="187.03" class="lab" text-anchor="start">RK4</text>
+<text x="827" y="103" class="t" text-anchor="start">e = 0.99</text>
+<text x="1127" y="103" class="" text-anchor="end">28 s</text>
+<rect x="827" y="122" width="300" height="300" fill="#fff"/>
+<path class="grid" d="M827.0 122v300"/>
+<text x="827.0" y="444" class="" text-anchor="middle">1e-4</text>
+<path class="grid" d="M869.8571428571429 122v300"/>
+<text x="869.8571428571429" y="444" class="" text-anchor="middle">1e-3</text>
+<path class="grid" d="M912.7142857142857 122v300"/>
+<text x="912.7142857142857" y="444" class="" text-anchor="middle">1e-2</text>
+<path class="grid" d="M955.5714285714286 122v300"/>
+<text x="955.5714285714286" y="444" class="" text-anchor="middle">1e-1</text>
+<path class="grid" d="M998.4285714285714 122v300"/>
+<text x="998.4285714285714" y="444" class="" text-anchor="middle">1e0</text>
+<path class="grid" d="M1041.2857142857142 122v300"/>
+<text x="1041.2857142857142" y="444" class="" text-anchor="middle">1e1</text>
+<path class="grid" d="M1084.142857142857 122v300"/>
+<text x="1084.142857142857" y="444" class="" text-anchor="middle">1e2</text>
+<path class="grid" d="M1127.0 122v300"/>
+<text x="1127.0" y="444" class="" text-anchor="middle">1e3</text>
+<path class="grid" d="M827 122h300"/>
+<text x="820" y="126" class="" text-anchor="end">1e0</text>
+<path class="grid" d="M827 182h300"/>
+<text x="820" y="186" class="" text-anchor="end">1e-2</text>
+<path class="grid" d="M827 242h300"/>
+<text x="820" y="246" class="" text-anchor="end">1e-4</text>
+<path class="grid" d="M827 302h300"/>
+<text x="820" y="306" class="" text-anchor="end">1e-6</text>
+<path class="grid" d="M827 362h300"/>
+<text x="820" y="366" class="" text-anchor="end">1e-8</text>
+<path class="grid" d="M827 422h300"/>
+<text x="820" y="426" class="" text-anchor="end">1e-10</text>
+<circle cx="922.78" cy="265.76" r="4.8" fill="#087c72" stroke="white"><title>BM6, 28383.799 ms, energy 1.614e-05, precession 0.01717 rad</title></circle>
+<text x="930.78" y="269.76" class="lab" text-anchor="start">BM6</text>
+<circle cx="922.35" cy="255.98" r="4.8" fill="#db582b" stroke="white"><title>FG4, 28339.838 ms, energy 3.421e-05, precession 0.01678 rad</title></circle>
+<text x="884.35" y="266.98" class="lab" text-anchor="start">FG4</text>
+<circle cx="946.78" cy="235.64" r="4.8" fill="#28699e" stroke="white"><title>Chin4, 28133.073 ms, energy 0.0001629, precession 0.06235 rad</title></circle>
+<path d="M946.7794408911136 235.6414474392523 L931.7794408911136 219.6414474392523" stroke="#28699e" fill="none"/>
+<text x="908.78" y="222.64" class="lab" text-anchor="start">Chin4</text>
+<circle cx="960.81" cy="234.61" r="4.8" fill="#28699e" stroke="white"><title>Y6, 29352.286 ms, energy 0.0001764, precession 0.1325 rad</title></circle>
+<text x="967.81" y="237.61" class="lab" text-anchor="start">Y6</text>
+<circle cx="893.34" cy="232.89" r="4.8" fill="#db582b" stroke="white"><title>FG6, 27946.566 ms, energy 0.0002013, precession 0.003532 rad</title></circle>
+<text x="857.34" y="235.89" class="lab" text-anchor="start">FG6</text>
+<circle cx="960.81" cy="211.15" r="4.8" fill="#28699e" stroke="white"><title>PEFRL, 28499.713 ms, energy 0.001067, precession 0.1325 rad</title></circle>
+<path d="M960.8088677733971 211.1506101735813 L970.8088677733971 224.1506101735813" stroke="#28699e" fill="none"/>
+<text x="970.81" y="227.15" class="lab" text-anchor="start">PEFRL</text>
+<circle cx="920.05" cy="204.03" r="4.8" fill="#087c72" stroke="white"><title>BM11, 28588.329 ms, energy 0.001843, precession 0.01483 rad</title></circle>
+<text x="872.05" y="206.03" class="lab" text-anchor="start">BM11</text>
+<circle cx="995.70" cy="203.81" r="4.8" fill="#28699e" stroke="white"><title>Y4, 26819.118 ms, energy 0.001875, precession 0.8636 rad</title></circle>
+<text x="1005.7" y="207.81" class="lab" text-anchor="start">Y4</text>
+<circle cx="1040.72" cy="175.87" r="4.8" fill="#28699e" stroke="white"><title>LF, 27941.016 ms, energy 0.01601, precession 9.701 rad</title></circle>
+<text x="1048.72" y="179.87" class="lab" text-anchor="start">LF</text>
+<text x="585" y="474" class="t" text-anchor="middle">Absolute accumulated Runge–Lenz precession (radians)</text>
+<circle cx="255" cy="507" r="5" fill="#28699e"/>
+<text x="268" y="512" class="" text-anchor="start">Other baselines</text>
+<circle cx="485" cy="507" r="5" fill="#db582b"/>
+<text x="498" y="512" class="" text-anchor="start">Processed force gradients</text>
+<circle cx="800" cy="507" r="5" fill="#087c72"/>
+<text x="813" y="512" class="" text-anchor="start">Blanes–Moan SRKN</text>
+</svg>
