@@ -1,0 +1,5 @@
+name = "ManyBodyContinuumBounds"
+defaultTargets = ["ManyBodyContinuumBounds"]
+
+[[lean_lib]]
+name = "ManyBodyContinuumBounds"

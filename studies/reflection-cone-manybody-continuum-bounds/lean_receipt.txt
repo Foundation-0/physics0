@@ -1,0 +1,31 @@
+Lean 4.37.1 (leanprover/lean4:v4.37.1), import Init only.
+Independent re-verification run 2026-12-29 (this receipt supersedes the prior count).
+
+Guarded command (host resource guard, lean pool, min 10 GiB, timeout 900 s):
+  lake build && lake env leanchecker --fresh ManyBodyContinuumBounds
+
+Result:
+  lake build: rc=0 (Build completed successfully, 5 jobs)
+  lake env leanchecker --fresh ManyBodyContinuumBounds: rc=0
+  (the lean pool was contended by other sessions; the guarded run succeeded on retry attempt 22
+  after earlier attempts were refused for a competing Lean process, a full pool, or low RAM)
+
+Forbidden tokens in ManyBodyContinuumBounds.lean: 0
+  (no sorry, admit, axiom, native_decide, unsafe)
+Imports: Init only (line 1)
+
+Theorem count: 31
+  (the prior receipt stated 29; that undercounted by missing the two @[simp] theorems
+  total_nil and total_cons. The exact count is 31.)
+
+Axiom print (#print axioms for each of the 31 theorems):
+  every theorem depends on exactly: [propext, Classical.choice, Quot.sound]
+  total_nil, total_cons, sq_nonneg, total_nonneg, total_le, total_congr, total_zero,
+  total_add, total_mul, total_swap, gram_quad, psd_tile_lower, tile_average, cone_pairing,
+  cone_lower, pow_nonneg', superadditive_pow, transfer_power, isotropic_max, profile_split,
+  sixth_order_profile, sixth_order_entropy, sixth_order_budget, sextic_constant_sharp,
+  multi_charge_slice, charged_area, equality_constraint, equality_positive,
+  coherent_charge_fails, dilaton_charge, improved_rows
+
+File SHA-256:
+  144fa4d5394d9a7054744db0a000aa395297571d914181b4dcf6b4c6da4bcbb6  ManyBodyContinuumBounds.lean
