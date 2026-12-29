@@ -1,0 +1,5 @@
+name = "manybody-thermodynamic-exact-sdp-brackets"
+defaultTargets = ["ManyBodyRdmCert"]
+
+[[lean_lib]]
+name = "ManyBodyRdmCert"
