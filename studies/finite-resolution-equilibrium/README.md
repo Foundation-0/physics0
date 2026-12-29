@@ -19,6 +19,12 @@ With block-mass map `pi`, even lift `s` and `Phi_macro = pi Phi s`, the commutat
 
 Equilibrium alone does not give a time arrow, conservative oscillatory transport or quantised winding. Each needs one extra input: a special initial state or repeated forgetting, a skew operator `L`, or an integrality condition on the phase.
 
+## Pure-Init Lean 4.36.0 formalization
+
+The compiled package `EntropicMadelung` in Foundation-0/continuum#103 (`studies/entropic-madelung-equilibrium/analysis/lean4/`) formalizes the finite-state side of this study using only `Init`.
+
+`FiniteResolutionEquilibrium.lean` has 48 theorems: 35 `[]`, 2 `[propext]` and 11 with the three standard axioms. It proves the Mori-Zwanzig identity, the defect telescope, Bregman-Pythagoras, the coarse-graining gap, and the time-reversal, gradient-flow, GENERIC and winding obstructions. The package is self-verified and awaiting independent cross-family audit.
+
 ## Verification
 
 `verify_finite_resolution_equilibrium.py` reports `42/42` checks passed with SymPy 1.14.0 and exact `Fraction` arithmetic. It passes `-I -B`, `-I -O -B`, and `-I -B -W error` with byte-identical stdout, with zero floating point and zero bare asserts. `sha256sum -c SHA256SUMS` passes.
