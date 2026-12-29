@@ -1,0 +1,67 @@
+{
+  "AKLT": {
+    "pair_eigenvalue": "1/2",
+    "thresholds": {
+      "chain": "1/2",
+      "honeycomb": "3/4",
+      "square": "5/6"
+    },
+    "vector": [
+      1,
+      -2,
+      1
+    ]
+  },
+  "honeycomb_star": {
+    "coefficients": [
+      -2,
+      3,
+      -3
+    ],
+    "form": "-1/6",
+    "threshold": "1/2",
+    "z": 3
+  },
+  "square_AKLT_star": {
+    "coefficients": [
+      -2,
+      5,
+      -8
+    ],
+    "form": "-27/196",
+    "threshold": "1/2",
+    "z": 4
+  },
+  "square_qubit": {
+    "b": 4,
+    "scaled_form": -312,
+    "threshold": "5/6",
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      0
+    ]
+  },
+  "square_star": {
+    "b": 1,
+    "orbit": [
+      0,
+      25,
+      0,
+      -1,
+      0,
+      17,
+      5,
+      0,
+      0,
+      0
+    ],
+    "scaled_form": -24,
+    "threshold": "1/2"
+  }
+}

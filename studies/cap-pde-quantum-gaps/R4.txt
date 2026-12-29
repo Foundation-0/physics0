@@ -1,0 +1,45 @@
+Python AST audit, 12 files, zero bare asserts, zero float literals or constructors
+Lean source scan, import Init only, compiled v4.37.1 + leanchecker --fresh RC=0
+CUDA_VISIBLE_DEVICES=""
+
+python3 -I -B verify_cap_pde_exact.py --mutations
+KS/SH/Lorenz negative tests rejected 2606 mutations
+Matched SH rejected 99 mutations
+NS rejected 8049 mutations
+PASS PDE and SOS, 148 exact quantities
+stdout sha256 a3f73805bdf3ace9dd831f9df69ac4c3101c42cb39f1db55f2d45cac18ba252d
+
+python3 -I -O -B verify_cap_pde_exact.py --mutations
+KS/SH/Lorenz negative tests rejected 2606 mutations
+Matched SH rejected 99 mutations
+NS rejected 8049 mutations
+PASS PDE and SOS, 148 exact quantities
+stdout sha256 a3f73805bdf3ace9dd831f9df69ac4c3101c42cb39f1db55f2d45cac18ba252d
+
+python3 -I -B -W error verify_cap_pde_exact.py --mutations
+KS/SH/Lorenz negative tests rejected 2606 mutations
+Matched SH rejected 99 mutations
+NS rejected 8049 mutations
+PASS PDE and SOS, 148 exact quantities
+stdout sha256 a3f73805bdf3ace9dd831f9df69ac4c3101c42cb39f1db55f2d45cac18ba252d
+
+python3 -I -B verify_quantum_bounds_exact.py --mutations
+energy mutations rejected: 29066
+gap mutations rejected: 2242
+PASS energy and gaps, 66 exact quantities
+stdout sha256 3376278bcddb7bd0cb53e593b1df20d3b7f131b19d0b5083dc88f5fed7e9baa1
+
+python3 -I -O -B verify_quantum_bounds_exact.py --mutations
+energy mutations rejected: 29066
+gap mutations rejected: 2242
+PASS energy and gaps, 66 exact quantities
+stdout sha256 3376278bcddb7bd0cb53e593b1df20d3b7f131b19d0b5083dc88f5fed7e9baa1
+
+python3 -I -B -W error verify_quantum_bounds_exact.py --mutations
+energy mutations rejected: 29066
+gap mutations rejected: 2242
+PASS energy and gaps, 66 exact quantities
+stdout sha256 3376278bcddb7bd0cb53e593b1df20d3b7f131b19d0b5083dc88f5fed7e9baa1
+
+PASS identical stdout and diagnostics within each verifier
+results/summary.csv sha256 9dbe3dfb47df1e3b2594aa095e07860abd6036171f5214682d6fabb7a4a0f56f
