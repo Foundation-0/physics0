@@ -1,14 +1,18 @@
 # Finite-resolution equilibrium: exact identities and obstructions
 
-Draft study for collaboration alongside Foundation-0/continuum#101, #102 and #103. Every identity below is checked in exact rational or symbolic arithmetic. The results are classical facts applied to a common finite-resolution setting; no priority is claimed.
+Draft study for collaboration alongside the Foundation-0/continuum entropic Madelung program. Every identity below is checked in exact rational or symbolic arithmetic. The results are classical facts applied to a common finite-resolution setting; no priority is claimed.
 
 ## 1. Entropy at finite resolution
 
 Let `X` be a finite set, `Phi` a permutation, `Pi` the average over blocks of a partition, and `H(mu) = -sum mu ln mu` with natural logarithms.
 
-**Theorem 1.1.** `H(Phi mu) = H(mu)` and `H(Pi mu) - H(mu) = D(Phi mu || Pi mu) >= 0`, with equality exactly when `Phi mu = Pi mu`.
+**Theorem 1.1.** `H(Phi mu) = H(mu)` and `H(Pi mu) - H(mu) = D(mu || Pi mu) >= 0`, with equality exactly when `mu = Pi mu`. When `Phi` is measure preserving, composing the deterministic step gives the companion form `H(Pi Phi mu) - H(mu) = D(Phi mu || Pi Phi mu)`.
 
 *Proof.* A permutation reorders the sum. Since `ln Pi mu` is constant on each block and `Pi mu` has the same block masses as `mu`, `sum Pi mu ln Pi mu = sum mu ln Pi mu`. The same argument holds for an invertible measure-preserving map on a probability space with `Pi = E[.|G]`.
+
+*Peer correction.* Foundation-0/continuum#104 caught the typo that previously put `D(Phi mu || Pi mu)` in Theorem 1.1 and equality at `Phi mu = Pi mu`.
+
+*Planned refinement.* The same study gives a sharper join-partition one-step bound. With `Pi_vee` the block average over the join partition `P vee Phi^{-1}P` (cells `B_i cap Phi^{-1}B_j`), `R mu = pi Phi (Pi_vee mu - Pi mu)` and `||R mu||_1 <= sqrt(2 D(Pi_vee mu || Pi mu))`, using `D(mu || Pi mu) = D(mu || Pi_vee mu) + D(Pi_vee mu || Pi mu)`. Adding this to the compiled Lean formalization is planned next work.
 
 For a point mass, `H = 0` at all times and resolved entropy is `ln|block|`; all of it is resolution. The entropy of the block law itself can only fall (`ln 4` to `ln 2` for four equal states in two blocks), so the first reading is required.
 
@@ -59,7 +63,9 @@ A strict arrow needs one extra input. Repeated averaging, `mu_{t+1} = Pi Phi mu_
 
 For (1), integrating `S_dot` around a periodic orbit forces `M^{1/2} grad S = 0` throughout. For (2), `M = K K^T` gives `K K^T Hess S` and `K^T Hess S K` the same characteristic polynomial, and the second is symmetric. With indefinite `M = diag(1,-1)` and `S = x p`, the harmonic oscillator *is* `M grad S`, so positivity and not symmetry is what blocks oscillation.
 
-**GENERIC.** Let `x_dot = L grad E + M grad S` with `L` skew, `M` positive semidefinite, `L grad S = 0` and `M grad E = 0`. Then `E_dot = 0` and `S_dot >= 0`. A maximum of `S` at fixed `E` with `grad S = b grad E` and `b` nonzero is a rest point. The converse information is missing: equilibrium does not determine `L`, as the driven ring shows with the same uniform state stationary at current `0` or `1/9`.
+**GENERIC.** Let `x_dot = L grad E + M grad S` with `L` skew, `M` positive semidefinite, `L grad S = 0` and `M grad E = 0`. Then `E_dot = 0` and `S_dot >= 0`. A maximum of `S` at fixed `E` with `grad S = b grad E` and `b` nonzero is a rest point.
+
+The converse information is missing: equilibrium does not determine `L`, as the driven ring shows with the same uniform state stationary at current `0` or `1/9`. Each of the three directed edges carries current `1/9` (`2/9` forward minus `1/9` backward), so the sum over all three edges is `3 * (1/9) = 1/3`, matching the total reported in Foundation-0/continuum#103.
 
 Relaxation, diffusion and friction come from `M`. Inertia, oscillation and magnetic forces need `L`. A stationary action gives conservative motion, but stationarity need not be minimality: for the oscillator on `[0,T]`, the second variation on `sin(pi t/T)` is `(T/2)[(pi/T)^2 - w^2]`, negative once `T > pi/w`.
 
