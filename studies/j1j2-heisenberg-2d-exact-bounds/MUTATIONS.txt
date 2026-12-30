@@ -1,0 +1,52 @@
+REJECT small torus | lattice sizes
+REJECT wrong cut | lattice sizes
+REJECT horizontal drift | translated bond sum
+REJECT vertical drift | translated bond sum
+REJECT diagonal drift | translated bond sum
+REJECT missing diagonal | plaquette size
+REJECT change precision | format
+REJECT drop ring | basis reconstruction
+REJECT wrong ring sign | basis reconstruction
+REJECT duplicate pair | basis reconstruction
+REJECT omit sector | basis reconstruction
+REJECT basis fingerprint | basis reconstruction
+REJECT drop D4 record | local block coverage
+REJECT wrong D4 parity | D4 basis labels
+REJECT local orbit 0 | translation sums
+REJECT local orbit 4 | translation sums
+REJECT local orbit 8 | translation sums
+REJECT local orbit 14 | translation sums
+REJECT local bound +1 | local energy shift
+REJECT claim +1 at [0, 1] | claimed bounds
+REJECT claim +1 at [2, 5] | claimed bounds
+REJECT claim +1 at [1, 2] | claimed bounds
+REJECT claim +1 at [3, 5] | claimed bounds
+REJECT alter slope 0 | chord coefficients
+REJECT alter slope 1 | chord coefficients
+REJECT alter slope 2 | chord coefficients
+REJECT drop half | block coverage
+REJECT energy +1 half | targets
+REJECT size half | block dimensions
+REJECT drop square | block coverage
+REJECT energy +1 square | targets
+REJECT size square | block dimensions
+REJECT drop left | block coverage
+REJECT energy +1 left | targets
+REJECT size left | block dimensions
+REJECT rehashed sign | nonpositive pivot
+REJECT rehashed zero | nonpositive pivot
+REJECT rehashed off diagonal | exact Gram identity
+REJECT rehashed pivot increment | exact Gram identity
+REJECT rehashed trace overrun | Gram trace
+REJECT truncated block | triangle byte count
+REJECT trailing block | triangle byte count
+REJECT factor digest | factor digest
+REJECT corrupt meta.json hash | certificate manifest
+REJECT noninteger JSON | non-integer JSON number
+REJECT boolean JSON | integer or text required
+REJECT duplicate JSON | duplicate key
+REJECT nonorthogonal basis | basis orthogonality
+REJECT handoff negative root | handoff pivot
+REJECT handoff LDL entry | handoff LDL
+REJECT negative DD slack | local Cholesky residual
+PASS 51 of 51 rejected

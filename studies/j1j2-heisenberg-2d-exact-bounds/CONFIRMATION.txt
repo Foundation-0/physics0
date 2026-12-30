@@ -1,0 +1,36 @@
+CONFIRMATION RUN OF THE SHIPPED PUBLIC COPY
+Date: 2026-12-30 (UTC). CPU-only, CUDA_VISIBLE_DEVICES="", zero GPU, zero Lean builds.
+
+Scope of this record. R4.txt records the three-mode replay of the original source run
+(stdout SHA-256 9dc8133d5cce9b60319f3daf629f86de63151ab06d522371d6b3222bbf6ba1bb).
+The shipped public copy differs from those sources only in identifier strings: the
+data-format label in certificate/meta.json and verify_j1j2_exact.py (now "J1J2-SOS-1"),
+the verifier docstring, and the printed banner line. certificate/CERTIFICATE_SHA256SUMS
+was regenerated to match the shipped meta.json. All 325 binary factor files are
+byte-identical to the source run; only the meta.json line of the manifest changed
+(source meta.json SHA-256 186f0096a15288ca0554ae816ef9c1381ee4de00a0820dcbcc3fa4aa819f107f,
+shipped meta.json SHA-256 0851b6b2a4e214648cf7aff69ba1b32d6e3f55389f653a89b15013ba2901db11).
+
+Full verifier, shipped copy, single run:
+  command: python3 -I -B verify_j1j2_exact.py
+  exit code: 0
+  stderr: 0 bytes
+  stdout SHA-256: 8ff552974cecd38103b8e375ec101f3efeaf23da65575b4eaeaf40f86db136dc
+  result: PASS, with all four certified bounds and all three envelope chords printed:
+    g 0   e >= -678873/1000000
+    g 2/5 e >= -2119/4000
+    g 1/2 e >= -100763/200000
+    g 3/5 e >= -264036586999/500000000000
+  Per-point receipts match the source report exactly: minimum roots 3150330875 (g=0),
+  3316926369 (g=2/5), 3339738590 (g=1/2); Frobenius numerators 77513189509522048169,
+  54825036998622332247, 58741922083223833499 over 1511157274518286468382720; D4 cluster
+  minimum root 9442897412337 and minimum DD margin 73699391223366985579; 32420 pivots
+  per reflection-positive point and 9670 D4 pivots.
+
+Compact handoff, shipped copy, three modes:
+  python3 -I -B verify_handoff.py          rc 0
+  python3 -I -O -B verify_handoff.py       rc 0
+  python3 -I -B -W error verify_handoff.py rc 0
+  byte-identical stdout SHA-256 638ffc272a309a1b9a0e2ae6ce2624c891447a91476b97db7ccd09bbfdafdfda
+  (identical to the handoff record in R4.txt; the handoff files were not modified)
+  result: PASS  g=1/2  e >= -63/100  L >= 4, 256 positive integer pivots
