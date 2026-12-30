@@ -1,0 +1,14 @@
+RUN python3 -I -B verify_handoff.py
+rc 0 stdout 147 sha256 a0c80c4480537f94b36fc98d660cd6b76ed4779e7fe22620f9feaeb51773a537 stderr 0 wall_ms 114 sampled_tree_RSS_KiB 236
+RUN python3 -I -O -B verify_handoff.py
+rc 0 stdout 147 sha256 a0c80c4480537f94b36fc98d660cd6b76ed4779e7fe22620f9feaeb51773a537 stderr 0 wall_ms 114 sampled_tree_RSS_KiB 312
+RUN python3 -I -B -W error verify_handoff.py
+rc 0 stdout 147 sha256 a0c80c4480537f94b36fc98d660cd6b76ed4779e7fe22620f9feaeb51773a537 stderr 0 wall_ms 114 sampled_tree_RSS_KiB 268
+handoff byte-identical PASS
+RUN python3 -I -B verify_triangular_exact.py
+rc 0 stdout 1076 sha256 b4eeb74288de8613d06e27bb0c51aec650d56b1fabd5bcec91f22418cc656b52 stderr 0 wall_ms 93465 sampled_tree_RSS_KiB 871068
+RUN python3 -I -O -B verify_triangular_exact.py
+rc 0 stdout 1076 sha256 b4eeb74288de8613d06e27bb0c51aec650d56b1fabd5bcec91f22418cc656b52 stderr 0 wall_ms 84345 sampled_tree_RSS_KiB 866848
+RUN python3 -I -B -W error verify_triangular_exact.py
+rc 0 stdout 1076 sha256 b4eeb74288de8613d06e27bb0c51aec650d56b1fabd5bcec91f22418cc656b52 stderr 0
+exact byte-identical PASS (3/3)
