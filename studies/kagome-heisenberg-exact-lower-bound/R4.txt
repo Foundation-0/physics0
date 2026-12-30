@@ -1,0 +1,36 @@
+verifier sha256 f67cc86dbac09db592493489b05fa3eac50f6893482cdb08ae2e59eb931fc99f  asserts 0  float-literals 0  float-calls 0
+
+part --main (14-site cluster certificate)
+
+  python3 -I -B          rc=0 stderr=0B stdout-sha256=30ddfa609d896d79d3d05c471f12bcb95279d991a166fe39efbd0e10b14a8f4c (294 s)
+  python3 -I -O -B       rc=0 stderr=0B stdout-sha256=30ddfa609d896d79d3d05c471f12bcb95279d991a166fe39efbd0e10b14a8f4c (422 s)
+  python3 -I -B -W error rc=0 stderr=0B stdout-sha256=30ddfa609d896d79d3d05c471f12bcb95279d991a166fe39efbd0e10b14a8f4c (469 s)
+
+  parity OK (3 of 3 modes passed, 1 distinct output)
+
+key stdout lines, --main:
+
+  cert_main14.json.gz sha256 9c822b7d64c532bb2a153021f382bd834b834e6be4deff552143e79a5df88d16
+  spins 14 bonds 21 overlap identities 10 sizes [12, 12, 5, 5, 9, 9, 9, 9, 7, 7] beta 12101/584
+  strictly positive pivots 6864
+  CERTIFIED e0 >= -447865601/1000000000 = -0.447865601  (exponent error charge < 2^-64)
+  PASS
+
+part --star (12-site star certificate, plus 8 adversarial mutations)
+
+  python3 -I -B          rc=0 stderr=0B stdout-sha256=3d905c9de2492694404d6addb3ef0a587900fda0fd5cb5fad507a9bcc2a60cd7 (60 s)
+  python3 -I -O -B       rc=0 stderr=0B stdout-sha256=3d905c9de2492694404d6addb3ef0a587900fda0fd5cb5fad507a9bcc2a60cd7 (56 s)
+  python3 -I -B -W error rc=0 stderr=0B stdout-sha256=3d905c9de2492694404d6addb3ef0a587900fda0fd5cb5fad507a9bcc2a60cd7 (55 s)
+
+  parity OK (3 of 3 modes passed, 1 distinct output)
+
+key stdout lines, --star:
+
+  cert_star12.json.gz sha256 fb401aafd61c0b467c6dfc97f23cb996b8f5e732b9203bf9ad985355e6f92b62
+  spins 12 bonds 18 overlap identities 4 sizes [12, 12, 5, 5] beta 685/39
+  strictly positive pivots 1848
+  CERTIFIED e0 >= -451638801/1000000000 = -0.451638801  (exponent error charge < 2^-68)
+  mutations rejected 8 of 8
+  PASS
+
+ALL OK

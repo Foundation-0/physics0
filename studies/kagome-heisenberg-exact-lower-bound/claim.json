@@ -1,0 +1,23 @@
+{
+  "certificates": [
+    {"file": "cert_main14.json.gz", "claim": [-447865601, 1000000000]},
+    {"file": "cert_star12.json.gz", "claim": [-451638801, 1000000000]}
+  ],
+  "lean_theorem": {
+    "file": "lean/KagomeHeisenberg.lean",
+    "claim_per_site": [-4781, 10000],
+    "applies_to": "every L x L torus with L >= 3"
+  },
+  "mutation_file": "cert_star12.json.gz",
+  "mutations_rejected": "8 of 8",
+  "comparisons": {
+    "anderson_single_triangle": [-1, 2],
+    "lean_7_spin_cluster": [-4781, 10000],
+    "raikos_capponi_alet_29_site": [-475194, 1000000],
+    "misguich_bernu_24_site": [-454976, 1000000],
+    "avonlabs_19_site_rational": [-7588503, 16777216],
+    "prior_exact_integer_unreviewed_pr": [-449032265, 1000000000],
+    "controlled_float_unreviewed_pr": [-446080, 1000000],
+    "dmrg_estimate": [-4386, 10000]
+  }
+}
