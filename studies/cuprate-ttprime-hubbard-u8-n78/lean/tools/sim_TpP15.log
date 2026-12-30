@@ -1,0 +1,4 @@
+TpP15 classes 13436 orbits 125 static checks true
+TpP15 segments 25 true; 165899 steps
+TpP15 final comparison true and tight: t' = 1/5, e >= -269073466601664868292271/302231454903657293676544
+TpP15 negative controls false as stated

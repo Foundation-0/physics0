@@ -1,0 +1,43 @@
+Lean 4.37.1 receipt for the t-t'-U Hubbard bounds (U = 8, n = 7/8)
+=====================================================================
+Date: 2026-12-30
+Toolchain: Lean 4.37.1 (see lean-toolchain), lake, leanchecker
+Constraint: CPU-only, MemoryMax=8G per systemd-run scope, flock serialised
+
+Builds (lake build, one certificate at a time under MemoryMax=8G)
+-----------------------------------------------------------------
+build_TpM15  rc=0  wall=169s
+build_Tp0New rc=0  wall=132s
+build_TpM14  rc=0  wall=129s
+build_TpP15  rc=0  wall=128s
+
+All four .olean files produced cleanly:
+  .lake/build/lib/lean/TpM15.olean   (144512 bytes)
+  .lake/build/lib/lean/Tp0New.olean  (148784 bytes)
+  .lake/build/lib/lean/TpM14.olean   (144544 bytes)
+  .lake/build/lib/lean/TpP15.olean   (144952 bytes)
+
+Kernel replay (leanchecker --fresh, MemoryMax=8G)
+-------------------------------------------------
+check_TpM15  rc=0  wall=188s
+check_Tp0New rc=0  wall=230s
+check_TpM14  rc=0  wall=243s
+check_TpP15  rc=0  wall=384s
+
+Negative controls and axiom audit (dev/check_controls.sh, MemoryMax=8G)
+----------------------------------------------------------------------
+check_controls rc=0  wall=208s
+
+For each of the four certificates (TpM15, Tp0New, TpM14, TpP15):
+  ok  axioms: rc=0, 4 theorems, union: Classical.choice propext Quot.sound
+  ok  6 corrupted statements evaluate to false: rc=0
+  ok  the same statements claimed true fail to compile: rc=1, 6 errors for 6
+      theorems; the true final comparison in the same file compiles
+
+Summary
+-------
+All 4 builds rc=0. All 4 leanchecker --fresh runs rc=0.
+All 4 Axioms* listings show zero extra axioms (only propext, Classical.choice,
+Quot.sound). All 4 Neg* negative controls: 24 corrupted statements evaluate to
+false, and all 24 claimed-true variants are rejected by the kernel.
+check_controls.sh exit code 0.

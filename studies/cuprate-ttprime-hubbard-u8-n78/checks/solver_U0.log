@@ -1,0 +1,5 @@
+solver bounds at U = 0, n = 7/8, family s1(36) (floating point) against the exact free-fermion energies of convention.log
+t'=-0.25  RESULT u0_-0.25 bound P -1.576490 D -1.576534 rc 0 dens 0.87
+t'=-0.2  RESULT u0_-0.2 bound P -1.580374 D -1.580420 rc 0 dens 0.875
+t'=0  RESULT u0_0 bound P -1.625218 D -1.625267 rc 0 dens 0.8750 t
+t'=0.2  RESULT u0_0.2 bound P -1.698115 D -1.698183 rc 0 dens 0.8750

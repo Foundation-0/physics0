@@ -1,0 +1,13 @@
+import TpM14.Data.Base
+import TpM14.Data.States
+import TpM14.Data.Pairs9
+import TpM14.Run.Pairs7
+
+/-! The kernel evaluates one segment of the certificate (the import of another segment only serialises the build). -/
+
+namespace Hubbard.TpM14.Run
+set_option maxRecDepth 1000000
+
+theorem pairs9 : Data.cert.xsh false 75 Data.hs9 Data.P9 Data.N9 Data.S9 Data.P10 Data.N10 Data.S10 = true := by decide +kernel
+
+end Hubbard.TpM14.Run

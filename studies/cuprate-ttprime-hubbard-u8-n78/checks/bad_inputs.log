@@ -1,0 +1,8 @@
+ok   missing file                   rc=1 stderr_bytes=0  FAIL: FileNotFoundError: [Errno 2] No such file or directory: '<tmp>/none.gz'
+ok   factor entry + 1               rc=1 stderr_bytes=0  FAIL: Reject: mutations t0_80orbs 0 3: FAILED Reject: proves -0.864008912623548, below the claim by 0.000000000006578
+ok   float in the data              rc=1 stderr_bytes=0  FAIL: Reject: floating-point number in the certificate
+ok   density 9/8                    rc=1 stderr_bytes=0  FAIL: Reject: t', U = 8 and density 7/8 expected
+ok   t' = 1/5 in the t' = 0 file    rc=1 stderr_bytes=0  FAIL: Reject: t', U = 8 and density 7/8 expected
+ok   extra field                    rc=1 stderr_bytes=0  FAIL: Reject: fields
+ok   NaN                            rc=1 stderr_bytes=0  FAIL: Reject: floating-point number in the certificate
+ok   scale 0                        rc=1 stderr_bytes=0  FAIL: Reject: mutations t0_80orbs 0 3: FAILED Reject: scale
