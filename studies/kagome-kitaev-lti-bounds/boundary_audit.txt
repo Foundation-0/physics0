@@ -1,0 +1,38 @@
+CONTROL-OK   control Klein verifies                                       
+CONTROL-OK   control (1,-1) verifies                                      
+REJECT       deep nesting 200000                                          ValueError: JSON nesting too deep
+REJECT       depth 40 below recursion limit                               ValueError: JSON nesting too deep
+REJECT       huge integer 5000 digits                                     ValueError: Exceeds the limit (4300 digits) for integer string conversion: value h
+REJECT       float token                                                  ValueError: noninteger JSON token
+REJECT       exponent token                                               ValueError: noninteger JSON token
+REJECT       NaN token                                                    ValueError: noninteger JSON token
+REJECT       duplicate key                                                ValueError: duplicate JSON key
+REJECT       escaped duplicate key                                        ValueError: duplicate JSON key
+REJECT       negative denominator lower                                   ValueError: nonpositive denominator
+REJECT       unreduced lower                                              ValueError: unreduced fraction
+REJECT       bool numerator                                               ValueError: integer required
+REJECT       zero denominator                                             ValueError: nonpositive denominator
+REJECT       exchange swapped                                             ValueError: exchange
+REJECT       extra root field                                             ValueError: fields model exchange scale constant lower upper patches tile
+REJECT       scale changed                                                ValueError: integer normalization
+REJECT       huge constant                                                ValueError: lower normalization
+REJECT       Klein lower raised to -1/3 (= upper)                         ValueError: lower normalization
+REJECT       Klein floor+1 with endpoints adjusted                        ValueError: Klein equality
+REJECT       Klein terms doubled                                          ValueError: lower normalization
+REJECT       Klein z-term sign flipped                                    ValueError: infinite plane identity
+REJECT       Klein constant nonzero                                       ValueError: lower normalization
+REJECT       halo xx+4 / yy-4 (orbit sums preserved)                      ValueError: anisotropic exchange
+REJECT       pair coefficient shift between orbits                        ValueError: block commitment
+REJECT       pair axis relabel                                            ValueError: noncanonical or repeated orbit
+REJECT       pure Kitaev lower above integral                             ValueError: lower normalization
+REJECT       tile site moved by a lattice translation (transversal kept)  ValueError: tile must be a transversal
+REJECT       tile period zero                                             ValueError: tile periods
+REJECT       tile period too large (n>18)                                 ValueError: tile periods
+REJECT       tile parity flipped                                          ValueError: tile expectation
+REJECT       Kagome tile parity flipped                                   ValueError: half filling
+REJECT       upper perturbed by 1/10^30                                   ValueError: tile expectation
+REJECT       independent: Klein floor+1                                   AuditError: recomputed U equals stored upper
+REJECT       independent: LDL indefinite 2x2                              AuditError: x
+REJECT       independent: zero pivot with nonzero column                  AuditError: x
+CONTROL-OK   independent: PSD singular control                            
+SUMMARY mutants=34 survivors_or_control_failures=0

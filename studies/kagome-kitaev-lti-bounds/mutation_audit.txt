@@ -1,0 +1,45 @@
+  80 rejected  bad coefficient
+  20 rejected  block count
+  20 rejected  block hash length
+  20 rejected  block hash type
+  60 rejected  block size
+  20 rejected  boolean amplitude
+  80 rejected  boolean coupling
+   2 rejected  broken rotational invariance
+  40 rejected  changed endpoint
+  40 rejected  constant
+   3 rejected  deep nesting
+ 120 rejected  duplicate key
+  20 rejected  duplicated orbit
+   1 rejected  escaped duplicate
+   8 rejected  false commitment
+  40 rejected  indefinite
+ 120 rejected  indices or axes
+ 100 rejected  invalid operator
+ 280 rejected  malformed fraction
+   5 rejected  matrix format
+  40 rejected  missing exchange
+ 160 rejected  missing root field
+   4 rejected  noncancelling term
+  60 rejected  parity
+  20 rejected  patch count
+  40 rejected  patch floor
+  40 rejected  patch geometry
+  20 rejected  patch label
+   4 rejected  perturbed state
+   9 rejected  plane imbalance
+   2 rejected  raised floor with fresh hashes
+ 120 rejected  real or nonfinite
+  80 rejected  scale
+  20 rejected  switched model
+  20 rejected  tile amplitude count
+  20 rejected  tile collision
+  20 rejected  tile coordinate
+ 140 rejected  tile period
+  20 rejected  tile vacancy
+  18 rejected  torus imbalance
+ 100 rejected  unknown field
+  20 rejected  vanishing ray
+  40 rejected  wrong coupling
+2096 killed, 0 survivors
+PASS 100% kill rate
