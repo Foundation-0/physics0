@@ -1,0 +1,41 @@
+Independent recheck (zero shared code)
+certificate directory roster: 14 files, matches expected 14: True
+lattice ss  bonds per cell (family0, family1) = [8, 2], sites per cell = 4, |G/T| = 8
+lattice tri bonds per cell (family0, family1) = [3, 3], sites per cell = 1, |G/T| = 12
+
+| certificate | exact L | exact U | width U-L | L (7dp) | U (9dp, up) | verdict | candidate match |
+|---|---|---|---|---|---|---|---|
+| ss_1_2.json | -3/8 | -3/8 | 0 | -0.3750000 | -0.375000000 | PASS | yes |
+| ss_27_40.json | -797569/2000000 | -3/8 | 47569/2000000 | -0.3987845 | -0.375000000 | PASS | yes |
+| ss_7_10.json | -4117097/10000000 | -3/8 | 367097/10000000 | -0.4117097 | -0.375000000 | PASS | yes |
+| ss_3_4.json | -4403443/10000000 | -22626850600870373/57372452352647392 | 823994303012342492833/17928891360202310000000 | -0.4403443 | -0.394385278 | PASS | yes |
+| ss_39_50.json | -1145837/2500000 | -138677983731367151/337526581522514600 | 200277431317978421101/4219082269031432500000 | -0.4583348 | -0.410865369 | PASS | yes |
+| ss_4_5.json | -2356013/5000000 | -27505595348473357/65193655480523760 | 200864038590855504611/4074603467532735000000 | -0.4712026 | -0.421906014 | PASS | yes |
+| ss_17_20.json | -1258921/2500000 | -109056282336921341/242531161730150720 | 204292917588623262957/3789549402033605000000 | -0.5035684 | -0.449658846 | PASS | yes |
+| ss_1_1.json | -3024267/5000000 | -401585779135197/752341099073912 | 33418932874622202813/470213186921195000000 | -0.6048534 | -0.533781524 | PASS | yes |
+| tri_0_1.json | -1172459/2000000 | -11073231996762909/22980532929861824 | 74957322888860098519/718141654058182000000 | -0.5862295 | -0.481852706 | PASS | yes |
+| tri_3_50.json | -2811713/5000000 | -2715525183651544847/5715716422313731200 | 1558330156672052411591/17861613819730410000000 | -0.5623426 | -0.475097955 | PASS | yes |
+| tri_1_10.json | -5517897/10000000 | -481117658564393699/1020738212635670400 | 4009529959198197281/49840733038851093750 | -0.5517897 | -0.471342850 | PASS | yes |
+| tri_1_8.json | -2737231/5000000 | -51251213969614853/109207465621097984 | 666718601272334231911/8531833251648280000000 | -0.5474462 | -0.469301376 | PASS | yes |
+| tri_3_20.json | -5441961/10000000 | -419754969486366971/897880873315639040 | 1076067188071841618371/14029388645556860000000 | -0.5441961 | -0.467495167 | PASS | yes |
+| tri_1_5.json | -5435389/10000000 | -46554096669930321/100205211361943840 | 494458355500508478461/6262825710121490000000 | -0.5435389 | -0.464587580 | PASS | yes |
+
+detail ss_1_2.json: mu=10000000 classes=10 nonzero=10 blocks=[[16]] psd=support=4 full exact-LDL PSD tile=2x2 internal=[2, 2] crossing=[6, 0]
+detail ss_27_40.json: mu=10000000 classes=2788 nonzero=10 blocks=[[460, 430, 450, 440, 398, 428, 408, 418], [252, 242, 220, 210]] psd=support=14 sector=3432 K=2^59..2^60; support=12 sector=924 K=2^56..2^57 tile=2x2 internal=[2, 2] crossing=[6, 0]
+detail ss_7_10.json: mu=10000000 classes=2796 nonzero=10 blocks=[[460, 430, 450, 440, 398, 428, 408, 418], [252, 242, 220, 210]] psd=support=14 sector=3432 K=2^59..2^60; support=12 sector=924 K=2^56..2^57 tile=2x2 internal=[2, 2] crossing=[6, 0]
+detail ss_3_4.json: mu=10000000 classes=2796 nonzero=10 blocks=[[460, 430, 450, 440, 398, 428, 408, 418], [252, 242, 220, 210]] psd=support=14 sector=3432 K=2^59..2^60; support=12 sector=924 K=2^56..2^57 tile=4x4 internal=[24, 4] crossing=[8, 4]
+detail ss_39_50.json: mu=10000000 classes=2792 nonzero=10 blocks=[[460, 430, 450, 440, 398, 428, 408, 418], [252, 242, 220, 210]] psd=support=14 sector=3432 K=2^59..2^60; support=12 sector=924 K=2^56..2^57 tile=4x4 internal=[24, 4] crossing=[8, 4]
+detail ss_4_5.json: mu=10000000 classes=2796 nonzero=10 blocks=[[460, 430, 450, 440, 398, 428, 408, 418], [252, 242, 220, 210]] psd=support=14 sector=3432 K=2^59..2^60; support=12 sector=924 K=2^56..2^58 tile=4x4 internal=[24, 4] crossing=[8, 4]
+detail ss_17_20.json: mu=10000000 classes=2796 nonzero=10 blocks=[[460, 430, 450, 440, 398, 428, 408, 418], [252, 242, 220, 210]] psd=support=14 sector=3432 K=2^59..2^60; support=12 sector=924 K=2^56..2^58 tile=4x4 internal=[24, 4] crossing=[8, 4]
+detail ss_1_1.json: mu=10000000 classes=2796 nonzero=10 blocks=[[460, 430, 450, 440, 398, 428, 408, 418], [252, 242, 220, 210]] psd=support=14 sector=3432 K=2^59..2^61; support=12 sector=924 K=2^57..2^58 tile=4x4 internal=[24, 4] crossing=[8, 4]
+detail tri_0_1.json: mu=60000000 classes=663 nonzero=3 blocks=[[460, 430, 450, 440, 398, 428, 408, 418]] psd=support=14 sector=3432 K=2^61..2^62 tile=4x4 internal=[33, 21] crossing=[15, 27]
+detail tri_3_50.json: mu=60000000 classes=663 nonzero=6 blocks=[[460, 430, 450, 440, 398, 428, 408, 418]] psd=support=14 sector=3432 K=2^61..2^62 tile=4x4 internal=[33, 21] crossing=[15, 27]
+detail tri_1_10.json: mu=60000000 classes=663 nonzero=6 blocks=[[460, 430, 450, 440, 398, 428, 408, 418]] psd=support=14 sector=3432 K=2^61..2^62 tile=4x4 internal=[33, 21] crossing=[15, 27]
+detail tri_1_8.json: mu=60000000 classes=663 nonzero=6 blocks=[[460, 430, 450, 440, 398, 428, 408, 418]] psd=support=14 sector=3432 K=2^61..2^62 tile=4x4 internal=[33, 21] crossing=[15, 27]
+detail tri_3_20.json: mu=60000000 classes=663 nonzero=6 blocks=[[460, 430, 450, 440, 398, 428, 408, 418]] psd=support=14 sector=3432 K=2^60..2^62 tile=4x4 internal=[33, 21] crossing=[15, 27]
+detail tri_1_5.json: mu=60000000 classes=663 nonzero=6 blocks=[[460, 430, 450, 440, 398, 428, 408, 418]] psd=support=14 sector=3432 K=2^60..2^62 tile=4x4 internal=[33, 21] crossing=[15, 27]
+
+window ss [19/25, 41/50]: max width = 347584614276476837327/6791005779221225000000 (= 0.0511830833) at 41/50; claimed < 0.0511831: CONFIRMED
+window tri [3/50, 4/25]: max width = 1558330156672052411591/17861613819730410000000 (= 0.0872446450) at 3/50; claimed < 0.0872447: CONFIRMED
+
+RESULT 14/14 certificates independently verified

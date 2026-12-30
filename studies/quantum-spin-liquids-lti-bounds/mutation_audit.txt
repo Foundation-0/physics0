@@ -1,0 +1,36 @@
+  3 rejected  altered ray
+ 14 rejected  block schema
+ 28 rejected  boolean coefficient
+ 14 rejected  boolean exchange
+ 28 rejected  boolean index
+  3 rejected  both dimensions negative
+ 28 rejected  broken symmetry
+ 28 rejected  coordinate
+  6 rejected  corrupted block
+ 70 rejected  duplicate field
+ 14 rejected  extra exchange
+ 56 rejected  extra field
+  1 rejected  forged block with recomputed digest
+ 14 rejected  forged lower endpoint
+ 14 rejected  forged upper endpoint
+ 42 rejected  fraction denominator
+ 14 rejected  identity
+ 64 rejected  indefinite big integers
+ 64 rejected  invalid matrix
+ 56 rejected  matching
+ 14 rejected  missing exchange
+ 14 rejected  missing field
+  5 rejected  noncancelling weight
+ 70 rejected  noninteger number
+ 14 rejected  patch floor
+  1 rejected  recomputed floor and digest
+ 14 rejected  repeated matching
+ 56 rejected  scale
+ 14 rejected  tile coefficient
+ 28 rejected  tile coordinates
+ 84 rejected  tile dimensions
+  4 rejected  torus imbalance
+ 14 rejected  wrong exchange
+  3 rejected  zero ray
+896 killed, 0 survivors
+PASS 100% rejected
