@@ -1,0 +1,80 @@
+Lean receipt for Hubbard (leanprover/lean4:v4.37.1), 2026-12-29 21:18:52 CST
+Every step ran serialized under a shared Lean lock, inside a systemd user scope with MemoryMax=8G and MemorySwapMax=0, LEAN_NUM_THREADS=4.
+The build directory was empty before lake build (no .lake present).
+
+summary (exit code, wall):
+  lake build Hubbard (empty build directory, 101 jobs)   rc=0 wall=62s
+  lake env leanchecker --fresh Hubbard                   rc=0 wall=148s (no output; silent success)
+  negative controls, lake env lean dev/Neg.lean          rc=0 wall=18s (6 of 6 corrupted statements evaluate to false)
+  #print axioms check                                    rc=0
+
+==== lake build Hubbard (stdout) ====
+✔ [3/101] Built Hubbard.Algebra (580ms)
+✔ [5/101] Built Hubbard.State (1.1s)
+✔ [7/101] Built Hubbard.Check (302ms)
+✔ [9/101] Built Hubbard.Data.Pairs14 (329ms)
+✔ [10/101] Built Hubbard.Data.Pairs15 (313ms)
+✔ [12/101] Built Hubbard.Data.Pairs13 (342ms)
+✔ [13/101] Built Hubbard.Data.Pairs12 (404ms)
+✔ [14/101] Built Hubbard.Data.Pairs11 (443ms)
+✔ [15/101] Built Hubbard.Data.Pairs10 (463ms)
+✔ [16/101] Built Hubbard.Data.Pairs9 (393ms)
+✔ [17/101] Built Hubbard.Data.Pairs8 (430ms)
+✔ [18/101] Built Hubbard.Data.Pairs7 (353ms)
+✔ [19/101] Built Hubbard.Data.Pairs6 (465ms)
+✔ [20/101] Built Hubbard.Data.Pairs5 (421ms)
+✔ [21/101] Built Hubbard.Data.Ward0 (2.2s)
+✔ [22/101] Built Hubbard.Data.Pairs4 (330ms)
+✔ [23/101] Built Hubbard.Data.Pairs3 (321ms)
+✔ [24/101] Built Hubbard.Data.Sym (2.5s)
+✔ [25/101] Built Hubbard.Data.Pairs2 (320ms)
+✔ [26/101] Built Hubbard.Data.Pairs0 (450ms)
+✔ [28/101] Built Hubbard.Data.Pairs1 (454ms)
+✔ [45/101] Built Hubbard.Walk (2.1s)
+✔ [47/101] Built Hubbard.Pack (629ms)
+✔ [49/101] Built Hubbard.Gram (808ms)
+✔ [51/101] Built Hubbard.Data.States (4.1s)
+✔ [53/101] Built Hubbard.Sound (862ms)
+✔ [55/101] Built Hubbard.Data.Base (5.3s)
+✔ [57/101] Built Hubbard.Bound (1.9s)
+✔ [59/101] Built Hubbard.Run.Pairs0 (3.4s)
+✔ [61/101] Built Hubbard.Run.Pairs2 (3.6s)
+✔ [62/101] Built Hubbard.Reach (628ms)
+✔ [64/101] Built Hubbard.Run.Pairs3 (4.0s)
+✔ [67/101] Built Hubbard.Run.Pairs1 (3.2s)
+✔ [69/101] Built Hubbard.Run.Pairs4 (4.4s)
+✔ [71/101] Built Hubbard.Run.Pairs6 (4.4s)
+✔ [73/101] Built Hubbard.Run.Pairs7 (5.3s)
+✔ [75/101] Built Hubbard.Run.Pairs5 (5.9s)
+✔ [77/101] Built Hubbard.Run.Pairs8 (5.6s)
+✔ [79/101] Built Hubbard.Run.Pairs10 (5.6s)
+✔ [81/101] Built Hubbard.Run.Pairs9 (4.6s)
+✔ [83/101] Built Hubbard.Run.Pairs11 (5.8s)
+✔ [85/101] Built Hubbard.Run.Pairs14 (5.6s)
+✔ [87/101] Built Hubbard.Run.Pairs12 (6.1s)
+✔ [89/101] Built Hubbard.Run.Pairs13 (5.7s)
+✔ [91/101] Built Hubbard.Run.Pairs15 (5.6s)
+✔ [93/101] Built Hubbard.Run.Sym (1.5s)
+✔ [95/101] Built Hubbard.Run.Ward0 (2.9s)
+✔ [97/101] Built Hubbard.Run.Static (4.7s)
+✔ [99/101] Built Hubbard (425ms)
+Build completed successfully (101 jobs).
+==== lake build Hubbard (stderr) ====
+info: Hubbard: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+
+==== lake env leanchecker --fresh Hubbard ====
+rc=0, 0 bytes of stdout, 0 bytes of stderr
+
+==== #print axioms (lake env lean, import Hubbard) ====
+'Hubbard.energy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.energy_ge_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.energy_ge_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.energy_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.energy_gt_han' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.Cert.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+==== negative controls (lake env lean dev/Neg.lean) ====
+rc=0. Each of the six theorems in dev/Neg.lean states that a corrupted claim equals false and is proved by decide +kernel; rc=0 means the kernel evaluated all six to false.
+'neg_claim' does not depend on any axioms
+'neg_segment' depends on axioms: [propext, Classical.choice]

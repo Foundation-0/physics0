@@ -1,0 +1,109 @@
+3x R4 parity of verify_hubbard_doped_beat_han.py  (Python 3.14.8, 2026-12-29 21:14:35 CST)
+verifier    sha256 b8651f94897990018c59e52c0b1cd2ad174d075738e860c3ee5b49daa08e5fa7
+certificate sha256 aa97271409177c22a568792f333e13ff6ed54a8837f3822946ec0876bb291a26
+
+python3 -I -B verify_hubbard_doped_beat_han.py rc=0 stderr_bytes=0 stdout_sha256=2734cb4d067c97753bbdd7b51272f9d1a25b70b4189158faaccaeb4190b17654 wall=18s
+python3 -I -O -B verify_hubbard_doped_beat_han.py rc=0 stderr_bytes=0 stdout_sha256=2734cb4d067c97753bbdd7b51272f9d1a25b70b4189158faaccaeb4190b17654 wall=17s
+python3 -I -B -W error verify_hubbard_doped_beat_han.py rc=0 stderr_bytes=0 stdout_sha256=2734cb4d067c97753bbdd7b51272f9d1a25b70b4189158faaccaeb4190b17654 wall=17s
+
+stdout byte-identical in all three runs
+63 of 63 mutations rejected
+
+corrupted certificate files (python3 -I -B verify_hubbard_doped_beat_han.py FILE), all rejected with exit code 1 and 0 bytes of stderr:
+  Lunit:   FAIL: Reject: proves -0.864008912660953, below the claim by 0.000000000043983
+  float:   FAIL: Reject: floating-point number in the certificate
+  density: FAIL: Reject: U = 8 and density 7/8 expected
+  missing: FAIL: FileNotFoundError: [Errno 2] No such file or directory: 'no_such_file.gz'
+
+---- stdout ----
+certificate  cert_main80.json.gz
+sha256       aa97271409177c22a568792f333e13ff6ed54a8837f3822946ec0876bb291a26 (gz)
+             4296f625f44735f6dc39d3c380c366c0904da8ef8998114a3d97698f15f4e3df (json)
+1. D4 has 8 elements, is closed; the convolution identity holds for A1 A2 B1 B2 E
+2. spin flip, adjoint and point group act as symmetries; density and double occupancy identified from the CAR
+3. 51840 operator products and 909 Ward identities confirmed by normal ordering of the fermion operators
+4. exact bound
+   seed operators 80, blocks 10 (A1:80 A2:36 B1:69 B2:45 E:114 in each of two sectors), each L L^T with positive pivots
+   operator classes 5472, of which 5339 carry a rounding residual; total charge 0.000000009511649664
+   mu = 1.827396488603
+   B  = -4178090731359259806605745 / 4835703278458516698824704
+      = -0.864008912616969980...
+   B - (-867/1000)   = 0.002991087383   (K = 7 bootstrap, floating point)
+   B - (-5521/6250)  = 0.019351087383   (physics0#31)
+5. mutations
+    1  claim: B + 10^-8                                     rejected: proves -0.864008912616969, below the claim by 0.000000010000000
+    2  claim: B + 10^-12                                    rejected: proves -0.864008912616969, below the claim by 0.000000000001000
+    3  claim: B + 2^-82                                     rejected: proves -0.864008912616969, below the claim by 1 * 2^-82
+    4  claim: B rounded up to -0.864                        rejected: proves -0.864008912616969, below the claim by 0.000008912616969
+    5  claim: B with the sign lost                          rejected: proves -0.864008912616969, below the claim by 1.728017825233939
+    6  sector 0 block A1: sign of L[79][6]                  rejected: proves -70.007528854011149, below the claim by 69.143519941394179
+    7  sector 0 block A2: sign of L[9][0]                   rejected: proves -1.815381358909824, below the claim by 0.951372446292854
+    8  sector 0 block B1: sign of L[45][0]                  rejected: proves -13.809557494038216, below the claim by 12.945548581421246
+    9  sector 0 block B2: sign of L[24][3]                  rejected: proves -3.918577478547606, below the claim by 3.054568565930636
+   10  sector 0 block E: sign of L[83][2]                   rejected: proves -17.638880078851293, below the claim by 16.774871166234323
+   11  sector 1 block A1: sign of L[78][9]                  rejected: proves -75.076884759761194, below the claim by 74.212875847144224
+   12  sector 1 block A2: sign of L[3][0]                   rejected: proves -1.176971694790887, below the claim by 0.312962782173917
+   13  sector 1 block B1: sign of L[45][6]                  rejected: proves -19.906619307921970, below the claim by 19.042610395305000
+   14  sector 1 block B2: sign of L[6][2]                   rejected: proves -5.607890504821463, below the claim by 4.743881592204493
+   15  sector 1 block E: sign of L[12][6]                   rejected: proves -6.592706558655578, below the claim by 5.728697646038608
+   16  L: last unit of one entry                            rejected: proves -0.864008912623548, below the claim by 0.000000000006578
+   17  L: negative pivot                                    rejected: factor must be lower triangular with positive pivots
+   18  L: zero pivot                                        rejected: factor must be lower triangular with positive pivots
+   19  L: one row removed                                   rejected: columns
+   20  L: one row too short                                 rejected: factor must be lower triangular with positive pivots
+   21  L: two rows exchanged                                rejected: factor must be lower triangular with positive pivots
+   22  blocks: one column relabelled                        rejected: columns
+   23  blocks: two columns exchanged                        rejected: proves -1.447647270200657, below the claim by 0.583638357583687
+   24  blocks: group label of an E column                   rejected: proves -1.686356733294990, below the claim by 0.822347820678020
+   25  blocks: the two sectors exchanged                    rejected: proves -690.825652494904992, below the claim by 689.961643582288022
+   26  blocks: labels B1 and B2 exchanged                   rejected: proves -67.699466599637659, below the claim by 66.835457687020689
+   27  blocks: one block dropped                            rejected: two sectors, five irreps each
+   28  Ward: sign of the largest multiplier                 rejected: proves -84.904452168568461, below the claim by 84.040443255951491
+   29  Ward: multiplier + 1                                 rejected: proves -0.864008912616969, below the claim by 192 * 2^-82
+   30  Ward: multiplier doubled                             rejected: proves -42.884230540592720, below the claim by 42.020221627975750
+   31  Ward: one identity dropped                           rejected: proves -42.884230540592711, below the claim by 42.020221627975741
+   32  Ward: all identities dropped                         rejected: proves -293.853311368808517, below the claim by 292.989302456191547
+   33  Ward: one site moved                                 rejected: proves -84.904452168568461, below the claim by 84.040443255951491
+   34  Ward: repeated index in the triple                   rejected: Ward triple
+   35  Ward: index out of range                             rejected: Ward triple
+   36  data: mu + 1                                         rejected: proves -0.864008912616969, below the claim by 9/2 * 2^-82
+   37  data: sign of mu                                     rejected: proves -11.371538722089547, below the claim by 10.507529809472577
+   38  data: U = 6                                          rejected: proves -4.864008912616969, below the claim by 4.000000000000000
+   39  data: U = 10                                         rejected: proves -4.864008912586639, below the claim by 3.999999999969669
+   40  data: density 1                                      rejected: proves -0.635584351541479, above the claim by 0.228424561075490
+   41  data: density 9/10                                   rejected: proves -0.818324000401871, above the claim by 0.045684912215098
+   42  data: 39 fractional bits                             rejected: proves -75.456035650467879, below the claim by 74.592026737850909
+   43  data: 41 fractional bits                             rejected: proves -18.216002228146137, below the claim by 17.351993315529167
+   44  orbits: last one dropped                             rejected: column range
+   45  orbits: one duplicated over another                  rejected: repeated seed
+   46  orbits: annihilator of one seed moved                rejected: proves -7.900283043130204, below the claim by 7.036274130513234
+   47  orbits: the pair of one seed reversed                rejected: proves -2.536366080978796, below the claim by 1.672357168361826
+   48  orbits: two seeds exchanged                          rejected: proves -1.470088067143939, below the claim by 0.606079154526969
+   49  CAR: operators commute instead of anticommuting      rejected: product rule disagrees with the anticommutation relations
+   50  CAR: {c, c+} = 0                                     rejected: product rule disagrees with the anticommutation relations
+   51  CAR: {c, c+} = 2                                     rejected: product rule disagrees with the anticommutation relations
+   52  CAR: {c, c+} = -1                                    rejected: product rule disagrees with the anticommutation relations
+   53  spin: one species only                               rejected: E(D) is not invariant under spin flip
+   54  spin: relative sign between the species              rejected: E(D) is not invariant under spin flip
+   55  spin: anticommutator summed over one species         rejected: product rule disagrees with the anticommutation relations
+   56  product: sign of the exchange term                   rejected: product rule disagrees with the anticommutation relations
+   57  product: no contractions                             rejected: product rule disagrees with the anticommutation relations
+   58  product: at most one contraction                     rejected: product rule disagrees with the anticommutation relations
+   59  group: one element repeated                          rejected: the point group must be the eight elements of D4
+   60  group: a shear instead of a reflection               rejected: the point group must be the eight elements of D4
+   61  group: two elements exchanged in the numbering       rejected: proves -46.230718135962205, below the claim by 45.366709223345235
+   62  irreps: one wrong character of B1                    rejected: convolution identity B1
+   63  irreps: E not normalised                             rejected: convolution identity E
+   63 of 63 mutations rejected
+6. exact diagonalisation (integer matrices)
+   open 2x2 plaquette, N = 3:                  E0 in (-2.324555320839, -2.324555319684)
+   open 2x2 plaquette, N = 4:                  E0 in (-1.320234958805, -1.320234957650)
+   tiling the plane with N = 3 and N = 4 plaquettes: density 7/8, hence  e <= -0.455598784666   (rigorous)
+   tiling with open 4x2 clusters with 7 electrons:   density 7/8, hence  e <= -0.550788462784   (rigorous; Rayleigh quotient, variance 0.000003116614)
+   B lies below both rigorous upper bounds of the infinite system:      ok
+   for comparison only (finite tori are not states of the infinite lattice and give no upper bound for it):
+   8-site torus (2,2),(2,-2), N = 7:             E/N_s ~ -0.606909626153  (Rayleigh quotient, variance 0.000000289223)  > B
+   2x2 torus with doubled bonds, N = 3 and 4:    mean E0/N_s = -1.213726610133  < B
+   the last value is below B without contradiction: on this torus x+1 and x-1 are the same site, each bond counts twice,
+   and the operators of the certificate do not fit on it; B is a statement about the infinite lattice only
+PASS: energy per site of the 2D Hubbard model, t = 1, U = 8, n = 7/8:  e >= -4178090731359259806605745/4835703278458516698824704 > -0.86401 > -0.867
