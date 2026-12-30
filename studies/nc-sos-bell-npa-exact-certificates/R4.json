@@ -1,0 +1,104 @@
+{
+ "R4_pass": true,
+ "environment": {
+  "CUDA_VISIBLE_DEVICES": "",
+  "LC_ALL": "C",
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "interpreter": "/usr/bin/python3",
+  "python": "3.14.8"
+ },
+ "runs": {
+  "independent_recheck.py": {
+   "IB": {
+    "exit": 0,
+    "flags": "-I -B",
+    "stderr_bytes": 0,
+    "stdout_bytes": 16022,
+    "stdout_sha256": "3de43aa32dece41394711ceab61d326de726200d274083a57731b4ff1e0241d3",
+    "wall_seconds": "8.3"
+   },
+   "IBWerror": {
+    "exit": 0,
+    "flags": "-I -B -W error",
+    "stderr_bytes": 0,
+    "stdout_bytes": 16022,
+    "stdout_sha256": "3de43aa32dece41394711ceab61d326de726200d274083a57731b4ff1e0241d3",
+    "wall_seconds": "8.6"
+   },
+   "IOB": {
+    "exit": 0,
+    "flags": "-I -O -B",
+    "stderr_bytes": 0,
+    "stdout_bytes": 16022,
+    "stdout_sha256": "3de43aa32dece41394711ceab61d326de726200d274083a57731b4ff1e0241d3",
+    "wall_seconds": "8.7"
+   },
+   "byte_identical_stdout": true
+  },
+  "mutate_nc_sos_bell.py": {
+   "IB": {
+    "exit": 0,
+    "flags": "-I -B",
+    "stderr_bytes": 0,
+    "stdout_bytes": 193286,
+    "stdout_sha256": "31ef0584927fd6c31919805f333f6d4d260a309c7daf7bed8c5796ab0e4bf3b6",
+    "wall_seconds": "45.6"
+   },
+   "IBWerror": {
+    "exit": 0,
+    "flags": "-I -B -W error",
+    "stderr_bytes": 0,
+    "stdout_bytes": 193286,
+    "stdout_sha256": "31ef0584927fd6c31919805f333f6d4d260a309c7daf7bed8c5796ab0e4bf3b6",
+    "wall_seconds": "46.5"
+   },
+   "IOB": {
+    "exit": 0,
+    "flags": "-I -O -B",
+    "stderr_bytes": 0,
+    "stdout_bytes": 193286,
+    "stdout_sha256": "31ef0584927fd6c31919805f333f6d4d260a309c7daf7bed8c5796ab0e4bf3b6",
+    "wall_seconds": "46.1"
+   },
+   "byte_identical_stdout": true
+  },
+  "verify_nc_sos_bell.py": {
+   "IB": {
+    "exit": 0,
+    "flags": "-I -B",
+    "stderr_bytes": 0,
+    "stdout_bytes": 26739,
+    "stdout_sha256": "c083e11e3c8b4ab344dc600eae168e5cf0052b618c9b5ac1cefbb03f5cff8a4b",
+    "wall_seconds": "4.4"
+   },
+   "IBWerror": {
+    "exit": 0,
+    "flags": "-I -B -W error",
+    "stderr_bytes": 0,
+    "stdout_bytes": 26739,
+    "stdout_sha256": "c083e11e3c8b4ab344dc600eae168e5cf0052b618c9b5ac1cefbb03f5cff8a4b",
+    "wall_seconds": "4.4"
+   },
+   "IOB": {
+    "exit": 0,
+    "flags": "-I -O -B",
+    "stderr_bytes": 0,
+    "stdout_bytes": 26739,
+    "stdout_sha256": "c083e11e3c8b4ab344dc600eae168e5cf0052b618c9b5ac1cefbb03f5cff8a4b",
+    "wall_seconds": "4.4"
+   },
+   "byte_identical_stdout": true
+  }
+ },
+ "summary": {
+  "independent_ALL_PASS": true,
+  "independent_n_rechecked": 24,
+  "kernel_kats_pass": "12/12",
+  "mutation_ALL_KILLED": true,
+  "mutation_kill_rate": "1140/1140",
+  "mutation_n_classes": 202,
+  "verify_ALL_PASS": true,
+  "verify_manifest": "OK",
+  "verify_n_verified": 24
+ }
+}
