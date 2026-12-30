@@ -1,0 +1,2 @@
+{"previous_certified":[-10724884625,10000000000],"eight_site_ceiling":[-84950807,100000000],"reference_upper":[-766,1000],
+"certificates":[{"file":"cert_main.json.gz","claim":[-88336,100000]},{"file":"cert_lean_instance.json.gz","claim":[-98352,100000]}],"mutation_file":"cert_lean_instance.json.gz"}

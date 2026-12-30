@@ -1,0 +1,5 @@
+U=0 n=0.875: relaxation -1.696840  reference -1.607770 (free band, exact)  below reference: True
+U=0 n=1: relaxation -1.709635  reference -1.621139 (free band, exact)  below reference: True
+U=4 n=0.875: relaxation -1.171996  reference -1.026000 (AFQMC estimate)  below reference: True
+U=8 n=1: relaxation -0.619111  reference -0.524700 (AFQMC estimate)  below reference: True
+U=8 n=0.875: relaxation -0.936493  reference -0.766000 (AFQMC estimate)  below reference: True
