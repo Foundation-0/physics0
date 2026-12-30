@@ -1,0 +1,14 @@
+torus check chain_J2_0p0_13site.json: L=27, 27 sites: ok
+torus check chain_J2_0p0_aux_8site.json: L=17, 17 sites: ok
+torus check chain_J2_0p5_majumdar_ghosh_3site.json: L=7, 7 sites: ok
+torus check kagome_aux_star12.json: L=12, 108 sites: ok
+torus check kagome_k14.json: L=14, 147 sites: ok
+torus check square_J2_0p0_b16.json: L=11, 121 sites: ok
+torus check square_J2_0p25_b16.json: L=11, 121 sites: ok
+torus check square_J2_0p55_b16.json: L=11, 121 sites: ok
+torus check square_J2_0p5_aux_diamond13_6spin.json: L=11, 121 sites: ok
+torus check square_J2_0p5_b16.json: L=11, 121 sites: ok
+torus check square_J2_0p6_b16.json: L=11, 121 sites: ok
+torus check square_J2_1p0_b16.json: L=11, 121 sites: ok
+torus check square_J2_1p0_r44.json: L=9, 81 sites: ok
+torus check triangular_t14.json: L=11, 121 sites: ok

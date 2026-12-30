@@ -1,0 +1,66 @@
+lemma check: [S^+,S^-]=2S^z on all basis states of 1..6 spins: ok
+PASS chain_J2_0p0_13site.json sha256=cf88f8a62b4c469f
+     e0/site >= -279623/625000  (= -0.447396800...)
+     sites=13 terms=2021 orbits=281 blocks=2 max_block=868 ldl=0 chol=2
+PASS chain_J2_0p0_aux_8site.json sha256=0ff1d731783c29c5
+     e0/site >= -4563867/10000000  (= -0.456386700...)
+     sites=8 terms=25 orbits=5 blocks=4 max_block=23 ldl=4 chol=0
+PASS chain_J2_0p5_majumdar_ghosh_3site.json sha256=99c74020e642c3cb
+     e0/site >= -3/8  (= -0.375000000...)
+     sites=3 terms=3 orbits=2 blocks=2 max_block=2 ldl=2 chol=0
+PASS kagome_aux_star12.json sha256=c899eee882eed5d7
+     e0/site >= -2322261/5000000  (= -0.464452200...)
+     sites=12 terms=102 orbits=6 blocks=8 max_block=131 ldl=0 chol=8
+PASS kagome_k14.json sha256=37630614a44d3bdd
+     e0/site >= -915439/2000000  (= -0.457719500...)
+     sites=14 terms=2134 orbits=251 blocks=4 max_block=868 ldl=0 chol=4
+PASS square_J2_0p0_b16.json sha256=4e29907ecf8fd9d6
+     e0/site >= -3471839/5000000  (= -0.694367800...)
+     sites=16 terms=4650 orbits=324 blocks=8 max_block=1709 ldl=0 chol=8
+PASS square_J2_0p0_upper_tile4x4.json sha256=75e0ffb4700ff8ac
+     e0/site <= -2871627/5000000  (= -0.574325400...)
+PASS square_J2_0p25_b16.json sha256=585c3aa526b514c5
+     e0/site >= -184563/312500  (= -0.590601600...)
+     sites=16 terms=4650 orbits=324 blocks=8 max_block=1709 ldl=0 chol=8
+PASS square_J2_0p25_upper_tile4x4.json sha256=0fd6b07205fd5ec1
+     e0/site <= -1296797/2500000  (= -0.518718800...)
+PASS square_J2_0p55_b16.json sha256=0fe8532393f56cdd
+     e0/site >= -1009067/2000000  (= -0.504533500...)
+     sites=16 terms=4650 orbits=324 blocks=8 max_block=1709 ldl=0 chol=8
+PASS square_J2_0p55_upper_tile4x4.json sha256=474488acdfdb2c32
+     e0/site <= -2301569/5000000  (= -0.460313800...)
+PASS square_J2_0p5_aux_diamond13_6spin.json sha256=c0879dd3986946b7
+     e0/site >= -5175551/10000000  (= -0.517555100...)
+     sites=13 terms=3939 orbits=275 blocks=5 max_block=424 ldl=0 chol=5
+PASS square_J2_0p5_b16.json sha256=187aec2ecb0442a9
+     e0/site >= -159417/312500  (= -0.510134400...)
+     sites=16 terms=4650 orbits=324 blocks=8 max_block=1709 ldl=0 chol=8
+PASS square_J2_0p5_upper_tile4x4.json sha256=cb1d5a38b115ceab
+     e0/site <= -4690973/10000000  (= -0.469097300...)
+PASS square_J2_0p6_b16.json sha256=3ab0317732477cda
+     e0/site >= -2521953/5000000  (= -0.504390600...)
+     sites=16 terms=4650 orbits=324 blocks=8 max_block=1709 ldl=0 chol=8
+PASS square_J2_0p6_upper_tile4x4.json sha256=afdd5d90a3711058
+     e0/site <= -4520883/10000000  (= -0.452088300...)
+PASS square_J2_1p0_b16.json sha256=45a34a92edbbdb4f
+     e0/site >= -7705733/10000000  (= -0.770573300...)
+     sites=16 terms=116 orbits=8 blocks=8 max_block=1709 ldl=0 chol=8
+PASS square_J2_1p0_r44.json sha256=f5db0a9e3eb4832b
+     e0/site >= -7698361/10000000  (= -0.769836100...)
+     sites=16 terms=110 orbits=7 blocks=10 max_block=1632 ldl=0 chol=10
+PASS square_J2_1p0_upper_tile4x4.json sha256=203ca410c7fdf932
+     e0/site <= -100283/200000  (= -0.501415000...)
+PASS triangular_t14.json sha256=145d31d5b3ab9a53
+     e0/site >= -58359/100000  (= -0.583590000...)
+     sites=14 terms=2531 orbits=143 blocks=8 max_block=460 ldl=0 chol=8
+window chain J2=0: -0.447396800 <= e0 <= -0.375000000
+window chain J2=1/2: -0.375000000 <= e0 <= -0.375000000
+window kagome J2=0: -0.457719500 <= e0 <= -0.375000000
+window square J2=0: -0.694367800 <= e0 <= -0.574325400
+window square J2=1/4: -0.590601600 <= e0 <= -0.518718800
+window square J2=1/2: -0.510134400 <= e0 <= -0.469097300
+window square J2=11/20: -0.504533500 <= e0 <= -0.460313800
+window square J2=3/5: -0.504390600 <= e0 <= -0.452088300
+window square J2=1: -0.769836100 <= e0 <= -0.501415000
+window triangular J2=0: -0.583590000 <= e0 <= -0.375000000
+RESULT: ALL VERIFIED (20 files)
