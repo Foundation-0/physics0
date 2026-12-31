@@ -1,0 +1,434 @@
+3x R4 parity of verify_cuprate_ttprime_hubbard.py  (Python 3.14.8, 2026-12-29 23:09:03 CST)
+fa4391e569cebf53ef11fd6e8846adde354fb7d71a0f9bd3e27a54628db636ce  verify_cuprate_ttprime_hubbard.py
+1e07c1df3f3ff78b2411b8857a09530fa5d1a00c42e2d17a902f7381bca14529  cert_t0_80orbs.json.gz
+afcb8373b4597c9fb9f73bd09b7a3bb8959ab695ef9a4d11fddb5139707da948  cert_t0.json.gz
+3acc21be91a5cf036418ff9a0319212c4045930d75ebd5f1c6e4a89f612ae99a  cert_tm1_4.json.gz
+0f8060719d6b54a532fdf13085345cae081db32c66a60f6e12e20bd5cb91dc08  cert_tm1_5.json.gz
+da94be35d90d54f8eb86a39ce98f18c1b2e602dde98ceaac8292eb497f201808  cert_tp1_5.json.gz
+
+python3 -I -B verify_cuprate_ttprime_hubbard.py rc=0 stderr_bytes=0 stdout_sha256=6963330e6b4f3117dfd84a5fdd08a0d773960a1456ede2bfaaf99e29cc5dcaf4 wall=115s
+python3 -I -O -B verify_cuprate_ttprime_hubbard.py rc=0 stderr_bytes=0 stdout_sha256=6963330e6b4f3117dfd84a5fdd08a0d773960a1456ede2bfaaf99e29cc5dcaf4 wall=113s
+python3 -I -B -W error verify_cuprate_ttprime_hubbard.py rc=0 stderr_bytes=0 stdout_sha256=6963330e6b4f3117dfd84a5fdd08a0d773960a1456ede2bfaaf99e29cc5dcaf4 wall=114s
+
+stdout byte-identical in all three runs
+static scan: assert statements 0, float literals 0, uses of the name float 0
+
+---- stdout ----
+1. D4 has 8 elements, is closed; the convolution identity holds for A1 A2 B1 B2 E
+2. nearest-neighbour and diagonal bonds are invariant; hopping, density and double occupancy identified from the CAR
+   tm1_5      t' =  -1/5  cert_tm1_5.json.gz  408558 bytes  sha256 0f8060719d6b54a532fdf13085345cae081db32c66a60f6e12e20bd5cb91dc08
+   tm1_4      t' =  -1/4  cert_tm1_4.json.gz  412584 bytes  sha256 3acc21be91a5cf036418ff9a0319212c4045930d75ebd5f1c6e4a89f612ae99a
+   tp1_5      t' =   1/5  cert_tp1_5.json.gz  411446 bytes  sha256 da94be35d90d54f8eb86a39ce98f18c1b2e602dde98ceaac8292eb497f201808
+   t0         t' =     0  cert_t0.json.gz  415460 bytes  sha256 afcb8373b4597c9fb9f73bd09b7a3bb8959ab695ef9a4d11fddb5139707da948
+   t0_80orbs  t' =     0  cert_t0_80orbs.json.gz  166871 bytes  sha256 1e07c1df3f3ff78b2411b8857a09530fa5d1a00c42e2d17a902f7381bca14529
+3. operator products by normal ordering of the fermion operators
+   125 seed operators, 126000 products confirmed: tm1_5 tm1_4 tp1_5 t0
+   80 seed operators, 51840 products confirmed: t0_80orbs
+4. exact bounds
+   tm1_5: t' = -1/5, U = 8, n = 7/8
+      blocks 10 (A1:125 A2:63 B1:108 B2:78 E:186 in each sector), every factor with positive integer pivots; 2344 Ward identities confirmed
+      operator classes 11628, of which 11411 carry a rounding residual; total charge 0.000000014919953839; mu = 1.573722998010
+      e >= -10269171417025832604750499 / 12089258196146291747061760
+         = -0.849445950314747142...
+   tm1_4: t' = -1/4, U = 8, n = 7/8
+      blocks 10 (A1:125 A2:63 B1:108 B2:78 E:186 in each sector), every factor with positive integer pivots; 2339 Ward identities confirmed
+      operator classes 11623, of which 11406 carry a rounding residual; total charge 0.000000017548292102; mu = 1.532596847318
+      e >= -8238762450893512026926083 / 9671406556917033397649408
+         = -0.851868071351122358...
+   tp1_5: t' = 1/5, U = 8, n = 7/8
+      blocks 10 (A1:125 A2:63 B1:108 B2:78 E:186 in each sector), every factor with positive integer pivots; 2342 Ward identities confirmed
+      operator classes 11626, of which 11418 carry a rounding residual; total charge 0.000000013870932383; mu = 2.162870030108
+      e >= -269073466601664868292271 / 302231454903657293676544
+         = -0.890289419701327118...
+   t0: t' = 0, U = 8, n = 7/8
+      blocks 10 (A1:125 A2:63 B1:108 B2:78 E:186 in each sector), every factor with positive integer pivots; 2341 Ward identities confirmed
+      operator classes 11625, of which 11402 carry a rounding residual; total charge 0.000000016881057109; mu = 1.815580788126
+      e >= -4138173705709097433413873 / 4835703278458516698824704
+         = -0.855754265184820922...
+   t0_80orbs: t' = 0, U = 8, n = 7/8
+      blocks 10 (A1:80 A2:36 B1:69 B2:45 E:114 in each sector), every factor with positive integer pivots; 909 Ward identities confirmed
+      operator classes 5472, of which 5339 carry a rounding residual; total charge 0.000000009511649664; mu = 1.827396488603
+      e >= -4178090731359259806605745 / 4835703278458516698824704
+         = -0.864008912616969980...
+5. mutations
+   tm1_5       1  claim: B + 2^-30                                     rejected: proves -0.849445950314747, below the claim by 0.000000000931322
+   tm1_5       2  claim: B + 10^-12                                    rejected: proves -0.849445950314747, below the claim by 0.000000000001000
+   tm1_5       3  claim: B + one unit of the numerator                 rejected: proves -0.849445950314747, below the claim by 1 / 12089258196146291747061760
+   tm1_5       4  claim: B with the sign lost                          rejected: proves -0.849445950314747, below the claim by 1.698891900629494
+   tm1_5       5  model: sign of t' flipped                            rejected: proves -4.049445950310006, below the claim by 3.199999999995259
+   tm1_5       6  model: t' = 0, all diagonal bonds dropped            rejected: proves -2.449445950310006, below the claim by 1.599999999995259
+   tm1_5       7  model: t' halved (one of the two diagonals dropped)  rejected: proves -1.649445950310006, below the claim by 0.799999999995259
+   tm1_5       8  model: h.c. sign, + t' instead of - t'               rejected: sign convention of the Hamiltonian
+   tm1_5       9  model: + t instead of - t                            rejected: sign convention of the Hamiltonian
+   tm1_5      10  model: attractive U                                  rejected: sign convention of the Hamiltonian
+   tm1_5      11  model: one diagonal bond direction dropped           rejected: every site has four neighbours of each kind
+   tm1_5      12  model: diagonal bonds replaced by (2,0), (0,2)       rejected: bond length
+   tm1_5      13  model: one diagonal replaced by a knight move        rejected: bond length
+   tm1_5      14  data: U = 6                                          rejected: proves -4.849445950299745, below the claim by 3.999999999984998
+   tm1_5      15  data: U = 10                                         rejected: proves -4.849445950314747, below the claim by 4.000000000000000
+   tm1_5      16  data: density 9/8 (electron doping)                  rejected: proves -0.456015200812200, above the claim by 0.393430749502546
+   tm1_5      17  data: density 1                                      rejected: proves -0.652730575563473, above the claim by 0.196715374751273
+   tm1_5      18  data: density 9/10                                   rejected: proves -0.810102875364492, above the claim by 0.039343074950254
+   tm1_5      19  data: mu + 1                                         rejected: proves -0.849445950314747, below the claim by 9 / 12089258196146291747061760
+   tm1_5      20  data: sign of mu                                     rejected: proves -9.898353188873323, below the claim by 9.048907238558575
+   tm1_5      21  data: scale halved                                   rejected: proves -27.298891900590009, below the claim by 26.449445950275262
+   tm1_5      22  data: scale doubled                                  rejected: proves -13.224722975155585, below the claim by 12.375277024840837
+   tm1_5      23  sector 0 block A1: sign of L[124][19]                rejected: proves -34.433816391741560, below the claim by 33.584370441426812
+   tm1_5      24  sector 0 block A2: sign of L[48][1]                  rejected: proves -2.436760105917138, below the claim by 1.587314155602391
+   tm1_5      25  sector 0 block B1: sign of L[80][0]                  rejected: proves -21.814330265447201, below the claim by 20.964884315132453
+   tm1_5      26  sector 0 block B2: sign of L[48][1]                  rejected: proves -8.524796832826506, below the claim by 7.675350882511759
+   tm1_5      27  sector 0 block E: sign of L[149][1]                  rejected: proves -38.330270944364383, below the claim by 37.480824994049636
+   tm1_5      28  sector 1 block A1: sign of L[12][10]                 rejected: proves -37.672961324465269, below the claim by 36.823515374150522
+   tm1_5      29  sector 1 block A2: sign of L[5][2]                   rejected: proves -1.160931170007073, below the claim by 0.311485219692326
+   tm1_5      30  sector 1 block B1: sign of L[80][9]                  rejected: proves -19.521029540729060, below the claim by 18.671583590414313
+   tm1_5      31  sector 1 block B2: sign of L[8][0]                   rejected: proves -9.936520715843168, below the claim by 9.087074765528421
+   tm1_5      32  sector 1 block E: sign of L[17][11]                  rejected: proves -3.424244664378932, below the claim by 2.574798714064185
+   tm1_5      33  L: last unit of one entry                            rejected: proves -0.849445950312131, above the claim by 0.000000000002615
+   tm1_5      34  L: last unit of one pivot                            rejected: proves -0.849445950322578, below the claim by 0.000000000007831
+   tm1_5      35  L: negative pivot                                    rejected: factor must be lower triangular with positive pivots
+   tm1_5      36  L: zero pivot                                        rejected: factor must be lower triangular with positive pivots
+   tm1_5      37  L: one row removed                                   rejected: columns
+   tm1_5      38  L: one row too short                                 rejected: factor must be lower triangular with positive pivots
+   tm1_5      39  blocks: one column relabelled                        rejected: columns
+   tm1_5      40  blocks: two columns exchanged                        rejected: proves -5.338437549091146, below the claim by 4.488991598776399
+   tm1_5      41  blocks: group label of an E column                   rejected: proves -1.273646082240473, below the claim by 0.424200131925726
+   tm1_5      42  blocks: the two sectors exchanged                    rejected: proves -812.060002657459694, below the claim by 811.210556707144947
+   tm1_5      43  blocks: labels B1 and B2 exchanged                   rejected: proves -98.712280920705477, below the claim by 97.862834970390730
+   tm1_5      44  blocks: one block dropped                            rejected: two sectors, five irreps each
+   tm1_5      45  Ward: sign of the largest multiplier                 rejected: proves -106.294143286430659, below the claim by 105.444697336115912
+   tm1_5      46  Ward: multiplier + 1                                 rejected: proves -0.849445950314747, below the claim by 3 / 94447329657392904273920
+   tm1_5      47  Ward: one identity dropped                           rejected: proves -53.571794618372698, below the claim by 52.722348668057951
+   tm1_5      48  Ward: all identities dropped                         rejected: proves -346.619695922813163, below the claim by 345.770249972498416
+   tm1_5      49  Ward: one site moved                                 rejected: proves -106.294143286408435, below the claim by 105.444697336093688
+   tm1_5      50  Ward: repeated index in the triple                   rejected: Ward triple
+   tm1_5      51  Ward: index out of range                             rejected: Ward triple
+   tm1_5      52  orbits: last one dropped                             rejected: column range
+   tm1_5      53  orbits: one duplicated over another                  rejected: repeated seed
+   tm1_5      54  orbits: annihilator of one seed moved                rejected: proves -1.748547326775193, below the claim by 0.899101376460446
+   tm1_5      55  orbits: the pair of one seed reversed                rejected: proves -1.744783028893188, below the claim by 0.895337078578441
+   tm1_5      56  orbits: two seeds exchanged                          rejected: proves -3.209322729706727, below the claim by 2.359876779391980
+   tm1_5      57  CAR: operators commute instead of anticommuting      rejected: product rule disagrees with the anticommutation relations
+   tm1_5      58  CAR: {c, c+} = 0                                     rejected: product rule disagrees with the anticommutation relations
+   tm1_5      59  CAR: {c, c+} = 2                                     rejected: product rule disagrees with the anticommutation relations
+   tm1_5      60  CAR: {c, c+} = -1                                    rejected: product rule disagrees with the anticommutation relations
+   tm1_5      61  spin: one species only                               rejected: E(D) is not invariant under spin flip
+   tm1_5      62  spin: relative sign between the species              rejected: E(D) is not invariant under spin flip
+   tm1_5      63  spin: anticommutator summed over one species         rejected: product rule disagrees with the anticommutation relations
+   tm1_5      64  product: sign of the exchange term                   rejected: product rule disagrees with the anticommutation relations
+   tm1_5      65  product: no contractions                             rejected: product rule disagrees with the anticommutation relations
+   tm1_5      66  product: at most one contraction                     rejected: product rule disagrees with the anticommutation relations
+   tm1_5      67  group: one element repeated                          rejected: the point group must be the eight elements of D4
+   tm1_5      68  group: a shear instead of a reflection               rejected: the point group must be the eight elements of D4
+   tm1_5      69  group: two elements exchanged in the numbering       rejected: proves -83.407915084514435, below the claim by 82.558469134199688
+   tm1_5      70  irreps: one wrong character of B1                    rejected: convolution identity B1
+   tm1_5      71  irreps: E not normalised                             rejected: convolution identity E
+   tm1_5: 71 of 71 mutations rejected
+   tm1_4       1  claim: B + 2^-30                                     rejected: proves -0.851868071351122, below the claim by 0.000000000931322
+   tm1_4       2  claim: B + 10^-12                                    rejected: proves -0.851868071351122, below the claim by 0.000000000001000
+   tm1_4       3  claim: B + one unit of the numerator                 rejected: proves -0.851868071351122, below the claim by 1 / 9671406556917033397649408
+   tm1_4       4  claim: B with the sign lost                          rejected: proves -0.851868071351122, below the claim by 1.703736142702244
+   tm1_4       5  model: sign of t' flipped                            rejected: proves -4.851868071351122, below the claim by 4.000000000000000
+   tm1_4       6  model: t' = 0, all diagonal bonds dropped            rejected: proves -2.851868071351122, below the claim by 2.000000000000000
+   tm1_4       7  model: t' halved (one of the two diagonals dropped)  rejected: proves -1.851868071351122, below the claim by 1.000000000000000
+   tm1_4       8  model: h.c. sign, + t' instead of - t'               rejected: sign convention of the Hamiltonian
+   tm1_4       9  model: + t instead of - t                            rejected: sign convention of the Hamiltonian
+   tm1_4      10  model: attractive U                                  rejected: sign convention of the Hamiltonian
+   tm1_4      11  model: one diagonal bond direction dropped           rejected: every site has four neighbours of each kind
+   tm1_4      12  model: diagonal bonds replaced by (2,0), (0,2)       rejected: bond length
+   tm1_4      13  model: one diagonal replaced by a knight move        rejected: bond length
+   tm1_4      14  data: U = 6                                          rejected: proves -4.851868071311579, below the claim by 3.999999999960457
+   tm1_4      15  data: U = 10                                         rejected: proves -4.851868071351122, below the claim by 4.000000000000000
+   tm1_4      16  data: density 9/8 (electron doping)                  rejected: proves -0.468718859521444, above the claim by 0.383149211829677
+   tm1_4      17  data: density 1                                      rejected: proves -0.660293465436283, above the claim by 0.191574605914838
+   tm1_4      18  data: density 9/10                                   rejected: proves -0.813553150168154, above the claim by 0.038314921182967
+   tm1_4      19  data: mu + 1                                         rejected: proves -0.851868071351122, below the claim by 9 / 9671406556917033397649408
+   tm1_4      20  data: sign of mu                                     rejected: proves -9.664299943433715, below the claim by 8.812431872082593
+   tm1_4      21  data: scale halved                                   rejected: proves -27.703736142623159, below the claim by 26.851868071272036
+   tm1_4      22  data: scale doubled                                  rejected: proves -13.425934035663787, below the claim by 12.574065964312665
+   tm1_4      23  sector 0 block A1: sign of L[124][19]                rejected: proves -42.053709312378132, below the claim by 41.201841241027009
+   tm1_4      24  sector 0 block A2: sign of L[17][3]                  rejected: proves -1.619238359417692, below the claim by 0.767370288066570
+   tm1_4      25  sector 0 block B1: sign of L[80][8]                  rejected: proves -21.242940728656191, below the claim by 20.391072657305069
+   tm1_4      26  sector 0 block B2: sign of L[48][5]                  rejected: proves -6.107457905771497, below the claim by 5.255589834420374
+   tm1_4      27  sector 0 block E: sign of L[149][1]                  rejected: proves -30.855818374226430, below the claim by 30.003950302875308
+   tm1_4      28  sector 1 block A1: sign of L[12][10]                 rejected: proves -33.421390750258752, below the claim by 32.569522678907630
+   tm1_4      29  sector 1 block A2: sign of L[5][2]                   rejected: proves -1.198722411328276, below the claim by 0.346854339977154
+   tm1_4      30  sector 1 block B1: sign of L[9][3]                   rejected: proves -8.916792245968097, below the claim by 8.064924174616975
+   tm1_4      31  sector 1 block B2: sign of L[8][0]                   rejected: proves -9.272843627129362, below the claim by 8.420975555778240
+   tm1_4      32  sector 1 block E: sign of L[149][5]                  rejected: proves -9.339688468769050, below the claim by 8.487820397417928
+   tm1_4      33  L: last unit of one entry                            rejected: proves -0.851868071355189, below the claim by 0.000000000004067
+   tm1_4      34  L: last unit of one pivot                            rejected: proves -0.851868071355720, below the claim by 0.000000000004597
+   tm1_4      35  L: negative pivot                                    rejected: factor must be lower triangular with positive pivots
+   tm1_4      36  L: zero pivot                                        rejected: factor must be lower triangular with positive pivots
+   tm1_4      37  L: one row removed                                   rejected: columns
+   tm1_4      38  L: one row too short                                 rejected: factor must be lower triangular with positive pivots
+   tm1_4      39  blocks: one column relabelled                        rejected: columns
+   tm1_4      40  blocks: two columns exchanged                        rejected: proves -5.020751570348964, below the claim by 4.168883498997842
+   tm1_4      41  blocks: group label of an E column                   rejected: proves -1.253492133684801, below the claim by 0.401624062333679
+   tm1_4      42  blocks: the two sectors exchanged                    rejected: proves -832.839110381933178, below the claim by 831.987242310582055
+   tm1_4      43  blocks: labels B1 and B2 exchanged                   rejected: proves -107.057034803779573, below the claim by 106.205166732428451
+   tm1_4      44  blocks: one block dropped                            rejected: two sectors, five irreps each
+   tm1_4      45  Ward: sign of the largest multiplier                 rejected: proves -113.678067559802464, below the claim by 112.826199488451342
+   tm1_4      46  Ward: multiplier + 1                                 rejected: proves -0.851868071351122, below the claim by 3 / 75557863725914323419136
+   tm1_4      47  Ward: one identity dropped                           rejected: proves -57.264967815576789, below the claim by 56.413099744225666
+   tm1_4      48  Ward: all identities dropped                         rejected: proves -355.619759606258275, below the claim by 354.767891534907152
+   tm1_4      49  Ward: one site moved                                 rejected: proves -113.678067559802461, below the claim by 112.826199488451338
+   tm1_4      50  Ward: repeated index in the triple                   rejected: Ward triple
+   tm1_4      51  Ward: index out of range                             rejected: Ward triple
+   tm1_4      52  orbits: last one dropped                             rejected: column range
+   tm1_4      53  orbits: one duplicated over another                  rejected: repeated seed
+   tm1_4      54  orbits: annihilator of one seed moved                rejected: proves -1.873444661555562, below the claim by 1.021576590204440
+   tm1_4      55  orbits: the pair of one seed reversed                rejected: proves -1.874037505721126, below the claim by 1.022169434370003
+   tm1_4      56  orbits: two seeds exchanged                          rejected: proves -3.184793968203765, below the claim by 2.332925896852642
+   tm1_4      57  CAR: operators commute instead of anticommuting      rejected: product rule disagrees with the anticommutation relations
+   tm1_4      58  CAR: {c, c+} = 0                                     rejected: product rule disagrees with the anticommutation relations
+   tm1_4      59  CAR: {c, c+} = 2                                     rejected: product rule disagrees with the anticommutation relations
+   tm1_4      60  CAR: {c, c+} = -1                                    rejected: product rule disagrees with the anticommutation relations
+   tm1_4      61  spin: one species only                               rejected: E(D) is not invariant under spin flip
+   tm1_4      62  spin: relative sign between the species              rejected: E(D) is not invariant under spin flip
+   tm1_4      63  spin: anticommutator summed over one species         rejected: product rule disagrees with the anticommutation relations
+   tm1_4      64  product: sign of the exchange term                   rejected: product rule disagrees with the anticommutation relations
+   tm1_4      65  product: no contractions                             rejected: product rule disagrees with the anticommutation relations
+   tm1_4      66  product: at most one contraction                     rejected: product rule disagrees with the anticommutation relations
+   tm1_4      67  group: one element repeated                          rejected: the point group must be the eight elements of D4
+   tm1_4      68  group: a shear instead of a reflection               rejected: the point group must be the eight elements of D4
+   tm1_4      69  group: two elements exchanged in the numbering       rejected: proves -81.329407150635598, below the claim by 80.477539079284475
+   tm1_4      70  irreps: one wrong character of B1                    rejected: convolution identity B1
+   tm1_4      71  irreps: E not normalised                             rejected: convolution identity E
+   tm1_4: 71 of 71 mutations rejected
+   tp1_5       1  claim: B + 2^-30                                     rejected: proves -0.890289419701327, below the claim by 0.000000000931322
+   tp1_5       2  claim: B + 10^-12                                    rejected: proves -0.890289419701327, below the claim by 0.000000000001000
+   tp1_5       3  claim: B + one unit of the numerator                 rejected: proves -0.890289419701327, below the claim by 1 / 302231454903657293676544
+   tp1_5       4  claim: B with the sign lost                          rejected: proves -0.890289419701327, below the claim by 1.780578839402654
+   tp1_5       5  model: sign of t' flipped                            rejected: proves -4.090289419682602, below the claim by 3.199999999981275
+   tp1_5       6  model: t' = 0, all diagonal bonds dropped            rejected: proves -2.490289419682602, below the claim by 1.599999999981275
+   tp1_5       7  model: t' halved (one of the two diagonals dropped)  rejected: proves -1.690289419682602, below the claim by 0.799999999981275
+   tp1_5       8  model: h.c. sign, + t' instead of - t'               rejected: sign convention of the Hamiltonian
+   tp1_5       9  model: + t instead of - t                            rejected: sign convention of the Hamiltonian
+   tp1_5      10  model: attractive U                                  rejected: sign convention of the Hamiltonian
+   tp1_5      11  model: one diagonal bond direction dropped           rejected: every site has four neighbours of each kind
+   tp1_5      12  model: diagonal bonds replaced by (2,0), (0,2)       rejected: bond length
+   tp1_5      13  model: one diagonal replaced by a knight move        rejected: bond length
+   tp1_5      14  data: U = 6                                          rejected: proves -4.890289419701327, below the claim by 4.000000000000000
+   tp1_5      15  data: U = 10                                         rejected: proves -4.890289419697490, below the claim by 3.999999999996163
+   tp1_5      16  data: density 9/8 (electron doping)                  rejected: proves -0.349571912174297, above the claim by 0.540717507527030
+   tp1_5      17  data: density 1                                      rejected: proves -0.619930665937812, above the claim by 0.270358753763515
+   tp1_5      18  data: density 9/10                                   rejected: proves -0.836217668948624, above the claim by 0.054071750752703
+   tp1_5      19  data: mu + 1                                         rejected: proves -0.890289419701327, below the claim by 9 / 12089258196146291747061760
+   tp1_5      20  data: sign of mu                                     rejected: proves -13.326792092823018, below the claim by 12.436502673121691
+   tp1_5      21  data: scale halved                                   rejected: proves -27.380578839347910, below the claim by 26.490289419646583
+   tp1_5      22  data: scale doubled                                  rejected: proves -13.245144709848745, below the claim by 12.354855290147418
+   tp1_5      23  sector 0 block A1: sign of L[93][7]                  rejected: proves -36.079505206480100, below the claim by 35.189215786778773
+   tp1_5      24  sector 0 block A2: sign of L[47][1]                  rejected: proves -1.377636527318064, below the claim by 0.487347107616737
+   tp1_5      25  sector 0 block B1: sign of L[80][4]                  rejected: proves -14.287570797580019, below the claim by 13.397281377878692
+   tp1_5      26  sector 0 block B2: sign of L[48][5]                  rejected: proves -8.851604234408962, below the claim by 7.961314814707635
+   tp1_5      27  sector 0 block E: sign of L[108][10]                 rejected: proves -22.893954433681131, below the claim by 22.003665013979803
+   tp1_5      28  sector 1 block A1: sign of L[12][10]                 rejected: proves -28.379414558495371, below the claim by 27.489125138794044
+   tp1_5      29  sector 1 block A2: sign of L[5][2]                   rejected: proves -0.986782321367392, below the claim by 0.096492901666065
+   tp1_5      30  sector 1 block B1: sign of L[80][6]                  rejected: proves -22.762812237952673, below the claim by 21.872522818251346
+   tp1_5      31  sector 1 block B2: sign of L[8][1]                   rejected: proves -9.187637359661613, below the claim by 8.297347939960286
+   tp1_5      32  sector 1 block E: sign of L[17][1]                   rejected: proves -17.576147288011535, below the claim by 16.685857868310207
+   tp1_5      33  L: last unit of one entry                            rejected: proves -0.890289419713612, below the claim by 0.000000000012285
+   tp1_5      34  L: last unit of one pivot                            rejected: proves -0.890289419713014, below the claim by 0.000000000011687
+   tp1_5      35  L: negative pivot                                    rejected: factor must be lower triangular with positive pivots
+   tp1_5      36  L: zero pivot                                        rejected: factor must be lower triangular with positive pivots
+   tp1_5      37  L: one row removed                                   rejected: columns
+   tp1_5      38  L: one row too short                                 rejected: factor must be lower triangular with positive pivots
+   tp1_5      39  blocks: one column relabelled                        rejected: columns
+   tp1_5      40  blocks: two columns exchanged                        rejected: proves -2.606620117058744, below the claim by 1.716330697357417
+   tp1_5      41  blocks: group label of an E column                   rejected: proves -1.520498610350403, below the claim by 0.630209190649076
+   tp1_5      42  blocks: the two sectors exchanged                    rejected: proves -622.430015305784160, below the claim by 621.539725886082833
+   tp1_5      43  blocks: labels B1 and B2 exchanged                   rejected: proves -102.590485947096913, below the claim by 101.700196527395586
+   tp1_5      44  blocks: one block dropped                            rejected: two sectors, five irreps each
+   tp1_5      45  Ward: sign of the largest multiplier                 rejected: proves -76.113519217731090, below the claim by 75.223229798029763
+   tp1_5      46  Ward: multiplier + 1                                 rejected: proves -0.890289419701327, above the claim by 3 / 94447329657392904273920
+   tp1_5      47  Ward: one identity dropped                           rejected: proves -38.501904318716208, below the claim by 37.611614899014881
+   tp1_5      48  Ward: all identities dropped                         rejected: proves -267.579882899499530, below the claim by 266.689593479798203
+   tp1_5      49  Ward: one site moved                                 rejected: proves -76.113519217670916, below the claim by 75.223229797969588
+   tp1_5      50  Ward: repeated index in the triple                   rejected: Ward triple
+   tp1_5      51  Ward: index out of range                             rejected: Ward triple
+   tp1_5      52  orbits: last one dropped                             rejected: column range
+   tp1_5      53  orbits: one duplicated over another                  rejected: repeated seed
+   tp1_5      54  orbits: annihilator of one seed moved                rejected: proves -2.479840600717073, below the claim by 1.589551181015746
+   tp1_5      55  orbits: the pair of one seed reversed                rejected: proves -2.463022127939491, below the claim by 1.572732708238164
+   tp1_5      56  orbits: two seeds exchanged                          rejected: proves -2.744124957347782, below the claim by 1.853835537646455
+   tp1_5      57  CAR: operators commute instead of anticommuting      rejected: product rule disagrees with the anticommutation relations
+   tp1_5      58  CAR: {c, c+} = 0                                     rejected: product rule disagrees with the anticommutation relations
+   tp1_5      59  CAR: {c, c+} = 2                                     rejected: product rule disagrees with the anticommutation relations
+   tp1_5      60  CAR: {c, c+} = -1                                    rejected: product rule disagrees with the anticommutation relations
+   tp1_5      61  spin: one species only                               rejected: E(D) is not invariant under spin flip
+   tp1_5      62  spin: relative sign between the species              rejected: E(D) is not invariant under spin flip
+   tp1_5      63  spin: anticommutator summed over one species         rejected: product rule disagrees with the anticommutation relations
+   tp1_5      64  product: sign of the exchange term                   rejected: product rule disagrees with the anticommutation relations
+   tp1_5      65  product: no contractions                             rejected: product rule disagrees with the anticommutation relations
+   tp1_5      66  product: at most one contraction                     rejected: product rule disagrees with the anticommutation relations
+   tp1_5      67  group: one element repeated                          rejected: the point group must be the eight elements of D4
+   tp1_5      68  group: a shear instead of a reflection               rejected: the point group must be the eight elements of D4
+   tp1_5      69  group: two elements exchanged in the numbering       rejected: proves -79.532510061020348, below the claim by 78.642220641319021
+   tp1_5      70  irreps: one wrong character of B1                    rejected: convolution identity B1
+   tp1_5      71  irreps: E not normalised                             rejected: convolution identity E
+   tp1_5: 71 of 71 mutations rejected
+   t0          1  claim: B + 2^-30                                     rejected: proves -0.855754265184820, below the claim by 0.000000000931322
+   t0          2  claim: B + 10^-12                                    rejected: proves -0.855754265184820, below the claim by 0.000000000001000
+   t0          3  claim: B + one unit of the numerator                 rejected: proves -0.855754265184820, below the claim by 1 / 4835703278458516698824704
+   t0          4  claim: B with the sign lost                          rejected: proves -0.855754265184820, below the claim by 1.711508530369641
+   t0          5  model: t' = 1/4                                      rejected: proves -2.855754265184820, below the claim by 2.000000000000000
+   t0          6  model: t' = -1/4                                     rejected: proves -2.855754265174751, below the claim by 1.999999999989930
+   t0          7  model: h.c. sign, + t' instead of - t'               rejected: sign convention of the Hamiltonian
+   t0          8  model: + t instead of - t                            rejected: sign convention of the Hamiltonian
+   t0          9  model: attractive U                                  rejected: sign convention of the Hamiltonian
+   t0         10  model: one diagonal bond direction dropped           rejected: every site has four neighbours of each kind
+   t0         11  model: diagonal bonds replaced by (2,0), (0,2)       rejected: bond length
+   t0         12  model: one diagonal replaced by a knight move        rejected: bond length
+   t0         13  data: U = 6                                          rejected: proves -4.855754265184820, below the claim by 4.000000000000000
+   t0         14  data: U = 10                                         rejected: proves -4.855754265138769, below the claim by 3.999999999953948
+   t0         15  data: density 9/8 (electron doping)                  rejected: proves -0.401859068153097, above the claim by 0.453895197031723
+   t0         16  data: density 1                                      rejected: proves -0.628806666668959, above the claim by 0.226947598515861
+   t0         17  data: density 9/10                                   rejected: proves -0.810364745481648, above the claim by 0.045389519703172
+   t0         18  data: mu + 1                                         rejected: proves -0.855754265184820, below the claim by 9 / 9671406556917033397649408
+   t0         19  data: sign of mu                                     rejected: proves -11.295343796914464, below the claim by 10.439589531729643
+   t0         20  data: scale halved                                   rejected: proves -25.711508530369641, below the claim by 24.855754265184820
+   t0         21  data: scale doubled                                  rejected: proves -12.427877132566389, below the claim by 11.572122867381568
+   t0         22  sector 0 block A1: sign of L[124][9]                 rejected: proves -57.414882136480813, below the claim by 56.559127871295992
+   t0         23  sector 0 block A2: sign of L[43][0]                  rejected: proves -2.040035015415884, below the claim by 1.184280750231063
+   t0         24  sector 0 block B1: sign of L[80][7]                  rejected: proves -10.261671645324662, below the claim by 9.405917380139841
+   t0         25  sector 0 block B2: sign of L[48][1]                  rejected: proves -8.106919246016542, below the claim by 7.251164980831721
+   t0         26  sector 0 block E: sign of L[149][4]                  rejected: proves -26.457163454487631, below the claim by 25.601409189302810
+   t0         27  sector 1 block A1: sign of L[12][10]                 rejected: proves -44.677857561663426, below the claim by 43.822103296478605
+   t0         28  sector 1 block A2: sign of L[5][1]                   rejected: proves -0.934057597544004, below the claim by 0.078303332359183
+   t0         29  sector 1 block B1: sign of L[80][4]                  rejected: proves -16.290876295702698, below the claim by 15.435122030517877
+   t0         30  sector 1 block B2: sign of L[8][0]                   rejected: proves -11.099140052798160, below the claim by 10.243385787613339
+   t0         31  sector 1 block E: sign of L[17][8]                   rejected: proves -13.551876897593088, below the claim by 12.696122632408267
+   t0         32  L: last unit of one entry                            rejected: proves -0.855754265202338, below the claim by 0.000000000017517
+   t0         33  L: last unit of one pivot                            rejected: proves -0.855754265204081, below the claim by 0.000000000019260
+   t0         34  L: negative pivot                                    rejected: factor must be lower triangular with positive pivots
+   t0         35  L: zero pivot                                        rejected: factor must be lower triangular with positive pivots
+   t0         36  L: one row removed                                   rejected: columns
+   t0         37  L: one row too short                                 rejected: factor must be lower triangular with positive pivots
+   t0         38  blocks: one column relabelled                        rejected: columns
+   t0         39  blocks: two columns exchanged                        rejected: proves -5.477859796881829, below the claim by 4.622105531697008
+   t0         40  blocks: group label of an E column                   rejected: proves -1.552774044422411, below the claim by 0.697019779237590
+   t0         41  blocks: the two sectors exchanged                    rejected: proves -722.480243143656943, below the claim by 721.624488878472122
+   t0         42  blocks: labels B1 and B2 exchanged                   rejected: proves -102.974294793791642, below the claim by 102.118540528606821
+   t0         43  blocks: one block dropped                            rejected: two sectors, five irreps each
+   t0         44  Ward: sign of the largest multiplier                 rejected: proves -82.488296908129709, below the claim by 81.632542642944889
+   t0         45  Ward: multiplier + 1                                 rejected: proves -0.855754265184820, below the claim by 3 / 75557863725914323419136
+   t0         46  Ward: one identity dropped                           rejected: proves -41.672025586657260, below the claim by 40.816271321472439
+   t0         47  Ward: all identities dropped                         rejected: proves -322.321391588378183, below the claim by 321.465637323193363
+   t0         48  Ward: one site moved                                 rejected: proves -82.488296908129703, below the claim by 81.632542642944882
+   t0         49  Ward: repeated index in the triple                   rejected: Ward triple
+   t0         50  Ward: index out of range                             rejected: Ward triple
+   t0         51  orbits: last one dropped                             rejected: column range
+   t0         52  orbits: one duplicated over another                  rejected: repeated seed
+   t0         53  orbits: annihilator of one seed moved                rejected: proves -1.681873167933403, below the claim by 0.826118902748582
+   t0         54  orbits: the pair of one seed reversed                rejected: proves -1.678510905716823, below the claim by 0.822756640532002
+   t0         55  orbits: two seeds exchanged                          rejected: proves -3.070596673507126, below the claim by 2.214842408322305
+   t0         56  CAR: operators commute instead of anticommuting      rejected: product rule disagrees with the anticommutation relations
+   t0         57  CAR: {c, c+} = 0                                     rejected: product rule disagrees with the anticommutation relations
+   t0         58  CAR: {c, c+} = 2                                     rejected: product rule disagrees with the anticommutation relations
+   t0         59  CAR: {c, c+} = -1                                    rejected: product rule disagrees with the anticommutation relations
+   t0         60  spin: one species only                               rejected: E(D) is not invariant under spin flip
+   t0         61  spin: relative sign between the species              rejected: E(D) is not invariant under spin flip
+   t0         62  spin: anticommutator summed over one species         rejected: product rule disagrees with the anticommutation relations
+   t0         63  product: sign of the exchange term                   rejected: product rule disagrees with the anticommutation relations
+   t0         64  product: no contractions                             rejected: product rule disagrees with the anticommutation relations
+   t0         65  product: at most one contraction                     rejected: product rule disagrees with the anticommutation relations
+   t0         66  group: one element repeated                          rejected: the point group must be the eight elements of D4
+   t0         67  group: a shear instead of a reflection               rejected: the point group must be the eight elements of D4
+   t0         68  group: two elements exchanged in the numbering       rejected: proves -77.437496275978993, below the claim by 76.581742010794172
+   t0         69  irreps: one wrong character of B1                    rejected: convolution identity B1
+   t0         70  irreps: E not normalised                             rejected: convolution identity E
+   t0: 70 of 70 mutations rejected
+   t0_80orbs   1  claim: B + 2^-30                                     rejected: proves -0.864008912616969, below the claim by 0.000000000931322
+   t0_80orbs   2  claim: B + 10^-12                                    rejected: proves -0.864008912616969, below the claim by 0.000000000001000
+   t0_80orbs   3  claim: B + one unit of the numerator                 rejected: proves -0.864008912616969, below the claim by 1 / 4835703278458516698824704
+   t0_80orbs   4  claim: B with the sign lost                          rejected: proves -0.864008912616969, below the claim by 1.728017825233939
+   t0_80orbs   5  model: t' = 1/4                                      rejected: proves -2.864008912609118, below the claim by 1.999999999992148
+   t0_80orbs   6  model: t' = -1/4                                     rejected: proves -2.864008912616969, below the claim by 2.000000000000000
+   t0_80orbs   7  model: h.c. sign, + t' instead of - t'               rejected: sign convention of the Hamiltonian
+   t0_80orbs   8  model: + t instead of - t                            rejected: sign convention of the Hamiltonian
+   t0_80orbs   9  model: attractive U                                  rejected: sign convention of the Hamiltonian
+   t0_80orbs  10  model: one diagonal bond direction dropped           rejected: every site has four neighbours of each kind
+   t0_80orbs  11  model: diagonal bonds replaced by (2,0), (0,2)       rejected: bond length
+   t0_80orbs  12  model: one diagonal replaced by a knight move        rejected: bond length
+   t0_80orbs  13  data: U = 6                                          rejected: proves -4.864008912616969, below the claim by 4.000000000000000
+   t0_80orbs  14  data: U = 10                                         rejected: proves -4.864008912586639, below the claim by 3.999999999969669
+   t0_80orbs  15  data: density 9/8 (electron doping)                  rejected: proves -0.407159790465988, above the claim by 0.456849122150981
+   t0_80orbs  16  data: density 1                                      rejected: proves -0.635584351541479, above the claim by 0.228424561075490
+   t0_80orbs  17  data: density 9/10                                   rejected: proves -0.818324000401871, above the claim by 0.045684912215098
+   t0_80orbs  18  data: mu + 1                                         rejected: proves -0.864008912616969, below the claim by 9 / 9671406556917033397649408
+   t0_80orbs  19  data: sign of mu                                     rejected: proves -11.371538722089547, below the claim by 10.507529809472577
+   t0_80orbs  20  data: scale halved                                   rejected: proves -25.728017825233939, below the claim by 24.864008912616969
+   t0_80orbs  21  data: scale doubled                                  rejected: proves -12.432004456292275, below the claim by 11.567995543675305
+   t0_80orbs  22  sector 0 block A1: sign of L[79][6]                  rejected: proves -70.007528854011149, below the claim by 69.143519941394179
+   t0_80orbs  23  sector 0 block A2: sign of L[9][0]                   rejected: proves -1.815381358909824, below the claim by 0.951372446292854
+   t0_80orbs  24  sector 0 block B1: sign of L[45][0]                  rejected: proves -13.809557494038216, below the claim by 12.945548581421246
+   t0_80orbs  25  sector 0 block B2: sign of L[24][3]                  rejected: proves -3.918577478547606, below the claim by 3.054568565930636
+   t0_80orbs  26  sector 0 block E: sign of L[83][2]                   rejected: proves -17.638880078851293, below the claim by 16.774871166234323
+   t0_80orbs  27  sector 1 block A1: sign of L[78][9]                  rejected: proves -75.076884759761194, below the claim by 74.212875847144224
+   t0_80orbs  28  sector 1 block A2: sign of L[3][0]                   rejected: proves -1.176971694790887, below the claim by 0.312962782173917
+   t0_80orbs  29  sector 1 block B1: sign of L[45][6]                  rejected: proves -19.906619307921970, below the claim by 19.042610395305000
+   t0_80orbs  30  sector 1 block B2: sign of L[6][2]                   rejected: proves -5.607890504821463, below the claim by 4.743881592204493
+   t0_80orbs  31  sector 1 block E: sign of L[12][6]                   rejected: proves -6.592706558655578, below the claim by 5.728697646038608
+   t0_80orbs  32  L: last unit of one entry                            rejected: proves -0.864008912623548, below the claim by 0.000000000006578
+   t0_80orbs  33  L: last unit of one pivot                            rejected: proves -0.864008912634419, below the claim by 0.000000000017449
+   t0_80orbs  34  L: negative pivot                                    rejected: factor must be lower triangular with positive pivots
+   t0_80orbs  35  L: zero pivot                                        rejected: factor must be lower triangular with positive pivots
+   t0_80orbs  36  L: one row removed                                   rejected: columns
+   t0_80orbs  37  L: one row too short                                 rejected: factor must be lower triangular with positive pivots
+   t0_80orbs  38  blocks: one column relabelled                        rejected: columns
+   t0_80orbs  39  blocks: two columns exchanged                        rejected: proves -1.447647270200657, below the claim by 0.583638357583687
+   t0_80orbs  40  blocks: group label of an E column                   rejected: proves -1.686356733294990, below the claim by 0.822347820678020
+   t0_80orbs  41  blocks: the two sectors exchanged                    rejected: proves -690.825652494904992, below the claim by 689.961643582288022
+   t0_80orbs  42  blocks: labels B1 and B2 exchanged                   rejected: proves -67.699466599637659, below the claim by 66.835457687020689
+   t0_80orbs  43  blocks: one block dropped                            rejected: two sectors, five irreps each
+   t0_80orbs  44  Ward: sign of the largest multiplier                 rejected: proves -84.904452168568461, below the claim by 84.040443255951491
+   t0_80orbs  45  Ward: multiplier + 1                                 rejected: proves -0.864008912616969, below the claim by 3 / 75557863725914323419136
+   t0_80orbs  46  Ward: one identity dropped                           rejected: proves -42.884230540592711, below the claim by 42.020221627975741
+   t0_80orbs  47  Ward: all identities dropped                         rejected: proves -293.853311368808517, below the claim by 292.989302456191547
+   t0_80orbs  48  Ward: one site moved                                 rejected: proves -84.904452168568461, below the claim by 84.040443255951491
+   t0_80orbs  49  Ward: repeated index in the triple                   rejected: Ward triple
+   t0_80orbs  50  Ward: index out of range                             rejected: Ward triple
+   t0_80orbs  51  orbits: last one dropped                             rejected: column range
+   t0_80orbs  52  orbits: one duplicated over another                  rejected: repeated seed
+   t0_80orbs  53  orbits: annihilator of one seed moved                rejected: proves -2.546451630709740, below the claim by 1.682442718092770
+   t0_80orbs  54  orbits: the pair of one seed reversed                rejected: proves -2.536366080978796, below the claim by 1.672357168361826
+   t0_80orbs  55  orbits: two seeds exchanged                          rejected: proves -1.470088067143939, below the claim by 0.606079154526969
+   t0_80orbs  56  CAR: operators commute instead of anticommuting      rejected: product rule disagrees with the anticommutation relations
+   t0_80orbs  57  CAR: {c, c+} = 0                                     rejected: product rule disagrees with the anticommutation relations
+   t0_80orbs  58  CAR: {c, c+} = 2                                     rejected: product rule disagrees with the anticommutation relations
+   t0_80orbs  59  CAR: {c, c+} = -1                                    rejected: product rule disagrees with the anticommutation relations
+   t0_80orbs  60  spin: one species only                               rejected: E(D) is not invariant under spin flip
+   t0_80orbs  61  spin: relative sign between the species              rejected: E(D) is not invariant under spin flip
+   t0_80orbs  62  spin: anticommutator summed over one species         rejected: product rule disagrees with the anticommutation relations
+   t0_80orbs  63  product: sign of the exchange term                   rejected: product rule disagrees with the anticommutation relations
+   t0_80orbs  64  product: no contractions                             rejected: product rule disagrees with the anticommutation relations
+   t0_80orbs  65  product: at most one contraction                     rejected: product rule disagrees with the anticommutation relations
+   t0_80orbs  66  group: one element repeated                          rejected: the point group must be the eight elements of D4
+   t0_80orbs  67  group: a shear instead of a reflection               rejected: the point group must be the eight elements of D4
+   t0_80orbs  68  group: two elements exchanged in the numbering       rejected: proves -46.230718135962205, below the claim by 45.366709223345235
+   t0_80orbs  69  irreps: one wrong character of B1                    rejected: convolution identity B1
+   t0_80orbs  70  irreps: E not normalised                             rejected: convolution identity E
+   t0_80orbs: 70 of 70 mutations rejected
+6. rigorous upper bounds from open clusters with density 7/8 (exact integer matrices)
+   t' =  -1/4  open 2x2: E0(N=3) in (-2.250000000690, -2.249999999534), E0(N=4) in (-1.320234958805, -1.320234957650)
+               e <= -0.446279369648 (2x2, N = 3 and 4 mixed)    e <= -0.546292000320 (4x2, N = 7; variance 0.000000518361)
+               tm1_4: -0.851868071351 <= e <= -0.546292000320
+   t' =  -1/5  open 2x2: E0(N=3) in (-2.225462227993, -2.225462226837), E0(N=4) in (-1.320234958805, -1.320234957650)
+               e <= -0.443212148060 (2x2, N = 3 and 4 mixed)    e <= -0.546446882141 (4x2, N = 7; variance 0.000000302088)
+               tm1_5: -0.849445950314 <= e <= -0.546446882141
+   t' =     0  open 2x2: E0(N=3) in (-2.324555320839, -2.324555319684), E0(N=4) in (-1.320234958805, -1.320234957650)
+               e <= -0.455598784666 (2x2, N = 3 and 4 mixed)    e <= -0.550772920953 (4x2, N = 7; variance 0.000011258914)
+               t0: -0.855754265184 <= e <= -0.550772920953
+               t0_80orbs: -0.864008912616 <= e <= -0.550772920953
+   t' =   1/5  open 2x2: E0(N=3) in (-2.447309655603, -2.447309654447), E0(N=4) in (-1.320234958805, -1.320234957650)
+               e <= -0.470943076512 (2x2, N = 3 and 4 mixed)    e <= -0.571011143171 (4x2, N = 7; variance 0.000086076319)
+               tp1_5: -0.890289419701 <= e <= -0.571011143171
+   particle-hole asymmetry on the open 2x2 cluster, N = 3: E0(t'=1/5) < -2.447309654447 < -2.225462227993 < E0(t'=-1/5)
+7. t0: t' = 0 bound minus PR #33 bound = 0.008254647432
+7. t0_80orbs: t' = 0 bound minus PR #33 bound = 0.000000000000
+PASS: 5 certificates, 353 mutations rejected
+   e(t'=-1/5, U=8, n=7/8) >= -10269171417025832604750499/12089258196146291747061760
+   e(t'=-1/4, U=8, n=7/8) >= -8238762450893512026926083/9671406556917033397649408
+   e(t'=1/5, U=8, n=7/8) >= -269073466601664868292271/302231454903657293676544
+   e(t'=0, U=8, n=7/8) >= -4138173705709097433413873/4835703278458516698824704
+   e(t'=0, U=8, n=7/8) >= -4178090731359259806605745/4835703278458516698824704

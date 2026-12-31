@@ -1,0 +1,36 @@
+ok   torus 3x3 t'=-0.20 real space = eps(k) max diff 2e-15 ; with flipped t' it would be 1.600
+ok   torus 3x3 t'=-0.25 real space = eps(k) max diff 2e-15 ; with flipped t' it would be 2.000
+ok   torus 3x3 t'=+0.20 real space = eps(k) max diff 1e-15 ; with flipped t' it would be 1.600
+ok   torus 4x4 t'=-0.20 real space = eps(k) max diff 2e-15 ; with flipped t' it would be 1.600
+ok   torus 4x4 t'=-0.25 real space = eps(k) max diff 3e-15 ; with flipped t' it would be 2.000
+ok   torus 4x4 t'=+0.20 real space = eps(k) max diff 2e-15 ; with flipped t' it would be 1.600
+ok   torus 5x5 t'=-0.20 real space = eps(k) max diff 3e-15 ; with flipped t' it would be 1.600
+ok   torus 5x5 t'=-0.25 real space = eps(k) max diff 4e-15 ; with flipped t' it would be 2.000
+ok   torus 5x5 t'=+0.20 real space = eps(k) max diff 4e-15 ; with flipped t' it would be 1.600
+ok   torus 6x6 t'=-0.20 real space = eps(k) max diff 3e-15 ; with flipped t' it would be 1.600
+ok   torus 6x6 t'=-0.25 real space = eps(k) max diff 3e-15 ; with flipped t' it would be 2.000
+ok   torus 6x6 t'=+0.20 real space = eps(k) max diff 4e-15 ; with flipped t' it would be 1.600
+ok   open 2x2 t'=-0.20 N=(2,1) U=0: many-body ED = filled levels -3.8000000000
+ok   open 2x2 t'=-0.20 N=(2,2) U=0: many-body ED = filled levels -4.0000000000
+ok   open 2x2 t'=+0.20 N=(2,1) U=0: many-body ED = filled levels -4.2000000000
+ok   open 2x2 t'=+0.20 N=(2,2) U=0: many-body ED = filled levels -4.0000000000
+ok   open 4x2 t'=-0.20 N=(2,1) U=0: many-body ED = filled levels -6.0832815730
+ok   open 4x2 t'=-0.20 N=(2,2) U=0: many-body ED = filled levels -7.5777087640
+ok   open 4x2 t'=+0.20 N=(2,1) U=0: many-body ED = filled levels -7.6249223595
+ok   open 4x2 t'=+0.20 N=(2,2) U=0: many-body ED = filled levels -9.3665631460
+ok   torus sqrt8 t'=-0.20 N=(2,1) U=0: many-body ED = filled levels -7.2000000000
+ok   torus sqrt8 t'=-0.20 N=(2,2) U=0: many-body ED = filled levels -8.0000000000
+ok   torus sqrt8 t'=+0.20 N=(2,1) U=0: many-body ED = filled levels -9.6000000000
+ok   torus sqrt8 t'=+0.20 N=(2,2) U=0: many-body ED = filled levels -9.6000000000
+ok   2x2 U=8 t'=-0.20: E(t',N=3) = E(-t',N=5) + U(3-4) -2.22546223 ; E(-t',N=3) = -2.44730966
+ok   2x2 U=8 t'=-0.25: E(t',N=3) = E(-t',N=5) + U(3-4) -2.25000000 ; E(-t',N=3) = -2.48085776
+ok   2x2 U=8 t'=+0.20: E(t',N=3) = E(-t',N=5) + U(3-4) -2.44730966 ; E(-t',N=3) = -2.22546223
+free fermions, infinite lattice, n=7/8  t'=-0.25 : e(U=0) = -1.5609259
+free fermions, infinite lattice, n=7/8  t'=-0.20 : e(U=0) = -1.5644128
+free fermions, infinite lattice, n=7/8  t'=+0.00 : e(U=0) = -1.6077701
+free fermions, infinite lattice, n=7/8  t'=+0.20 : e(U=0) = -1.6801034
+free fermions, infinite lattice, n=7/8  t'=+0.25 : e(U=0) = -1.7008863
+
+real	0m19.896s
+user	0m9.145s
+sys	0m10.464s

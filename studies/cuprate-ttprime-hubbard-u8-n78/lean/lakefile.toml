@@ -1,0 +1,17 @@
+name = "CuprateHubbard"
+defaultTargets = ["TpM15", "Tp0New", "TpM14", "TpP15"]
+
+[[lean_lib]]
+name = "Hubbard"
+
+[[lean_lib]]
+name = "TpM15"
+
+[[lean_lib]]
+name = "Tp0New"
+
+[[lean_lib]]
+name = "TpM14"
+
+[[lean_lib]]
+name = "TpP15"
