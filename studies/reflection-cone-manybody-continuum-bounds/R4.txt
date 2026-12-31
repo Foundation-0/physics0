@@ -1,0 +1,88 @@
+Python 3.14.8  PYTHONDONTWRITEBYTECODE=1
+-I -B          rc=0 stderr=0 bytes=1836 sha256=38bd5571c1d36c630ee367d17bfc47692f81f1cae49cc188387f5797757e1a4f
+-I -O -B       rc=0 stderr=0 bytes=1836 sha256=38bd5571c1d36c630ee367d17bfc47692f81f1cae49cc188387f5797757e1a4f
+-I -B -W error rc=0 stderr=0 bytes=1836 sha256=38bd5571c1d36c630ee367d17bfc47692f81f1cae49cc188387f5797757e1a4f
+byte parity 3/3 PASS
+{
+ "area": {
+  "coherent_j": "6/5",
+  "equality_rows": 22,
+  "neutral_loss": "32/1125"
+ },
+ "bounds": {
+  "calibration": {
+   "blocks": 5,
+   "bound": "-52863/100000",
+   "factor_sha256": "d510b6b4da7e2d3e498008ee069bb5a7803d5a5e0214bb5fb6c2fd7ce0a25df7",
+   "largest": 70,
+   "pivots": 163,
+   "residual_below": "3/1000000"
+  },
+  "hubbard": {
+   "blocks": 5,
+   "bound": "-517073/800000",
+   "factor_sha256": "35132cab6bc040d9e7e54614b0f8547d214cc6060f84692943ea982fab342f17",
+   "gain_over_door80": "19613/160000",
+   "largest": 870,
+   "pivots": 4070,
+   "residual_below": "8301/1000000"
+  },
+  "j1j2": {
+   "blocks": 7,
+   "bound": "-10451/20000",
+   "factor_sha256": "6716ced14f4c580a473bc22b0a101d43e9734cd4e53500a248d34cc4b7baa4c0",
+   "gain_over_door80": "1018969/100000000",
+   "largest": 924,
+   "pivots": 2510,
+   "residual_below": "53/1000000"
+  },
+  "square": {
+   "blocks": 7,
+   "bound": "-4307/6250",
+   "factor_sha256": "085fd0efe530b2f88870d35ae4b42a244fc0390dc51945388865909f4b4f50cb",
+   "gain_over_door80": "14201869/25000000000",
+   "largest": 924,
+   "pivots": 2510,
+   "residual_below": "28471/1000000"
+  }
+ },
+ "entropy": {
+  "naive_1_30_three_atoms": {
+   "D": "log 4",
+   "e": "3/2",
+   "gap": "20721/80000"
+  },
+  "nonzero": 534,
+  "sos_remainder": "87347/7560945000",
+  "trajectories": 936
+ },
+ "mutations": {
+  "area data": 7,
+  "asymmetric": 1,
+  "attractive": 1,
+  "claim +1e-9": 1,
+  "claim shift": 2,
+  "coupling/geometry": 7,
+  "energy above spectrum": 4,
+  "entropy coefficient": 8,
+  "entropy shift": 3,
+  "entry": 82,
+  "extend": 1,
+  "flux": 4,
+  "global sign": 1,
+  "headline above spectrum": 3,
+  "law": 2,
+  "pivot": 6,
+  "singular": 1,
+  "total": 138,
+  "trajectory": 2,
+  "truncate": 1,
+  "zero": 1
+ },
+ "status": "pass",
+ "totals": {
+  "blocks": 24,
+  "largest": 924,
+  "pivots": 9253
+ }
+}
