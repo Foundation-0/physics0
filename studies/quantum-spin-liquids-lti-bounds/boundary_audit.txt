@@ -1,0 +1,111 @@
+| id | category | case | expected | candidate | candidate message | independent recheck | status | candidate lines |
+|---|---|---|---|---|---|---|---|---|
+| B1 | baseline | unmodified control ss_1_2 | accept | accept |  | accept | as expected |  |
+| B2 | baseline | unmodified tri_1_8 | accept | accept |  | accept | as expected |  |
+| B3 | baseline | coupling keys reordered {Jp,J} (semantics unchanged) | accept | accept |  | accept | as expected |  |
+| J1 | json | duplicate top-level key identity | reject | reject | ValueError: duplicate field | reject | as expected | L134-139 |
+| J2 | json | duplicate key inside couplings | reject | reject | ValueError: duplicate field | reject | as expected | L134-139 |
+| J3 | json | duplicate key inside tile | reject | reject | ValueError: duplicate field | reject | as expected | L134-139 |
+| J4 | json | duplicate key inside a block record | reject | reject | ValueError: duplicate field | reject | as expected | L134-139 |
+| J5.0 | json | real/nonfinite token 1.0 as identity | reject | reject | ValueError: nonintegral JSON number | reject | as expected | L142-148 |
+| J5.1 | json | real/nonfinite token 1e3 as identity | reject | reject | ValueError: nonintegral JSON number | reject | as expected | L142-148 |
+| J5.2 | json | real/nonfinite token -0.0 as identity | reject | reject | ValueError: nonintegral JSON number | reject | as expected | L142-148 |
+| J5.3 | json | real/nonfinite token NaN as identity | reject | reject | ValueError: nonintegral JSON number | reject | as expected | L142-148 |
+| J5.4 | json | real/nonfinite token Infinity as identity | reject | reject | ValueError: nonintegral JSON number | reject | as expected | L142-148 |
+| J5.5 | json | real/nonfinite token -Infinity as identity | reject | reject | ValueError: nonintegral JSON number | reject | as expected | L142-148 |
+| J6 | json | invalid UTF-8 byte | reject | reject | ValueError: 'utf-8' codec can't decode byte 0xff in position 1241: inval | reject | as expected | L146 |
+| J7 | json | trailing garbage after document | reject | reject | ValueError: Extra data: line 2 column 2 (char 1243) | reject | as expected | L146 |
+| J8 | json | top-level array | reject | reject | ValueError: fields: lattice couplings denominator identity patches e_lb  | reject | as expected | L152 |
+| J9 | json | 5000-digit integer (int-string limit) | reject | reject | ValueError: Exceeds the limit (4300 digits) for integer string conversio | reject | as expected | L146 |
+| J10 | json | deeply nested arrays (100000 levels) in extra field | reject | reject | ValueError: JSON nesting too deep | reject | as expected | L146 |
+| S1 | schema | unknown top-level field | reject | reject | ValueError: fields: lattice couplings denominator identity patches e_lb  | reject | as expected | L439 |
+| S2 | schema | missing e_ub | reject | reject | ValueError: fields: lattice couplings denominator identity patches e_lb  | reject | as expected | L439 |
+| S3 | schema | unknown field in patch | reject | reject | ValueError: fields: sites permutations terms floor blocks | reject | as expected | L179 |
+| S4 | schema | unknown field in tile | reject | reject | ValueError: fields: lx ly sites amplitudes | reject | as expected | L384 |
+| S5 | schema | unknown field in block record | reject | reject | ValueError: fields: size sha256 | reject | as expected | L192 |
+| S6 | schema | denominator as string | reject | reject | ValueError: integer scale | reject | as expected | L447 |
+| S7 | schema | lattice label tri in SS file | reject | reject | ValueError: model | reject | as expected | L440 |
+| S8 | schema | extra coupling J3 | reject | reject | ValueError: fields: J Jp | reject | as expected | L443 |
+| T1 | bool | boolean True at patches/0/sites/1/1 | reject | reject | ValueError: integer array | reject | as expected | L29-30 |
+| T2 | bool | boolean True at patches/0/permutations/0/1 | reject | reject | ValueError: integer array | reject | as expected | L29-30 |
+| T3 | bool | boolean True at patches/0/terms/0/1/0/0 | reject | reject | ValueError: integer array | reject | as expected | L29-30 |
+| T4 | bool | boolean True at patches/0/terms/0/0 | reject | reject | ValueError: integer coefficient | reject | as expected | L29-30 |
+| T5 | bool | boolean False at patches/0/floor | reject | reject | ValueError: integer floor | reject | as expected | L29-30 |
+| T6 | bool | boolean True at tile/amplitudes/1 | reject | reject | ValueError: integer array | reject | as expected | L29-30 |
+| T7 | bool | boolean True at couplings/Jp/0 | reject | reject | ValueError: integer array | reject | as expected | L29-30 |
+| T8 | bool | boolean True at couplings/Jp/1 | reject | reject | ValueError: integer array | reject | as expected | L29-30 |
+| T9 | bool | boolean True at e_lb/0 | reject | reject | ValueError: integer array | reject | as expected | L29-30 |
+| T10 | bool | boolean True at patches/0/blocks/0/size | reject | reject | ValueError: block descriptor | reject | as expected | L29-30 |
+| T11 | bool | boolean tile lx | reject | reject | ValueError: positive tile dimensions | reject | as expected | L386 |
+| D1 | fraction | e_lb denominator 0 | reject | reject | ValueError: denominator | reject | as expected | L165-170 |
+| D2 | fraction | e_lb negative denominator [3,-8] | reject | reject | ValueError: denominator | reject | as expected | L167 |
+| D3 | fraction | e_lb unreduced [-6,16] | reject | reject | ValueError: unreduced fraction | reject | as expected | L169 |
+| D4 | fraction | coupling unreduced J=[2,4] | reject | reject | ValueError: unreduced fraction | reject | as expected | L169 |
+| D5 | fraction | scale denominator 10^7+1 | reject | reject | ValueError: integer scale | reject | as expected | L447 |
+| D6 | fraction | scale denominator 0 | reject | reject | ValueError: integer scale | reject | as expected | L447 |
+| D7 | fraction | scale denominator -10^7 | reject | reject | ValueError: integer scale | reject | as expected | L447 |
+| D8 | fraction | e_ub denominator 0 | reject | reject | ValueError: denominator | reject | as expected | L448 |
+| C1 | coupling | ss_4_5 with J shifted to 41/50 | reject | reject | ValueError: target couplings | reject | as expected | L445 |
+| C2 | coupling | ss_4_5 content replayed as job ss_17_20 | reject | reject | ValueError: target couplings | reject | as expected | L445 |
+| C3 | coupling | tri_1_8 content replayed as job tri_3_20 | reject | reject | ValueError: target couplings | reject | as expected | L445 |
+| C4 | coupling | control dimer coupling Jp=2 | reject | reject | ValueError: target couplings | reject | as expected | L445 |
+| I1 | index | term index 14 (out of range) | reject | reject | ValueError: term indices | reject | as expected | L206 |
+| I2 | index | term index -1 | reject | reject | ValueError: term indices | reject | as expected | L206 |
+| I3 | index | repeated site [[5,5]] | reject | reject | ValueError: term indices | reject | as expected | L206 |
+| I4 | index | overlapping double swap [[4,5],[5,8]] | reject | reject | ValueError: term indices | reject | as expected | L206 |
+| I5 | index | three-pair matching | reject | reject | ValueError: matching length | reject | as expected | L203 |
+| I6 | index | empty matching | reject | reject | ValueError: matching length | reject | as expected | L203 |
+| I7 | index | zero coefficient | reject | reject | ValueError: integer coefficient | reject | as expected | L202 |
+| I8 | index | pair given as [5,8,9] | reject | reject | ValueError: array length | reject | as expected | L204 |
+| I9 | index | site coordinate moved off support | reject | reject | ValueError: patch geometry | reject | as expected | L182 |
+| I10 | index | two patch sites swapped (relabelling) | reject | reject | ValueError: patch geometry | reject | as expected | L182 |
+| I11 | index | duplicate site in patch list | reject | reject | ValueError: patch geometry | reject | as expected | L182 |
+| G1 | symmetry | unsorted representative [[8,5]] | reject | reject | ValueError: term representative | reject | as expected | L208 |
+| G2 | symmetry | non-minimal image (4,8) instead of (4,5) | reject | reject | ValueError: term representative | reject | as expected | L208 |
+| G3 | symmetry | same orbit listed twice via an image | reject | reject | ValueError: term representative | reject | as expected | L208 |
+| G4 | symmetry | one permutation (symmetry image) missing | reject | reject | ValueError: array length | reject | as expected | L184-185 |
+| G5 | symmetry | permutations reordered | reject | reject | ValueError: spatial actions | accept (format-only rule; same operator) | as expected | L185 |
+| G6 | symmetry | non-group permutation set (identity twice) | reject | reject | ValueError: spatial actions | reject | as expected | L185-189 |
+| E1 | enclosure | identity off by one | reject | reject | ValueError: floor normalization | reject | as expected | L452 |
+| E2 | enclosure | floor +1 without e_lb update | reject | reject | ValueError: floor normalization | reject | as expected | L452 |
+| E3 | enclosure | floor +1 and identity -1 (e_lb kept) | reject | reject | ValueError: identity coefficient | reject | as expected | L230 |
+| E4 | enclosure | control e_lb=-3/8-1e-7 with matching identity | reject | reject | ValueError: enclosure | reject | as expected | L230/L453 |
+| E5 | enclosure | tri_1_8 e_ub below e_lb | reject | reject | ValueError: enclosure | reject | as expected | L453 |
+| P1 | psd | control: move 4x1 weight from triangle edges to isolated edge orbit (identity intact, indefinite) | reject | reject | ValueError: semidefinite pivot | reject | as expected | L329-341 |
+| P2 | psd | control: +/-1 double-swap pair from two different plane orbits (identity broken), digests recomputed | reject | reject | ValueError: plane orbit weights | reject | as expected | L220-230 |
+| P4 | psd | tri_1_8: +/-4e6 weight shift between two NN representatives (identity intact), digests recomputed | reject | reject | ValueError: nonpositive pivot | reject | as expected | L295-326 |
+| P5 | psd | tri_1_8: floor +500000, e_lb and digests recomputed (indefinite) | reject | reject | ValueError: nonpositive pivot | reject | as expected | L295-326 |
+| P6 | psd | block digest corrupted | reject | reject | ValueError: block commitment | accept (format-only rule; same operator) | as expected | L463 |
+| P7 | psd | one block record missing | reject | reject | ValueError: array length | reject | as expected | L462 strict zip |
+| P8 | psd | block size wrong | reject | reject | ValueError: block commitment | reject | as expected | L463 |
+| M1 | matrix | cholesky 2x2/3x3 test | reject | reject | ValueError: nonpositive pivot | n/a | as expected | L303-326 |
+| M2 | matrix | cholesky 2x2/3x3 test | reject | reject | ValueError: nonpositive pivot | n/a | as expected | L303-326 |
+| M3 | matrix | cholesky 2x2/3x3 test | accept | accept |  | n/a | as expected | L303-326 |
+| M4 | matrix | cholesky 2x2/3x3 test | reject | reject | ValueError: nonpositive pivot | n/a | as expected | L303-326 |
+| M5 | matrix | cholesky 2x2/3x3 test | reject | reject | ValueError: nonpositive pivot | n/a | as expected | L303-326 |
+| M6 | matrix | cholesky 2x2/3x3 test | accept | accept |  | n/a | as expected | L303-326 |
+| M7 | matrix | cholesky 2x2/3x3 test | reject | reject | ValueError: integer symmetric block | n/a | as expected | L303-326 |
+| M8 | matrix | cholesky [[1]] | accept | accept |  | n/a | as expected | L303-326 |
+| M9 | matrix | cholesky [[-1]] | reject | reject | ValueError: nonpositive pivot | n/a | as expected | L303-326 |
+| L1 | matrix | semidefinite_ldl | accept | accept |  | n/a | as expected | L329-341 |
+| L2 | matrix | semidefinite_ldl | accept | accept |  | n/a | as expected | L329-341 |
+| L3 | matrix | semidefinite_ldl | reject | reject | ValueError: semidefinite pivot | n/a | as expected | L329-341 |
+| L4 | matrix | semidefinite_ldl | reject | reject | ValueError: semidefinite pivot | n/a | as expected | L329-341 |
+| L5 | matrix | semidefinite_ldl | reject | reject | ValueError: semidefinite pivot | n/a | as expected | L329-341 |
+| L6 | matrix | semidefinite_ldl | accept | accept |  | n/a | as expected | L329-341 |
+| L7 | matrix | semidefinite_ldl | reject | reject | ValueError: semidefinite pivot | n/a | as expected | L329-341 |
+| L8 | matrix | semidefinite_ldl | reject | reject | ValueError: integer symmetric block | n/a | as expected | L329-341 |
+| U1 | tile | tile sites not a transversal (two sites same residue) | reject | reject | ValueError: tile transversal | reject | as expected | L391 |
+| U2 | tile | SS tile with odd period lx=1 | reject | reject | ValueError: tile periods | reject | as expected | L389 |
+| U3 | tile | SS singlet tile shifted by (1,0) (sublattice change), e_ub kept | reject | reject | ValueError: tile quotient | reject | as expected | L455 |
+| U4 | tile | same shifted tile with its true energy 0 as e_ub | accept | accept |  | accept | as expected | L383-418 |
+| U5 | tile | ss_4_5 e_ub replaced by wrapped (wrong inter-tile bond) energy -7047287737024471/16298413870130940 | reject | reject | ValueError: tile quotient | reject | as expected | L404-409 |
+| U6 | tile | tri_1_8 e_ub replaced by wrapped (wrong inter-tile bond) energy | reject | reject | ValueError: tile quotient | reject | as expected | L404-409 |
+| U7 | tile | zero amplitude vector | reject | reject | ValueError: zero vector | reject | as expected | L399 |
+| U8 | tile | amplitude list too short | reject | reject | ValueError: array length | reject | as expected | L394 |
+| U9 | tile | rescaled amplitudes (same ray) -> same e_ub | accept | accept |  | accept | as expected | L396-418 |
+| U10 | tile | tri tile periods changed to 2x8 (not transversal) | reject | reject | ValueError: tile transversal | reject | as expected | L391 |
+| U11 | tile | one amplitude perturbed, e_ub kept | reject | reject | ValueError: tile quotient | reject | as expected | L455 |
+| R1 | torus | torus replay with one expanded term +1 | reject | reject | ValueError: periodic weights | n/a | as expected | L234-282 |
+
+TOTAL 107 cases, 107 as expected, 0 unexpected; non-ValueError fail-closed cases: none
