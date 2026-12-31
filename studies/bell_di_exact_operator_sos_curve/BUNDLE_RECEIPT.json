@@ -1,0 +1,34 @@
+{
+  "curve_witnesses": 9,
+  "files": [
+    "BUNDLE_RECEIPT.json",
+    "CERTIFICATES.json",
+    "MANUSCRIPT.md",
+    "README.md",
+    "SHA256SUMS.txt",
+    "independent_oracle.py",
+    "mutate_bell_sos.py",
+    "verify_bell_sos.py",
+    "verify_bundle.py"
+  ],
+  "hardy_zero_projectors": 3,
+  "manifest_entries": 8,
+  "operator_identity": "verified",
+  "representations": [
+    "word reduction",
+    "Laurent matrices"
+  ],
+  "schema": 1,
+  "trials": {
+    "certificate_mutants": 14,
+    "certificate_rejections": 28,
+    "crash_as_kill": 0,
+    "crash_classified": 12,
+    "crash_controls": 12,
+    "exactness_controls": 50,
+    "guard_controls": 19,
+    "semantic_mutants": 54,
+    "semantic_pairs": 26,
+    "semantic_singles": 2
+  }
+}
