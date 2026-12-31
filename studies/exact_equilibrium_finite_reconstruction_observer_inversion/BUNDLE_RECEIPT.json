@@ -1,0 +1,66 @@
+{
+  "certificate_sha256": "ae5af7cf391aac5f92f65fd29143469164062e2716acf9f4180c227fb2a25ff0",
+  "manifest_entries": 8,
+  "mutation_counts": {
+    "certificate_tampers": 1,
+    "crash_as_kill": 0,
+    "crash_controls": 29,
+    "manifest_tampers": 1,
+    "semantic_baselines": 58,
+    "semantic_mutants": 58,
+    "symlink_rejections": 4,
+    "temp_rejections": 12,
+    "wrong_scorer_crash_as_kill": 0
+  },
+  "mutation_run": {
+    "stderr_bytes": 0,
+    "stdout_bytes": 206,
+    "stdout_sha256": "7397a5105f7f86ccbf2792af6a0bf09713a5c8fa3913bae03ab16fc040163f49",
+    "wall_ns": 45560849921
+  },
+  "oracle_counts": {
+    "balanced_cases": 413,
+    "binary_shift_verified": 5,
+    "census_verified": 6482,
+    "coordinate_exchange_verified": 6,
+    "cycle_cases": 55,
+    "equal_fiber_verified": 1,
+    "isospectral_verified": 9,
+    "minimal_branching_verified": 1,
+    "rank_deficient_verified": 1,
+    "sl2_verified": 1,
+    "torus_witnesses": 8,
+    "two_mode_verified": 4,
+    "weighted_verified": 1
+  },
+  "oracle_modes": {
+    "optimized": {
+      "stderr_bytes": 0,
+      "stdout_bytes": 312,
+      "stdout_sha256": "76b06fda0c5a9683c5392a658088b891534fd275e2a98ee50738bb1f849b93ca",
+      "wall_ns": 507118686
+    },
+    "standard": {
+      "stderr_bytes": 0,
+      "stdout_bytes": 312,
+      "stdout_sha256": "76b06fda0c5a9683c5392a658088b891534fd275e2a98ee50738bb1f849b93ca",
+      "wall_ns": 497157268
+    }
+  },
+  "primary_modes": {
+    "optimized": {
+      "stderr_bytes": 0,
+      "stdout_bytes": 2071,
+      "stdout_sha256": "ae5af7cf391aac5f92f65fd29143469164062e2716acf9f4180c227fb2a25ff0",
+      "wall_ns": 457518957
+    },
+    "standard": {
+      "stderr_bytes": 0,
+      "stdout_bytes": 2071,
+      "stdout_sha256": "ae5af7cf391aac5f92f65fd29143469164062e2716acf9f4180c227fb2a25ff0",
+      "wall_ns": 448665246
+    }
+  },
+  "sealed_file_count": 9,
+  "verification_wall_ns": 47498953178
+}
