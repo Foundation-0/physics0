@@ -1,0 +1,5 @@
+static checks on 5 modules OK
+16092 signed packed lanes match scalar dot products
+periodic embeddings L = 4 through 14 and spin multiplicities OK
+32 independent block expansions, all cross-sector entries in those rows zero
+PASS

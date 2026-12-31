@@ -1,0 +1,52 @@
+REJECT metadata appended whitespace | metadata digest
+REJECT metadata hash in manifest | certificate manifest
+REJECT missing binary from manifest | certificate manifest
+REJECT JSON {"a":9,"a":2} | duplicate key
+REJECT JSON 1e-4 | noninteger literal
+REJECT JSON NaN | noninteger literal
+REJECT JSON true | integer or string required
+REJECT bound +1 at g16=0 | pinned endpoint
+REJECT bound +1 at g16=1 | pinned endpoint
+REJECT bound +1 at g16=2 | pinned endpoint
+REJECT bound +1 at g16=3 | pinned endpoint
+REJECT smaller L0 | header
+REJECT coefficient scale | header
+REJECT repeated site | header
+REJECT lost coupling | case count
+REJECT lost sector | block coverage
+REJECT duplicate sector | sector reconstruction
+REJECT basis hash | sector reconstruction
+REJECT wrong dimension | sector reconstruction
+REJECT duplicated word | canonical orbit
+REJECT same endpoint | word format
+REJECT alien site | word format
+REJECT product with overlap | word format
+REJECT J1 drift degree 1 | J1 drift
+REJECT J2 drift degree 1 | J2 drift
+REJECT long-range drift degree 1 | long-range drift
+REJECT exchange product drift degree 2 | exchange product drift
+REJECT exchange product drift degree 3 | exchange product drift
+REJECT exchange product drift degree 4 | exchange product drift
+REJECT preserve bond total, break symmetry | word symmetry
+REJECT chord 0 | chord endpoints
+REJECT chord 1 | chord endpoints
+REJECT chord 2 | chord endpoints
+REJECT truncate envelope | chord count
+REJECT nonorthogonal vector | basis orthogonality
+REJECT duplicate orbit | orbit basis
+REJECT incomplete basis | basis completeness
+REJECT truncate binary | block length
+REJECT append binary | block length
+REJECT bit flip in factor | block digest
+REJECT pivot negative | nonpositive pivot
+REJECT pivot zero | nonpositive pivot
+REJECT pivot overflow | factor range
+REJECT rehash changed off-diagonal | Cholesky residual not strictly diagonally dominant
+REJECT rehashed unit pivot change | integer Cholesky pivot recurrence
+REJECT rehashed unit division change | integer Cholesky division recurrence
+REJECT bound +1 bypass pins | integer Cholesky pivot recurrence
+REJECT handoff wrong LDL | pivot
+REJECT handoff wrong root | pivot
+REJECT handoff wrong action | matrix
+REJECT handoff wrong vector | basis
+PASS 51 of 51 rejected
