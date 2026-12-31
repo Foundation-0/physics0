@@ -1,0 +1,96 @@
+{
+  "gamma": "1/2",
+  "gm": {
+    "correlations": [
+      8,
+      4
+    ],
+    "gap": "0",
+    "threshold": "1/2",
+    "weights": [
+      2,
+      2
+    ]
+  },
+  "knabe": {
+    "correlations": [
+      2,
+      1
+    ],
+    "gap": "0",
+    "threshold": "1/2",
+    "weights": [
+      1,
+      1
+    ]
+  },
+  "model": "AKLT spin 1",
+  "sites": 3,
+  "spin_blocks": {
+    "0": [
+      {
+        "matrix_divisor": 1,
+        "minors": [
+          "0"
+        ]
+      },
+      {
+        "matrix_divisor": 1,
+        "minors": []
+      }
+    ],
+    "1": [
+      {
+        "matrix_divisor": 1280,
+        "minors": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "matrix_divisor": 640,
+        "minors": [
+          "1"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "matrix_divisor": 864,
+        "minors": [
+          "1"
+        ]
+      },
+      {
+        "matrix_divisor": 1,
+        "minors": [
+          "0"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "matrix_divisor": 1728,
+        "minors": [
+          "1"
+        ]
+      },
+      {
+        "matrix_divisor": 1,
+        "minors": []
+      }
+    ]
+  },
+  "tuned": {
+    "correlations": [
+      2,
+      1
+    ],
+    "gap": "0",
+    "threshold": "1/2",
+    "weights": [
+      1,
+      1
+    ]
+  }
+}

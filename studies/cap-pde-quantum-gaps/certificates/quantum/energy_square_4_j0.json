@@ -1,0 +1,52 @@
+{
+  "denominator": 1000000,
+  "double_swaps": [],
+  "energy_numerator": -1000001,
+  "geometry": "square",
+  "j2": "0",
+  "ldl": [
+    {
+      "down": 0,
+      "inversion": 1,
+      "minors": [
+        6000004
+      ],
+      "reflection": 0
+    },
+    {
+      "down": 1,
+      "inversion": -1,
+      "minors": [
+        16000016,
+        64000128000064
+      ],
+      "reflection": 0
+    },
+    {
+      "down": 1,
+      "inversion": 1,
+      "minors": [
+        8000016
+      ],
+      "reflection": 0
+    },
+    {
+      "down": 2,
+      "inversion": 1,
+      "minors": [
+        4000016,
+        192000192
+      ],
+      "reflection": 0
+    }
+  ],
+  "sites": 4,
+  "weights": [
+    500000,
+    500000,
+    0,
+    0,
+    500000,
+    500000
+  ]
+}

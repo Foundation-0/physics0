@@ -1,0 +1,5 @@
+name = "cap-pde-quantum-gaps"
+defaultTargets = ["RadiiPolynomial"]
+
+[[lean_lib]]
+name = "RadiiPolynomial"
