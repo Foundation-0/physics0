@@ -1,0 +1,15 @@
+RUN python3 -I -B verify_handoff.py
+rc 0 stdout 100 sha256 638ffc272a309a1b9a0e2ae6ce2624c891447a91476b97db7ccd09bbfdafdfda stderr 0 wall_ms 64 sampled_tree_RSS_KiB 208
+RUN python3 -I -O -B verify_handoff.py
+rc 0 stdout 100 sha256 638ffc272a309a1b9a0e2ae6ce2624c891447a91476b97db7ccd09bbfdafdfda stderr 0 wall_ms 64 sampled_tree_RSS_KiB 240
+RUN python3 -I -B -W error verify_handoff.py
+rc 0 stdout 100 sha256 638ffc272a309a1b9a0e2ae6ce2624c891447a91476b97db7ccd09bbfdafdfda stderr 0 wall_ms 64 sampled_tree_RSS_KiB 176
+handoff byte-identical PASS
+RUN python3 -I -B verify_j1j2_exact.py
+rc 0 stdout 1255 sha256 9dc8133d5cce9b60319f3daf629f86de63151ab06d522371d6b3222bbf6ba1bb stderr 0 wall_ms 244208 sampled_tree_RSS_KiB 3725116
+RUN python3 -I -O -B verify_j1j2_exact.py
+rc 0 stdout 1255 sha256 9dc8133d5cce9b60319f3daf629f86de63151ab06d522371d6b3222bbf6ba1bb stderr 0 wall_ms 213213 sampled_tree_RSS_KiB 3725088
+RUN python3 -I -B -W error verify_j1j2_exact.py
+rc 0 stdout 1255 sha256 9dc8133d5cce9b60319f3daf629f86de63151ab06d522371d6b3222bbf6ba1bb stderr 0 wall_ms 208748 sampled_tree_RSS_KiB 3723544
+main byte-identical PASS
+Maximum single child RSS KiB 767304
