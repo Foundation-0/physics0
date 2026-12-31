@@ -1,0 +1,127 @@
+== A02_tilted_CHSH_alpha_2_7
+   tilted: cos2mu=1/49, eigenspace dim 4
+   facial: basis 9, kernel dim 5, extras 0
+   facial SDP: optimal t=2.187e-01
+   exact R PSD: True 5 ok
+  WROTE A02_tilted_CHSH_alpha_2_7: U=2.857142857142857 (20/7) L=2.857142857142857 gap=0.000000000000000 sharp=True basis=9 rank=5 size=5.9KB [0.1s]
+== A04_Mermin3
+   facial: basis 5, kernel dim 4, extras 0
+   facial SDP: optimal t=5.000e-01
+   exact R PSD: True 4 ok
+  WROTE A04_Mermin3: U=4.000000000000000 (4) L=4.000000000000000 gap=0.000000000000000 sharp=True basis=5 rank=4 size=5.0KB [0.0s]
+== A07_Peres_Mermin
+   facial: basis 7, kernel dim 6, extras 0
+   facial SDP: optimal_inaccurate t=5.000e-01
+   exact R PSD: True 6 ok
+  WROTE A07_Peres_Mermin: U=6.000000000000000 (6) L=6.000000000000000 gap=0.000000000000000 sharp=True basis=7 rank=6 size=3.0KB [0.0s]
+== A03_tilted_CHSH_alpha_14_17
+   tilted: cos2mu=49/289, eigenspace dim 4
+   facial: basis 9, kernel dim 5, extras 0
+   facial SDP: optimal_inaccurate t=9.876e-02
+   exact R PSD: True 5 ok
+  WROTE A03_tilted_CHSH_alpha_14_17: U=3.058823529411764 (52/17) L=3.058823529411764 gap=0.000000000000000 sharp=True basis=9 rank=5 size=6.1KB [0.1s]
+== C01_DI_randomness_CHSH_s46_17
+   facial: basis 18, kernel dim 10, extras 1
+   facial SDP: optimal t=6.525e-02
+   exact R PSD: True 10 ok
+  WROTE C01_DI_randomness_CHSH_s46_17: U=0.705882352941176 (12/17) L=0.705882352941176 gap=0.000000000000000 sharp=True basis=18 rank=10 size=21.8KB [0.2s]
+== C02_DI_randomness_CHSH_s14_5
+   facial: basis 18, kernel dim 10, extras 1
+   facial SDP: optimal t=1.976e-01
+   exact R PSD: True 10 ok
+  WROTE C02_DI_randomness_CHSH_s14_5: U=0.600000000000000 (3/5) L=0.600000000000000 gap=0.000000000000000 sharp=True basis=18 rank=10 size=20.5KB [0.1s]
+== C03_DI_randomness_CHSH_s82_29
+   facial: basis 18, kernel dim 10, extras 1
+   facial SDP: optimal t=1.400e+00
+   exact R PSD: True 10 ok
+  WROTE C03_DI_randomness_CHSH_s82_29: U=0.517241379310344 (15/29) L=0.517241379310344 gap=0.000000000000000 sharp=True basis=18 rank=10 size=22.6KB [0.2s]
+== A06_GYNI_3party
+   GYNI optimal deterministic strategies: 32
+   facial: basis 27, kernel dim 1, extras 0
+   facial SDP: optimal t=3.500e+00
+   exact R PSD: True 1 ok
+  WROTE A06_GYNI_3party: U=0.250000000000000 (1/4) L=0.250000000000000 gap=0.000000000000000 sharp=True basis=27 rank=1 size=3.3KB [0.0s]
+== A05_Svetlichny3
+   min-U solve: optimal U0=5.6568542494901 nextras 0
+   delta=1e-11 t=1.85e-13 den=1e17 True ok
+   realization: numeric 5.6568542494924 exact 5.6568542494851 (dims {'A': 2, 'B': 2, 'C': 2})
+  WROTE A05_Svetlichny3: U=5.656854249500120 (141421356237503/25000000000000) L=5.656854249485087 gap=0.000000000015032 sharp=False basis=19 rank=19 size=17.6KB [7.1s]
+== A08_KCBS_pentagon
+   min-U solve: optimal U0=2.2360679774998 nextras 0
+   delta=1e-12 t=6.55e-13 den=1e17 True ok
+   KCBS realization 2.2360679774998
+  WROTE A08_KCBS_pentagon: U=2.236067977500830 (223606797750083/100000000000000) L=2.236067977499779 gap=0.000000000001050 sharp=False basis=6 rank=6 size=11.6KB [0.0s]
+== A09_Elegance_Gisin
+   min-U solve: optimal U0=6.9282032302492 nextras 0
+   delta=5e-11 t=2.66e-12 den=1e16 True ok
+   realization: numeric 6.9282032302755 exact 6.9282032302711 (dims {'A': 2, 'B': 2})
+  WROTE A09_Elegance_Gisin: U=6.928203230299170 (692820323029917/100000000000000) L=6.928203230271057 gap=0.000000000028112 sharp=False basis=8 rank=8 size=6.0KB [8.2s]
+== A11_BC3_chained
+   min-U solve: optimal U0=5.1961524226953 nextras 0
+   delta=2e-11 t=6.17e-13 den=1e17 False negative pivot at index 5
+   delta=5e-11 t=4.90e-12 den=1e16 True ok
+   realization: numeric 5.1961524227066 exact 5.1961524227022 (dims {'A': 2, 'B': 2})
+  WROTE A11_BC3_chained: U=5.196152422745330 (519615242274533/100000000000000) L=5.196152422702226 gap=0.000000000043103 sharp=False basis=7 rank=7 size=5.3KB [5.7s]
+== A12_BC4_chained
+   min-U solve: optimal U0=7.3910362600504 nextras 0
+   delta=5e-11 t=4.93e-13 den=1e17 False negative pivot at index 7
+   delta=1e-10 t=6.05e-12 den=1e16 True ok
+   realization: numeric 7.3910362600903 exact 7.3910362600855 (dims {'A': 2, 'B': 2})
+  WROTE A12_BC4_chained: U=7.391036260150370 (739103626015037/100000000000000) L=7.391036260085495 gap=0.000000000064874 sharp=False basis=9 rank=9 size=6.5KB [12.5s]
+== A10_Hardy_paradox
+   min-U solve: optimal_inaccurate U0=0.0901699437494 nextras 24
+   delta=5e-12 t=1.51e-13 den=1e17 False negative pivot at index 4
+   delta=1e-11 t=2.13e-12 den=1e16 False negative pivot at index 4
+   delta=2e-11 t=4.94e-12 den=1e16 False negative pivot at index 6
+   delta=5e-11 t=1.63e-11 den=1e15 True ok
+  WROTE A10_Hardy_paradox: U=0.090169943799420 (4508497189971/50000000000000) L=0.090169943749465 gap=0.000000000049954 sharp=False basis=9 rank=9 size=8.5KB [71.6s]
+== B01_I3322_L1AB
+   min-U solve: optimal_inaccurate U0=0.2514708977479 nextras 0
+   delta=1e-12 t=1.58e-11 den=1e15 False negative pivot at index 9
+   delta=5e-11 t=7.45e-12 den=1e16 False negative pivot at index 5
+   delta=2e-10 t=2.31e-12 den=1e16 False negative pivot at index 15
+   delta=5e-10 t=6.69e-11 den=1e15 False negative pivot at index 14
+   delta=1e-09 t=8.36e-11 den=1e15 False negative pivot at index 9
+   delta=3e-09 t=4.35e-10 den=1e14 False negative pivot at index 14
+   delta=1e-08 t=1.46e-09 den=1e13 False negative pivot at index 10
+   delta=3e-08 t=5.37e-09 den=1e13 False negative pivot at index 12
+   delta=1e-07 t=1.43e-08 den=1e12 True ok
+   I3322 Clifford realization: numeric top eigenvalue 0.250000000000000
+   exact L = 1/4
+  WROTE B01_I3322_L1AB: U=0.251470997747880 (6286774943697/25000000000000) L=0.250000000000000 gap=0.001470997747880 sharp=False basis=16 rank=16 size=20.9KB [0.6s]
+== B02_I3322_L2
+   min-U solve: optimal_inaccurate U0=0.2509397213928 nextras 0
+   delta=1e-09 t=5.04e-11 den=1e15 False negative pivot at index 16
+   delta=3e-09 t=2.56e-10 den=1e14 False negative pivot at index 16
+   delta=1e-08 t=8.55e-10 den=1e14 True ok
+   I3322 Clifford realization: numeric top eigenvalue 0.250000000000000
+   exact L = 1/4
+  WROTE B02_I3322_L2: U=0.250939731392780 (12546986569639/50000000000000) L=0.250000000000000 gap=0.000939731392780 sharp=False basis=28 rank=28 size=29.9KB [1.8s]
+== B08_I4422_L1AB
+   min-U solve: optimal_inaccurate U0=0.2940179546995 nextras 0
+   delta=5e-11 t=5.92e-11 den=1e15 False negative pivot at index 12
+   delta=1e-10 t=4.06e-12 den=1e16 False negative pivot at index 15
+   delta=5e-10 t=2.04e-10 den=1e14 False negative pivot at index 11
+   delta=1e-09 t=2.25e-10 den=1e14 False negative pivot at index 13
+   delta=1e-08 t=3.77e-10 den=1e14 True ok
+   I4422 see-saw 0.2878683045321 -> exact 0.2878683045320
+  WROTE B08_I4422_L1AB: U=0.294017964699540 (14700898234977/50000000000000) L=0.287868304531956 gap=0.006149660167583 sharp=False basis=25 rank=25 size=35.0KB [5.8s]
+== B09_I4422_L2
+   min-U solve: optimal_inaccurate U0=0.2882668819329 nextras 0
+   delta=2e-12 t=1.82e-11 den=1e15 False negative pivot at index 29
+   delta=2e-10 t=5.70e-12 den=1e16 False negative pivot at index 33
+   delta=1e-09 t=1.39e-10 den=1e14 False negative pivot at index 29
+   delta=1e-08 t=6.56e-10 den=1e14 False negative pivot at index 44
+   delta=3e-08 t=1.81e-09 den=1e13 False negative pivot at index 40
+   delta=1e-07 t=6.04e-09 den=1e13 True ok
+   I4422 see-saw 0.2878683045321 -> exact 0.2878683045320
+  WROTE B09_I4422_L2: U=0.288266981932870 (28826698193287/100000000000000) L=0.287868304531956 gap=0.000398677400913 sharp=False basis=49 rank=49 size=61.8KB [45.7s]
+== B03_I3322_L3
+   min-U solve: optimal_inaccurate U0=0.2508755910362 nextras 0
+   delta=1e-07 t=1.54e-09 den=1e13 False negative pivot at index 48
+   delta=3e-07 t=9.63e-09 den=1e13 False negative pivot at index 59
+   delta=1e-06 t=4.48e-08 den=1e12 False negative pivot at index 57
+   delta=1e-05 t=4.69e-07 den=1e11 True ok
+   I3322 Clifford realization: numeric top eigenvalue 0.250000000000000
+   exact L = 1/4
+  WROTE B03_I3322_L3: U=0.250885591036200 (1254427955181/5000000000000) L=0.250000000000000 gap=0.000885591036200 sharp=False basis=88 rank=88 size=138.4KB [326.5s]
