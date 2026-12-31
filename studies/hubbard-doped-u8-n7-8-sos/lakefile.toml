@@ -1,0 +1,5 @@
+name = "HubbardDopedLowerBound"
+defaultTargets = ["HubbardDopedLowerBound"]
+
+[[lean_lib]]
+name = "HubbardDopedLowerBound"

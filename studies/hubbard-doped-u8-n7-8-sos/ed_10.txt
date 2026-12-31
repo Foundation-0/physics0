@@ -1,0 +1,1 @@
+10-site sqrt10 torus, periodic: N=8 E/N = -0.811705, N=9 E/N = -0.656788, chord at n=7/8: -0.695517

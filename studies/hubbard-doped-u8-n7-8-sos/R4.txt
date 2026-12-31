@@ -1,0 +1,19 @@
+assert statements: 0; float literals or float() calls: 0
+python3 -I -B: rc=0 stdout_sha256=4cfa4d5553108ea7714fcff56746ce249d02128d933706f8f2622056fbb13e5e stderr_bytes=0
+python3 -I -O -B: rc=0 stdout_sha256=4cfa4d5553108ea7714fcff56746ce249d02128d933706f8f2622056fbb13e5e stderr_bytes=0
+python3 -I -B -W error: rc=0 stdout_sha256=4cfa4d5553108ea7714fcff56746ce249d02128d933706f8f2622056fbb13e5e stderr_bytes=0
+PARITY PASS
+
+algebra checks on 256 Fock states: 290
+cert_main.json.gz sha256 3aa8b21dbb1f4b06fe537969173809a34570bfe53206fe09c25a72331dbe9a29
+  U = 8, n = 7/8; blocks 30 positive pivots 1125 largest block 138 operators 1499 classes 19921 identities 4257
+  smallest pivot > 0: 0.000000001474551163  residual l1: 0.000000156108  mu: 3.873938663
+  exact bound (truncated): -0.883358888161664
+  CERTIFIED e(U=8,n=7/8) >= -5521/6250 = -0.883360000  gain over previous certificate: 0.189128462  minus 8-site ceiling: -0.033851930
+cert_lean_instance.json.gz sha256 9dfe928ccc1659afce146bc1397f707ba98edf0bd12e4fadc030a862f714f251
+  U = 8, n = 7/8; blocks 16 positive pivots 100 largest block 15 operators 132 classes 210 identities 35
+  smallest pivot > 0: 0.000000003904390675  residual l1: 0.000000006184  mu: 3.562969195
+  exact bound (truncated): -0.983514698435153
+  CERTIFIED e(U=8,n=7/8) >= -6147/6250 = -0.983520000  gain over previous certificate: 0.088968462  minus 8-site ceiling: -0.134011930
+mutations rejected 40 of 40 (small certificate, exact bound -0.983514698435)
+ALL CHECKS PASSED

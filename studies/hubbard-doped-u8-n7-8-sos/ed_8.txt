@@ -1,0 +1,1 @@
+8-site sqrt8 torus, periodic, N=7: E/N = -0.606907
