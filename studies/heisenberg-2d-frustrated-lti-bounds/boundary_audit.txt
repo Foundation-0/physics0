@@ -1,0 +1,45 @@
+patched base wide_indefinite exit 1 signed projection slot bound
+patched base repeated_key exit 1 repeated JSON key
+patched base boolean_permutation exit 1 permutation indices
+patched base unknown_coupling exit 1 upper couplings
+patched base negative_tile exit 1 tile
+required base 5/5 rejected
+patched opt wide_indefinite exit 1 signed projection slot bound
+patched opt repeated_key exit 1 repeated JSON key
+patched opt boolean_permutation exit 1 permutation indices
+patched opt unknown_coupling exit 1 upper couplings
+patched opt negative_tile exit 1 tile
+required opt 5/5 rejected
+patched warn wide_indefinite exit 1 signed projection slot bound
+patched warn repeated_key exit 1 repeated JSON key
+patched warn boolean_permutation exit 1 permutation indices
+patched warn unknown_coupling exit 1 upper couplings
+patched warn negative_tile exit 1 tile
+required warn 5/5 rejected
+patched base extra_lower exit 1 lower fields
+patched base extra_upper exit 1 upper fields
+patched base extra_lower_coupling exit 1 lower couplings
+patched base missing_upper_coupling exit 1 upper couplings
+patched base missing_zero_J2 exit 1 lower couplings
+patched base nested_repeat exit 1 repeated JSON key
+patched base boolean_nonidentity_index exit 1 permutation indices
+patched base boolean_denominator exit 1 bad denominator
+patched base boolean_identity exit 1 bad denominator
+patched base boolean_coordinate exit 1 not lattice sites
+patched base boolean_coefficient exit 1 bad term
+patched base boolean_pair exit 1 bad pair
+patched base boolean_lower_fraction exit 1 bad rational
+patched base boolean_upper_fraction exit 1 bad rational
+patched base boolean_coupling exit 1 bad rational
+patched base boolean_tile exit 1 tile
+patched base boolean_amplitude exit 1 state
+patched base boolean_basis_state exit 1 state
+patched base zero_width exit 1 tile
+patched base zero_height exit 1 tile
+patched base unpacked_diagonal exit 0 accepted
+patched base wide_diagonal exit 1 shifted entry bound
+patched base wide_denominator exit 1 shifted entry bound
+patched base at_limit exit 1 signed projection slot bound
+patched base below_limit exit 1 negative diagonal entry
+patched base finite_indefinite exit 1 negative diagonal entry
+PASS all boundary conditions

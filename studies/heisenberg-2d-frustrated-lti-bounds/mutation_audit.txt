@@ -1,0 +1,267 @@
+audit verify_heisenberg_lti.py: clean (0 float literals, 0 true divisions, 0 asserts)
+audit mutate_heisenberg_lti.py: clean (0 float literals, 0 true divisions, 0 asserts)
+control chain_J2_0p0_13site.json: accepted
+control chain_J2_0p0_aux_8site.json: accepted
+control chain_J2_0p5_majumdar_ghosh_3site.json: accepted
+control kagome_aux_star12.json: accepted
+control kagome_k14.json: accepted
+control square_J2_0p0_b16.json: accepted
+control square_J2_0p0_upper_tile4x4.json: accepted
+control square_J2_0p25_b16.json: accepted
+control square_J2_0p25_upper_tile4x4.json: accepted
+control square_J2_0p55_b16.json: accepted
+control square_J2_0p55_upper_tile4x4.json: accepted
+control square_J2_0p5_aux_diamond13_6spin.json: accepted
+control square_J2_0p5_b16.json: accepted
+control square_J2_0p5_upper_tile4x4.json: accepted
+control square_J2_0p6_b16.json: accepted
+control square_J2_0p6_upper_tile4x4.json: accepted
+control square_J2_1p0_b16.json: accepted
+control square_J2_1p0_r44.json: accepted
+control square_J2_1p0_upper_tile4x4.json: accepted
+control triangular_t14.json: accepted
+killed   MG: e_lb + 1e-12 -> rejected: negative diagonal entry
+killed   MG: e_lb + 1e-30 -> rejected: negative diagonal entry
+killed   chain8: e_lb + 1e-5 -> rejected: block not positive semidefinite
+killed   chain8: e_lb + 1e-4 -> rejected: block not positive semidefinite
+killed   chain8: e_lb + 1e-2 -> rejected: block not positive semidefinite
+killed   star12: e_lb + 1e-5 -> rejected: block not positive
+killed   star12: e_lb + 1e-4 -> rejected: block not positive
+killed   star12: e_lb + 1e-2 -> rejected: block not positive
+killed   diamond13: e_lb + 1e-5 -> rejected: block not positive
+killed   diamond13: e_lb + 1e-4 -> rejected: block not positive
+killed   diamond13: e_lb + 1e-2 -> rejected: block not positive
+killed   b16: e_lb + 2e-5 -> rejected: block not positive
+killed   MG: one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   MG: one 2-spin coefficient dropped -> rejected: identity coefficient does not vanish
+killed   chain8: one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   chain8: one 2-spin coefficient dropped -> rejected: identity coefficient does not vanish
+killed   star12: one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   star12: one 2-spin coefficient dropped -> rejected: identity coefficient does not vanish
+killed   star12: one 4-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   star12: one 4-spin coefficient dropped -> rejected: identity coefficient does not vanish
+killed   diamond13: one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   diamond13: one 2-spin coefficient dropped -> rejected: identity coefficient does not vanish
+killed   diamond13: one 4-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   diamond13: one 4-spin coefficient dropped -> rejected: identity coefficient does not vanish
+killed   diamond13: one 6-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   diamond13: one 6-spin coefficient dropped -> rejected: identity coefficient does not vanish
+killed   b16: one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   b16: one 2-spin coefficient dropped -> rejected: identity coefficient does not vanish
+killed   b16: one 4-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   b16: one 4-spin coefficient dropped -> rejected: identity coefficient does not vanish
+killed   diamond13: other 4-spin coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   diamond13: other 6-spin coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   chain8: large zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   star12: large zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   diamond13: large zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   diamond13: large zero-sum 4-spin gauge move -> rejected: negative diagonal entry
+killed   diamond13: large zero-sum 6-spin gauge move -> rejected: negative diagonal entry
+killed   MG: identity coefficient + 1 -> rejected: identity coefficient does not vanish
+killed   MG: denominator + 1 -> rejected: orbit sum rule violated
+killed   diamond13: identity coefficient + 1 -> rejected: identity coefficient does not vanish
+killed   diamond13: denominator + 1 -> rejected: orbit sum rule violated
+killed   b16: identity coefficient + 1 -> rejected: identity coefficient does not vanish
+killed   b16: denominator + 1 -> rejected: orbit sum rule violated
+killed   diamond13: claims J2=0.6 -> rejected: orbit sum rule violated
+killed   diamond13: claims J2=0 -> rejected: orbit sum rule violated
+killed   diamond13: claims J1=2 -> rejected: J1
+killed   star12: J2 on kagome -> rejected: lower couplings
+killed   diamond13: chain lattice -> rejected: not lattice sites
+killed   diamond13: triangular lattice -> rejected: lower couplings
+killed   star12: triangular lattice -> rejected: orbit sum rule violated
+killed   star12: unknown lattice -> rejected: unknown lattice
+killed   diamond13: site moved -> rejected: not a lattice symmetry of the cluster
+killed   diamond13: two sites exchanged -> rejected: not a lattice symmetry of the cluster
+killed   star12: site moved onto a void -> rejected: not lattice sites
+killed   diamond13: repeated site -> rejected: bad cluster
+killed   diamond13: group drop -> rejected: group not closed
+killed   diamond13: group repeat -> rejected: group repeats
+killed   diamond13: group noident -> rejected: group must start with the identity
+killed   diamond13: group fake -> rejected: not a lattice symmetry of the cluster
+killed   diamond13: group notperm -> rejected: not a permutation
+killed   diamond13: group trivial -> rejected: identity coefficient does not vanish
+killed   diamond13: group empty -> rejected: group must start with the identity
+killed   diamond13: pair same -> rejected: pair out of range
+killed   diamond13: pair range -> rejected: pair out of range
+killed   diamond13: pair overlap -> rejected: pairs overlap
+killed   diamond13: pair order -> rejected: pair out of range
+killed   diamond13: pair empty -> rejected: empty term
+killed   diamond13: pair float -> rejected: floating-point literal in certificate: 0.5
+killed   diamond13: duplicate term -> rejected: duplicate term
+killed   diamond13: e_lb denominator 0 -> rejected: bad rational
+killed   diamond13: e_lb as string -> rejected: bad rational
+killed   diamond13: unknown kind -> rejected: unknown kind
+killed   diamond13: symmetry sector 0 dropped -> rejected: sector dimensions do not add up
+killed   diamond13: symmetry sector 2 dropped -> rejected: sector dimensions do not add up
+killed   diamond13: symmetry sector 4 dropped -> rejected: KeyError ((4, 1, 5, 9, 0, 2, 6, 10, 12, 3, 7, 11, 8))
+killed   chain8: symmetry sector dropped -> rejected: sector dimensions do not add up
+killed   star12: symmetry sector dropped -> rejected: sector dimensions do not add up
+killed   diamond13: sector used twice (not orthogonal) -> rejected: sectors not orthogonal
+killed   star12: sector used twice (not orthogonal) -> rejected: sectors not orthogonal
+killed   diamond13: sign of one character flipped -> rejected: not a character
+killed   star12: sign of one character flipped -> rejected: not a character
+killed   diamond13: wrong multiplicity -> rejected: sector dimensions do not add up
+killed   MG: swaps replaced by Ising part -> rejected: W does not commute with S^-
+killed   diamond13: swaps replaced by Ising part -> rejected: W does not commute with S^-
+killed   diamond13: antiparallel sign flipped -> rejected: W does not commute with S^-
+killed   MG: one diagonal matrix entry - 1 -> rejected: block not positive semidefinite
+killed   chain8: one off-diagonal entry damaged -> rejected: block not positive semidefinite
+killed   star12: one off-diagonal entry damaged -> rejected: slot bound
+killed   diamond13: one off-diagonal entry damaged -> rejected: block not positive
+killed   diamond13: one diagonal entry damaged -> rejected: block not positive
+killed   diamond13: remainder not dominated -> rejected: block not positive
+killed   diamond13: group law corrupted -> rejected: sector dimensions do not add up
+killed   upper bound: lower -> rejected: upper bound not met
+killed   upper bound: amp -> rejected: upper bound not met
+killed   upper bound: dup -> rejected: amplitude given twice
+killed   upper bound: sz -> rejected: state
+killed   upper bound: zero -> rejected: zero vector
+killed   upper bound: j2 -> rejected: upper bound not met
+killed   upper bound: tile -> rejected: tile
+killed   [chain_J2_0p0_13site] e_lb + 2e-5 -> rejected: slot bound
+killed   [chain_J2_0p0_13site] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p0_13site] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p0_13site] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p0_13site] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p0_13site] J1 = 1 + 1e-9 -> rejected: J1
+killed   [chain_J2_0p0_13site] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [chain_J2_0p0_13site] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [chain_J2_0p0_13site] symmetry operation repeated -> rejected: group repeats
+killed   [chain_J2_0p0_aux_8site] e_lb + 2e-5 -> rejected: block not positive semidefinite
+killed   [chain_J2_0p0_aux_8site] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p0_aux_8site] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p0_aux_8site] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p0_aux_8site] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p0_aux_8site] J1 = 1 + 1e-9 -> rejected: J1
+killed   [chain_J2_0p0_aux_8site] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [chain_J2_0p0_aux_8site] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [chain_J2_0p0_aux_8site] symmetry operation repeated -> rejected: group repeats
+killed   [chain_J2_0p5_majumdar_ghosh_3site] e_lb + 2e-5 -> rejected: negative diagonal entry
+killed   [chain_J2_0p5_majumdar_ghosh_3site] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p5_majumdar_ghosh_3site] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p5_majumdar_ghosh_3site] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p5_majumdar_ghosh_3site] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [chain_J2_0p5_majumdar_ghosh_3site] J1 = 1 + 1e-9 -> rejected: J1
+killed   [chain_J2_0p5_majumdar_ghosh_3site] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [chain_J2_0p5_majumdar_ghosh_3site] symmetry operation repeated -> rejected: group repeats
+killed   [kagome_aux_star12] e_lb + 2e-5 -> rejected: block not positive
+killed   [kagome_aux_star12] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [kagome_aux_star12] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [kagome_aux_star12] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [kagome_aux_star12] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [kagome_aux_star12] J1 = 1 + 1e-9 -> rejected: J1
+killed   [kagome_aux_star12] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [kagome_aux_star12] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [kagome_aux_star12] symmetry operation repeated -> rejected: group repeats
+killed   [kagome_k14] e_lb + 2e-5 -> rejected: block not positive
+killed   [kagome_k14] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [kagome_k14] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [kagome_k14] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [kagome_k14] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [kagome_k14] J1 = 1 + 1e-9 -> rejected: J1
+killed   [kagome_k14] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [kagome_k14] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [kagome_k14] symmetry operation repeated -> rejected: group repeats
+killed   [square_J2_0p0_b16] e_lb + 2e-5 -> rejected: block not positive
+killed   [square_J2_0p0_b16] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p0_b16] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p0_b16] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p0_b16] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p0_b16] J1 = 1 + 1e-9 -> rejected: J1
+killed   [square_J2_0p0_b16] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [square_J2_0p0_b16] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [square_J2_0p0_b16] symmetry operation repeated -> rejected: group repeats
+killed   [square_J2_0p0_upper_tile4x4] e_ub lowered by 1e-6 -> rejected: upper bound not met
+killed   [square_J2_0p0_upper_tile4x4] one amplitude changed -> rejected: upper bound not met
+killed   [square_J2_0p0_upper_tile4x4] J2 lowered, energy lowered -> rejected: upper bound not met
+killed   [square_J2_0p25_b16] e_lb + 2e-5 -> rejected: block not positive
+killed   [square_J2_0p25_b16] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p25_b16] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p25_b16] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p25_b16] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p25_b16] J1 = 1 + 1e-9 -> rejected: J1
+killed   [square_J2_0p25_b16] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [square_J2_0p25_b16] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [square_J2_0p25_b16] symmetry operation repeated -> rejected: group repeats
+killed   [square_J2_0p25_upper_tile4x4] e_ub lowered by 1e-6 -> rejected: upper bound not met
+killed   [square_J2_0p25_upper_tile4x4] one amplitude changed -> rejected: upper bound not met
+killed   [square_J2_0p25_upper_tile4x4] J2 lowered, energy lowered -> rejected: upper bound not met
+killed   [square_J2_0p55_b16] e_lb + 2e-5 -> rejected: block not positive
+killed   [square_J2_0p55_b16] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p55_b16] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p55_b16] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p55_b16] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p55_b16] J1 = 1 + 1e-9 -> rejected: J1
+killed   [square_J2_0p55_b16] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [square_J2_0p55_b16] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [square_J2_0p55_b16] symmetry operation repeated -> rejected: group repeats
+killed   [square_J2_0p55_upper_tile4x4] e_ub lowered by 1e-6 -> rejected: upper bound not met
+killed   [square_J2_0p55_upper_tile4x4] one amplitude changed -> rejected: upper bound not met
+killed   [square_J2_0p55_upper_tile4x4] J2 lowered, energy lowered -> rejected: upper bound not met
+killed   [square_J2_0p5_aux_diamond13_6spin] e_lb + 2e-5 -> rejected: block not positive
+killed   [square_J2_0p5_aux_diamond13_6spin] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p5_aux_diamond13_6spin] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p5_aux_diamond13_6spin] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p5_aux_diamond13_6spin] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p5_aux_diamond13_6spin] J1 = 1 + 1e-9 -> rejected: J1
+killed   [square_J2_0p5_aux_diamond13_6spin] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [square_J2_0p5_aux_diamond13_6spin] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [square_J2_0p5_aux_diamond13_6spin] symmetry operation repeated -> rejected: group repeats
+killed   [square_J2_0p5_b16] e_lb + 2e-5 -> rejected: block not positive
+killed   [square_J2_0p5_b16] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p5_b16] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p5_b16] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p5_b16] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p5_b16] J1 = 1 + 1e-9 -> rejected: J1
+killed   [square_J2_0p5_b16] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [square_J2_0p5_b16] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [square_J2_0p5_b16] symmetry operation repeated -> rejected: group repeats
+killed   [square_J2_0p5_upper_tile4x4] e_ub lowered by 1e-6 -> rejected: upper bound not met
+killed   [square_J2_0p5_upper_tile4x4] one amplitude changed -> rejected: upper bound not met
+killed   [square_J2_0p5_upper_tile4x4] J2 lowered, energy lowered -> rejected: upper bound not met
+killed   [square_J2_0p6_b16] e_lb + 2e-5 -> rejected: block not positive
+killed   [square_J2_0p6_b16] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p6_b16] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p6_b16] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p6_b16] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [square_J2_0p6_b16] J1 = 1 + 1e-9 -> rejected: J1
+killed   [square_J2_0p6_b16] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [square_J2_0p6_b16] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [square_J2_0p6_b16] symmetry operation repeated -> rejected: group repeats
+killed   [square_J2_0p6_upper_tile4x4] e_ub lowered by 1e-6 -> rejected: upper bound not met
+killed   [square_J2_0p6_upper_tile4x4] one amplitude changed -> rejected: upper bound not met
+killed   [square_J2_0p6_upper_tile4x4] J2 lowered, energy lowered -> rejected: upper bound not met
+killed   [square_J2_1p0_b16] e_lb + 2e-5 -> rejected: block not positive
+killed   [square_J2_1p0_b16] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_1p0_b16] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_1p0_b16] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [square_J2_1p0_b16] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [square_J2_1p0_b16] J1 = 1 + 1e-9 -> rejected: J1
+killed   [square_J2_1p0_b16] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [square_J2_1p0_b16] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [square_J2_1p0_b16] symmetry operation repeated -> rejected: group repeats
+killed   [square_J2_1p0_r44] e_lb + 2e-5 -> rejected: block not positive
+killed   [square_J2_1p0_r44] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_1p0_r44] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [square_J2_1p0_r44] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [square_J2_1p0_r44] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [square_J2_1p0_r44] J1 = 1 + 1e-9 -> rejected: J1
+killed   [square_J2_1p0_r44] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [square_J2_1p0_r44] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [square_J2_1p0_r44] symmetry operation repeated -> rejected: group repeats
+killed   [square_J2_1p0_upper_tile4x4] e_ub lowered by 1e-6 -> rejected: upper bound not met
+killed   [square_J2_1p0_upper_tile4x4] one amplitude changed -> rejected: upper bound not met
+killed   [square_J2_1p0_upper_tile4x4] J2 lowered, energy lowered -> rejected: upper bound not met
+killed   [triangular_t14] e_lb + 2e-5 -> rejected: block not positive
+killed   [triangular_t14] one 2-spin coefficient + 1 unit -> rejected: identity coefficient does not vanish
+killed   [triangular_t14] last coefficient - 1 unit -> rejected: identity coefficient does not vanish
+killed   [triangular_t14] last coefficient dropped -> rejected: identity coefficient does not vanish
+killed   [triangular_t14] identity coefficient - 1 -> rejected: identity coefficient does not vanish
+killed   [triangular_t14] J1 = 1 + 1e-9 -> rejected: J1
+killed   [triangular_t14] last site moved far away -> rejected: not a lattice symmetry of the cluster
+killed   [triangular_t14] zero-sum 2-spin gauge move -> rejected: negative diagonal entry
+killed   [triangular_t14] symmetry operation repeated -> rejected: group repeats
+certificate files covered: 20 of 20
+mutants: 242, killed: 242, survivors: 0
+RESULT: PASS

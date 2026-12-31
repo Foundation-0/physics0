@@ -1,0 +1,1 @@
+{"kind":"lower","lattice":"chain","couplings":{"J1":[1,1],"J2":[1,2]},"sites":[[0,0],[1,0],[2,0]],"group":[[false,true,2],[2,1,0]],"denominator":201326592,"identity":-75497472,"e_lb":[-3,8],"terms":[[50331648,[[0,1]]],[50331648,[[0,2]]]]}
