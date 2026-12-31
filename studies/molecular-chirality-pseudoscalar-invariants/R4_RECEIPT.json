@@ -1,0 +1,70 @@
+{
+  "PYCACHE": 0,
+  "byte_identical": true,
+  "cleanliness": "raw, decoded and folded",
+  "cpu_only": true,
+  "exact": {
+    "A_accuracy": "1/2",
+    "A_ties": 14,
+    "B_rate": "1/1",
+    "B_separated": 14,
+    "components": 3360,
+    "controls": 6,
+    "mirror_leak": "0/1",
+    "opposite": 4,
+    "pairs": 14,
+    "rotation_error": "0/1",
+    "trials": 280
+  },
+  "files_checked": [
+    "MANUSCRIPT.md",
+    "R4_RECEIPT.json",
+    "README.md",
+    "SHA256SUMS.txt",
+    "STUDY_REPORT.md",
+    "bio_chirality_certificates.json",
+    "independent_checks.py",
+    "mutate_bio_chirality.py",
+    "run_r4.py",
+    "verify_bio_chirality.py"
+  ],
+  "float64": {
+    "max_D_error": 1.009713856728258e-15,
+    "max_log_error": 3.1947824015906196e-21,
+    "mirror_gap": 0.0,
+    "naive_inf": 4,
+    "naive_nan": 4
+  },
+  "modes": [
+    "-I -B",
+    "-I -O -B",
+    "-I -B -W error"
+  ],
+  "mutations": {
+    "exception_only": 0,
+    "groups": {
+      "data": 429,
+      "encoding": 4,
+      "logic": 19,
+      "prose": 12,
+      "refusal": 15
+    },
+    "killed": 479,
+    "misattributions": 0,
+    "survivors": 0
+  },
+  "payload": {
+    "MANUSCRIPT.md": "e0deb4f9a1e60913e3b35bda493551351002f0bd48915fa659a22e43ae471a1f",
+    "README.md": "305299bdd7bfb1ba454f5b13fdea15ada1fe4f152318dd6bf35be7027bef2387",
+    "STUDY_REPORT.md": "89a443aebcec9cc555e81329ea6f5187e3d34f128c0da71016ec8debd18e7ba2",
+    "bio_chirality_certificates.json": "54db8388c1de549ef9fb00059520ee490d93db1a82c3e409c1b8a0db126002ad",
+    "independent_checks.py": "8eb94ae64824058eaf11213bd5bc399bf50b2b69708c192948ea2206bad04ca3",
+    "mutate_bio_chirality.py": "95e9b7979be86232f4bbe0a09d5ce4e117e0337171865676d3a80197a364060c",
+    "run_r4.py": "9c11e4a50de2cd747837ad4b718a843116b0f43259f2d5b2772a025664fe18ed",
+    "verify_bio_chirality.py": "fb9fb5facc2e20dcd839a9c4c45652efcec5789b4c35088e3efd46d797c88e1a"
+  },
+  "replay": {
+    "independent_checks.py": "independent pairs=14 ties=14 separated=14 controls=6 rotations=280 components=3360 flips=4 anchor=+21/-63",
+    "verify_bio_chirality.py": "primary exact, binary64 and both documents verified"
+  }
+}
