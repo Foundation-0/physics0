@@ -1,0 +1,11 @@
+verify_handoff.py replayed in three isolated CPython modes, byte-identical stdout, empty stderr:
+  python3 -I -B verify_handoff.py
+  python3 -I -O -B verify_handoff.py
+  python3 -I -B -W error verify_handoff.py
+verify_handoff.py  SHA256=611c43cf30ae302a0cf887f85d9a5888872e2cb392fd678c6d9bd9cd0cbe2c9f
+lean_handoff_kagome.json  SHA256=ca1be2d706cf47be6918e28acf792977bf4daae670a28741b2712e021a1ee899
+
+Star sites 12, words 102 congruence classes 5
+Checked Gram blocks 56 largest 132 columns 2510 other states covered by complement 1586
+SOS e0 >= -1161131/2500000
+PASS

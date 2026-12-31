@@ -1,0 +1,22 @@
+Full exact replay on CPython 3.14.8
+CPU only, CUDA_VISIBLE_DEVICES empty. Fresh scratch directory each pass.
+Peak summed VmRSS of process tree sampled every 250 ms, scratch logical bytes tracked separately.
+verify_kagome_exact.py  SHA256=8a14ff4adeb31b5982c5c1cbf98e1f8183d92cc1030c90af395b55d8e9ec51d1
+certificate/meta.json  SHA256=e9cbe02eeea7da6265a5e3237261b135cf5fb1ff1daa661402c755f157828150
+AST scan found zero asserts, float constants or float names.
+-I -B  rc=0  stderr_bytes=0  SHA256=892a0ff3704b34bfc0bc127c0005dbc20bf532a3b2f3677c21991674f317e96b  wall_ms=342973  peak_RSS_KiB=3706188  peak_scratch_bytes=1523752192
+-I -O -B  rc=0  stderr_bytes=0  SHA256=892a0ff3704b34bfc0bc127c0005dbc20bf532a3b2f3677c21991674f317e96b  wall_ms=403843  peak_RSS_KiB=3495780  peak_scratch_bytes=1523752192
+-I -B -W error  rc=0  stderr_bytes=0  SHA256=892a0ff3704b34bfc0bc127c0005dbc20bf532a3b2f3677c21991674f317e96b  wall_ms=597427  peak_RSS_KiB=3809176  peak_scratch_bytes=1523752192
+PASS, byte-identical stdout in all three modes
+
+Kagome J=1   16 spins   24 bonds   weight 2   torus periods 2L, L >= 6
+Half-turn cut 15   mirror pairs (0, 2, 4, 6, 8, 10, 14)   overlaps 14, 13
+beta 819436469080671/35184372088832 shift -2923370742031119/281474976710656 exponent allowance 1/1048576
+metadata SHA-256 e9cbe02eeea7da6265a5e3237261b135cf5fb1ff1daa661402c755f157828150
+Certified spectral blocks 25 maximum orthogonality test numerator 6639 scale 281474976710656
+Hamiltonian and weighted partial trace reconstructed
+Cluster residuals (2S, parity, pivots, minimum root) [(0, 0, 715, 99515797475878), (0, 1, 715, 99515647754754), (2, 0, 1723, 99515596911519), (2, 1, 1709, 99515527684589), (4, 0, 1827, 99515358690453), (4, 1, 1813, 99515444693871), (6, 0, 1281, 99515349452012), (6, 1, 1267, 99515627976743), (8, 0, 637, 99515655160342), (8, 1, 623, 99515552964566), (10, 0, 223, 99515754653004), (10, 1, 217, 99515720553353), (12, 0, 55, 99516067570163), (12, 1, 49, 99515941510052), (14, 0, 8, 99516155074854), (14, 1, 7, 99515914846139), (16, 0, 1, 99516591054501)]
+Trace gaps (2S, (pivots, minimum root)) [(1, (1430, 1631675249816)), (3, (2002, 1940758696763)), (5, (1638, 3014233546852)), (7, (910, 2415332729764)), (9, (350, 3341994722104)), (11, (90, 139829873494584)), (13, (14, 154057524635556)), (15, (1, 164698626244658))]
+Strictly positive integer Cholesky pivots 19305
+CERTIFIED e0 >= -445942291/1000000000 = -0.445942291
+PASS

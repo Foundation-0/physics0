@@ -1,0 +1,25 @@
+claim plus one numerator unit | rc=1 | FAIL claim rounding
+beta negative | rc=1 | FAIL beta or shift
+change exponent shift | rc=1 | FAIL claim rounding
+lose a bond weight | rc=1 | FAIL bond weight sum
+redistribute weights | rc=1 | FAIL bond weights
+wrong bond endpoint | rc=1 | FAIL bond topology
+move a site | rc=1 | FAIL cluster sites
+duplicate site | rc=1 | FAIL cluster sites
+wrong half turn | rc=1 | FAIL entropy cut
+wrong marginal | rc=1 | FAIL entropy cut
+wrong mirror | rc=1 | FAIL mirror pairs
+nonisometric overlap | rc=1 | FAIL not a lattice isometry
+drop overlap | rc=1 | FAIL overlap count
+float literal | rc=1 | FAIL forbidden JSON number
+boolean | rc=1 | FAIL noninteger or unsupported type
+duplicate key | rc=1 | FAIL duplicate key
+drop parity sector | rc=1 | FAIL missing or extra symmetry block
+incorrect block size | rc=1 | FAIL block size
+corrupt one X entry | rc=1 | FAIL block digest X2_0
+truncate B | rc=1 | FAIL file length B11_0
+rehash degenerate eigenvector | rc=1 | FAIL orthogonality C16_0
+rehash lowered cluster log | rc=1 | FAIL nonpositive pivot C16_0 0
+rehash excessive exponential | rc=1 | FAIL nonpositive pivot gap 15 0
+rehash positive exponent | rc=1 | FAIL spectrum range
+Rejected 24 of 24 with empty stderr
