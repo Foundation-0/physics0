@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1080" role="img" aria-labelledby="title desc">
+<title id="title">Thermodynamic energy brackets</title>
+<desc id="desc">Intervals for nine spin cases and ten Hubbard cases. Diamonds mark literature reference energies. The two panels use different energy scales.</desc>
+<rect width="1120" height="1080" fill="#fcfcf9"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="40" y="51" fill="#1e3542" text-anchor="start" font-size="30" font-weight="700">Ground-state energy per site</text>
+<path d="M664 44 L709 44" stroke="#096d73" stroke-width="5"/>
+<text x="722" y="50" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">Certified interval</text>
+<path d="M899 37 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="918" y="50" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">Reference</text>
+<path d="M40 76 L1080 76" stroke="#93a7ac" stroke-width="1"/>
+<text x="40" y="115" fill="#1e3542" text-anchor="start" font-size="20" font-weight="700">Spin systems</text>
+<text x="40" y="141" fill="#486472" text-anchor="start" font-size="15" font-weight="400">Exchange units</text>
+<text x="1080" y="141" fill="#486472" text-anchor="end" font-size="15" font-weight="600">Width</text>
+<path d="M241 163 L241 505" stroke="#d3dddd" stroke-width="1"/>
+<text x="241" y="152" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.8</text>
+<path d="M328 163 L328 505" stroke="#d3dddd" stroke-width="1"/>
+<text x="328" y="152" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.75</text>
+<path d="M416 163 L416 505" stroke="#d3dddd" stroke-width="1"/>
+<text x="416" y="152" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.7</text>
+<path d="M503 163 L503 505" stroke="#d3dddd" stroke-width="1"/>
+<text x="503" y="152" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.65</text>
+<path d="M591 163 L591 505" stroke="#d3dddd" stroke-width="1"/>
+<text x="591" y="152" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.6</text>
+<path d="M678 163 L678 505" stroke="#d3dddd" stroke-width="1"/>
+<text x="678" y="152" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.55</text>
+<path d="M765 163 L765 505" stroke="#d3dddd" stroke-width="1"/>
+<text x="765" y="152" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.5</text>
+<path d="M853 163 L853 505" stroke="#d3dddd" stroke-width="1"/>
+<text x="853" y="152" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.45</text>
+<path d="M940 163 L940 505" stroke="#d3dddd" stroke-width="1"/>
+<text x="940" y="152" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.4</text>
+<text x="40" y="188" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">Square</text>
+<path d="M434 182 L548 182" stroke="#096d73" stroke-width="5"/>
+<path d="M434 174 L434 190" stroke="#096d73" stroke-width="3"/>
+<path d="M548 174 L548 190" stroke="#096d73" stroke-width="3"/>
+<path d="M469 175 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="188" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.06529</text>
+<text x="40" y="226" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">g = 0.25</text>
+<path d="M584 220 L710 220" stroke="#096d73" stroke-width="5"/>
+<path d="M584 212 L584 228" stroke="#096d73" stroke-width="3"/>
+<path d="M710 212 L710 228" stroke="#096d73" stroke-width="3"/>
+<path d="M638 213 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="226" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.07217</text>
+<text x="40" y="264" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">g = 0.45</text>
+<path d="M694 258 L803 258" stroke="#096d73" stroke-width="5"/>
+<path d="M694 250 L694 266" stroke="#096d73" stroke-width="3"/>
+<path d="M803 250 L803 266" stroke="#096d73" stroke-width="3"/>
+<path d="M750 251 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="264" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.06231</text>
+<text x="40" y="302" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">g = 0.50</text>
+<path d="M708 296 L819 296" stroke="#096d73" stroke-width="5"/>
+<path d="M708 288 L708 304" stroke="#096d73" stroke-width="3"/>
+<path d="M819 288 L819 304" stroke="#096d73" stroke-width="3"/>
+<path d="M771 289 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="302" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.06365</text>
+<text x="40" y="340" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">g = 0.55</text>
+<path d="M725 334 L835 334" stroke="#096d73" stroke-width="5"/>
+<path d="M725 326 L725 342" stroke="#096d73" stroke-width="3"/>
+<path d="M835 326 L835 342" stroke="#096d73" stroke-width="3"/>
+<path d="M789 327 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="340" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.0625</text>
+<text x="40" y="378" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">g = 0.60</text>
+<path d="M714 372 L849 372" stroke="#096d73" stroke-width="5"/>
+<path d="M714 364 L714 380" stroke="#096d73" stroke-width="3"/>
+<path d="M849 364 L849 380" stroke="#096d73" stroke-width="3"/>
+<path d="M807 365 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="378" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.07711</text>
+<text x="40" y="416" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">g = 1.00</text>
+<path d="M303 410 L562 410" stroke="#096d73" stroke-width="5"/>
+<path d="M303 402 L303 418" stroke="#096d73" stroke-width="3"/>
+<path d="M562 402 L562 418" stroke="#096d73" stroke-width="3"/>
+<path d="M422 403 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="416" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.14853</text>
+<text x="40" y="454" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">Kagome</text>
+<path d="M824 448 L909 448" stroke="#096d73" stroke-width="5"/>
+<path d="M824 440 L824 456" stroke="#096d73" stroke-width="3"/>
+<path d="M909 440 L909 456" stroke="#096d73" stroke-width="3"/>
+<path d="M873 441 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="454" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.04875</text>
+<text x="40" y="492" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">Triangular</text>
+<path d="M598 486 L797 486" stroke="#096d73" stroke-width="5"/>
+<path d="M598 478 L598 494" stroke="#096d73" stroke-width="3"/>
+<path d="M797 478 L797 494" stroke="#096d73" stroke-width="3"/>
+<path d="M677 479 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="492" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.1138</text>
+<path d="M40 530 L1080 530" stroke="#93a7ac" stroke-width="1"/>
+<text x="40" y="568" fill="#1e3542" text-anchor="start" font-size="20" font-weight="700">Square Hubbard model</text>
+<text x="40" y="594" fill="#486472" text-anchor="start" font-size="15" font-weight="400">Hopping units</text>
+<text x="1080" y="594" fill="#486472" text-anchor="end" font-size="15" font-weight="600">Width</text>
+<path d="M241 616 L241 996" stroke="#d3dddd" stroke-width="1"/>
+<text x="241" y="605" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−1.7</text>
+<path d="M381 616 L381 996" stroke="#d3dddd" stroke-width="1"/>
+<text x="381" y="605" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−1.4</text>
+<path d="M521 616 L521 996" stroke="#d3dddd" stroke-width="1"/>
+<text x="521" y="605" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−1.1</text>
+<path d="M660 616 L660 996" stroke="#d3dddd" stroke-width="1"/>
+<text x="660" y="605" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.8</text>
+<path d="M800 616 L800 996" stroke="#d3dddd" stroke-width="1"/>
+<text x="800" y="605" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.5</text>
+<path d="M940 616 L940 996" stroke="#d3dddd" stroke-width="1"/>
+<text x="940" y="605" fill="#486472" text-anchor="middle" font-size="14" font-weight="400">−0.2</text>
+<text x="40" y="641" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 0,   n = 1</text>
+<path d="M278 635 L278 635" stroke="#096d73" stroke-width="5"/>
+<path d="M278 627 L278 643" stroke="#096d73" stroke-width="3"/>
+<path d="M278 627 L278 643" stroke="#096d73" stroke-width="3"/>
+<path d="M278 628 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="641" fill="#254552" text-anchor="end" font-size="16" font-weight="400">≤ 4 × 10⁻⁹</text>
+<text x="40" y="679" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 0,   n = 7/8</text>
+<path d="M284 673 L284 673" stroke="#096d73" stroke-width="5"/>
+<path d="M284 665 L284 681" stroke="#096d73" stroke-width="3"/>
+<path d="M284 665 L284 681" stroke="#096d73" stroke-width="3"/>
+<path d="M284 666 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="679" fill="#254552" text-anchor="end" font-size="16" font-weight="400">≤ 4 × 10⁻⁹</text>
+<text x="40" y="717" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 2,   n = 1</text>
+<path d="M377 711 L511 711" stroke="#096d73" stroke-width="5"/>
+<path d="M377 703 L377 719" stroke="#096d73" stroke-width="3"/>
+<path d="M511 703 L511 719" stroke="#096d73" stroke-width="3"/>
+<path d="M485 704 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="717" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.28695</text>
+<text x="40" y="755" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 2,   n = 7/8</text>
+<path d="M346 749 L462 749" stroke="#096d73" stroke-width="5"/>
+<path d="M346 741 L346 757" stroke="#096d73" stroke-width="3"/>
+<path d="M462 741 L462 757" stroke="#096d73" stroke-width="3"/>
+<path d="M440 742 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="755" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.249</text>
+<text x="40" y="793" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 4,   n = 1</text>
+<path d="M476 787 L741 787" stroke="#096d73" stroke-width="5"/>
+<path d="M476 779 L476 795" stroke="#096d73" stroke-width="3"/>
+<path d="M741 779 L741 795" stroke="#096d73" stroke-width="3"/>
+<path d="M632 780 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="793" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.56847</text>
+<text x="40" y="831" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 4,   n = 7/8</text>
+<path d="M409 825 L641 825" stroke="#096d73" stroke-width="5"/>
+<path d="M409 817 L409 833" stroke="#096d73" stroke-width="3"/>
+<path d="M641 817 L641 833" stroke="#096d73" stroke-width="3"/>
+<path d="M555 818 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="831" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.49799</text>
+<text x="40" y="869" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 8,   n = 1</text>
+<path d="M675 863 L857 863" stroke="#096d73" stroke-width="5"/>
+<path d="M675 855 L675 871" stroke="#096d73" stroke-width="3"/>
+<path d="M857 855 L857 871" stroke="#096d73" stroke-width="3"/>
+<path d="M789 856 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="869" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.39069</text>
+<text x="40" y="907" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 8,   n = 7/8</text>
+<path d="M533 901 L777 901" stroke="#096d73" stroke-width="5"/>
+<path d="M533 893 L533 909" stroke="#096d73" stroke-width="3"/>
+<path d="M777 893 L777 909" stroke="#096d73" stroke-width="3"/>
+<path d="M676 894 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="907" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.5217</text>
+<text x="40" y="945" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 12,   n = 1</text>
+<path d="M790 939 L909 939" stroke="#096d73" stroke-width="5"/>
+<path d="M790 931 L790 947" stroke="#096d73" stroke-width="3"/>
+<path d="M909 931 L909 947" stroke="#096d73" stroke-width="3"/>
+<path d="M861 932 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="945" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.25396</text>
+<text x="40" y="983" fill="#1e3542" text-anchor="start" font-size="16" font-weight="400">U = 12,   n = 7/8</text>
+<path d="M613 977 L816 977" stroke="#096d73" stroke-width="5"/>
+<path d="M613 969 L613 985" stroke="#096d73" stroke-width="3"/>
+<path d="M816 969 L816 985" stroke="#096d73" stroke-width="3"/>
+<path d="M733 970 l7 7 -7 7 -7 -7 Z" fill="#b4491f" stroke="#ffffff" stroke-width="1"/>
+<text x="1080" y="983" fill="#254552" text-anchor="end" font-size="16" font-weight="400">0.43432</text>
+<text x="40" y="1047" fill="#486472" text-anchor="start" font-size="15" font-weight="400">Widths rounded upward. Free-band intervals are narrower than one pixel. Reference values have varying finite-size errors.</text>
+</g></svg>
