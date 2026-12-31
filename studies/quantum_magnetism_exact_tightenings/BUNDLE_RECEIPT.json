@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "oracle": 6973,
+    "primary": 7000
+  },
+  "files": [
+    "BUNDLE_RECEIPT.json",
+    "CERTIFICATES.json",
+    "MANUSCRIPT.md",
+    "README.md",
+    "SHA256SUMS.txt",
+    "independent_oracle.py",
+    "mutate_quantum_magnetism.py",
+    "verify_bundle.py",
+    "verify_quantum_magnetism.py"
+  ],
+  "mutations": {
+    "certificate_mutants": 14,
+    "crash_as_kill": 0,
+    "crash_controls": 36,
+    "input_mutants": 3,
+    "semantic_mutants": 38
+  },
+  "python_files_scanned": 4,
+  "python_modes": [
+    "-I -B",
+    "-I -O -B",
+    "-I -B -W error"
+  ],
+  "stdout_sha256": {
+    "independent_oracle.py": "2836bc694c3e937ec6deefd8240e1ca5be807a6a6bbcc4acb482c7a72184708c",
+    "mutate_quantum_magnetism.py": "189e7cedde3917fdcd9cda33f3a0880eafcfdc75e779790ce2cc8678cbd4f6d0",
+    "verify_quantum_magnetism.py": "aa07a218254eac4b55581290a4dfbe6635fb057af4ac2faa9978d53a51688df8"
+  }
+}
