@@ -1,0 +1,92 @@
+Recorded runs, 1 January 2027, 4 cores, Python 3.13.18, gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+NumPy 2.5.3 SciPy 1.18.1
+
+== verify_crown.py
+PASS crown18-bonds.txt: e0 >= -5501583/10000000 = -0.5501583000
+PASS crown18-two-spin-null.txt: e0 >= -219843/400000 = -0.5496075000
+PASS crown18-four-spin-null.txt: e0 >= -1077427/2000000 = -0.5387135000
+
+== independent_check.c
+PASS independent: e0 >= -550158300/1000000000 (S^z=0 dimension 48620)
+PASS independent: e0 >= -549607500/1000000000 (S^z=0 dimension 48620)
+PASS independent: e0 >= -538713500/1000000000 (S^z=0 dimension 48620)
+
+== negative_controls.py fast
+killed | bond weight +1, line 22 | reject (cover: nearest-neighbour bond coefficient) | REJECT cover: bond coefficient
+killed | bond weight +1, line 34 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | bond weight +1, line 46 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | bond weight +1, line 58 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | bond weight +1, line 70 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | bond weight +1, line 82 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | bond weight +1, line 94 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | bond weight +1, line 106 | reject (cover: nearest-neighbour bond coefficient) | REJECT cover: bond coefficient
+killed | bond weight +1, line 118 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | bond weight +1, line 130 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | bond weight +1, line 142 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 145 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 295 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 445 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 595 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 745 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 895 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 1045 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 1195 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 1345 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 1495 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 1645 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 1795 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 1945 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 2095 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 2245 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 2395 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 2545 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 2695 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 2845 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad weight +1, line 2995 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad deleted, line 145 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad deleted, line 645 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad deleted, line 1145 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad deleted, line 1645 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad deleted, line 2145 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | quad deleted, line 2645 | reject (cover: nonzero residual operator) | REJECT cover: residual
+killed | site moved, line 4 | reject (lattice: sites) | REJECT site off lattice
+killed | site moved, line 8 | reject (lattice: sites) | REJECT site off lattice
+killed | site moved, line 12 | reject (lattice: sites) | REJECT site off lattice
+killed | site moved, line 16 | reject (lattice: sites) | REJECT site off lattice
+killed | site moved, line 20 | reject (lattice: sites) | REJECT site off lattice
+killed | site duplicated | reject (lattice: sites) | REJECT site off lattice
+killed | D changed | reject (cover: nearest-neighbour bond coefficient) | REJECT cover: bond coefficient
+killed | duplicate L | reject (parse: duplicate L) | REJECT parse
+killed | duplicate term | reject (parse: quad key) | REJECT cover: residual
+killed | float token | reject (parse: line 3097) | REJECT parse
+killed | unknown record | reject (parse: line 3097) | REJECT parse
+killed | cover-neutral symmetry breaking | reject (symmetry: bond weights) | REJECT K not invariant
+49/49 rejected by both verifiers
+
+== negative_controls.py psd
+killed | L raised to -0.5387129 (2e-7 above the cluster minimum) | reject (psd: block A refl=+1 cen=+1 flip=+1) | REJECT psd
+killed | L raised to -0.5380 | reject (psd: block A refl=+1 cen=+1 flip=+1) | REJECT psd
+2/2 rejected by both verifiers
+
+== control/pair_spin_crown.py
+pair spins 010101 -0.550158277
+pair spins 011011 -0.550158272
+pair spins 111111 -0.549428949
+pair spins 000000 -0.549102165
+pair spins 010111 -0.547895390
+pair spins 000101 -0.547859742
+pair spins 011111 -0.547400969
+pair spins 001111 -0.543830122
+pair spins 001101 -0.541604051
+pair spins 001011 -0.541604051
+pair spins 000111 -0.540922112
+pair spins 001001 -0.534267414
+pair spins 000011 -0.533804226
+pair spins 000001 -0.527150858
+minimum -0.550158277 per lattice spin
+
+== control/ed32.c (32-spin periodic cluster)
+sector flip=1 dim 789438
+iter 90 E0 -16.5394812724 per site -0.5168587898
+sector flip=-1 dim 783364
+iter 90 E0 -15.6863029515 per site -0.4901969672
