@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>physics0: physics you can check</title>
+<meta name="description" content="Open physics research from Foundation-0. Exact results with certificates a short program can re-check, and six instruments you can operate.">
+<link rel="canonical" href="https://foundation-0.github.io/physics0/">
+<!-- Link previews need full addresses. Everything else on the page is relative. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Foundation-0">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://foundation-0.github.io/physics0/">
+<meta property="og:title" content="physics0: physics you can check">
+<meta property="og:description" content="Maxwell expected at most 16 points of balance around five charges. An explicit example has exactly 24. See it, turn it, and check the proof.">
+<meta property="og:image" content="https://foundation-0.github.io/physics0/assets/card.jpg">
+<meta property="og:image:secure_url" content="https://foundation-0.github.io/physics0/assets/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Equipotential lines of five positive charges on a deep blue sheet, with points of balance marked in yellow, and the words “Physics you can check”.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="physics0: physics you can check">
+<meta name="twitter:description" content="Maxwell expected at most 16 points of balance around five charges. An explicit example has exactly 24. See it, turn it, and check the proof.">
+<meta name="twitter:image" content="https://foundation-0.github.io/physics0/assets/card.jpg">
+<meta name="twitter:image:alt" content="Equipotential lines of five positive charges on a deep blue sheet, with points of balance marked in yellow, and the words “Physics you can check”.">
+<meta name="theme-color" content="#08203a">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/national-park-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script defer src="js/data.js"></script>
+<script defer src="js/field.js"></script>
+<script defer src="js/models.js"></script>
+<script defer src="js/demos.js"></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to the results</a>
+
+<header class="hero">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <nav aria-label="Main">
+    <a class="home" href="#top" id="top">physics0</a>
+    <a href="#results">Results</a><a href="#areas">Areas</a><a href="#next">Open questions</a><a href="#checking">Checking</a><a class="out" href="https://github.com/Foundation-0/physics0">GitHub</a>
+  </nav>
+  <div class="hero-text">
+    <h1>Physics you<br>can check</h1>
+    <p>This is Foundation-0’s open physics research, done by people and AI agents. Each study comes with exact data that a program can check again, and says plainly what it does not show.</p>
+  </div>
+  <div class="hero-foot">
+    <p>Behind this text is a slice through the field of five positive charges. Each yellow mark is a place where a test charge would feel no force. There are exactly 24.</p>
+    <div class="controls">
+      <label class="slider"><span>Turn the slice</span><output id="hero-tilt-out" for="hero-tilt">0°</output><input type="range" id="hero-tilt" min="0" max="90" step="any" value="0"></label>
+      <button type="button" id="hero-play">Play</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="sheet" id="results" aria-labelledby="h-results">
+  <h2 id="h-results">The strongest results</h2>
+  <p class="lede">These are theorems and exact calculations about stated models. None of them is a measurement. When two programs agree, that is evidence about the arithmetic and not about nature. The pictures are drawn with ordinary decimals. The exact numbers are in the linked certificates.</p>
+  <noscript><p class="lede"><b>The instruments need JavaScript.</b> The text, tables and source links work without it.</p></noscript>
+
+  <article class="result" id="maxwell" aria-labelledby="h-maxwell">
+    <h3 id="h-maxwell">Five charges have 24 points of balance. Maxwell expected at most 16.</h3>
+    <div class="rig">
+      <fieldset class="choices counts" id="configs">
+        <legend>Choose an arrangement. The large number is its exact count of equilibria.</legend>
+        <button type="button" data-cfg="n3-triangle" aria-pressed="false"><span>3 charges</span><strong>4</strong><em>Maxwell: 4</em></button>
+        <button type="button" data-cfg="n4-triangle-plus-centre" aria-pressed="false"><span>4 charges</span><strong>9</strong><em>Maxwell: 9</em></button>
+        <button type="button" data-cfg="n4-eleven" aria-pressed="false"><span>4, rearranged</span><strong>11</strong><em>Maxwell: 9</em></button>
+        <button type="button" data-cfg="n5-abk-bipyramid" aria-pressed="true"><span>5 charges</span><strong>24</strong><em>Maxwell: 16</em></button>
+        <button type="button" data-cfg="n6-abk-plus-centre" aria-pressed="false"><span>6 charges</span><strong>29</strong><em>Maxwell: 25</em></button>
+        <button type="button" data-cfg="n7-abk-second-pair" aria-pressed="false"><span>7 charges</span><strong>44</strong><em>Maxwell: 36</em></button>
+      </fieldset>
+      <canvas id="plate" role="img" aria-label="Equipotential lines of five positive charges with their 24 equilibria marked."></canvas>
+      <div class="controls">
+        <label class="slider"><span>Zoom</span><output id="plate-zoom-out" for="plate-zoom">×1</output><input type="range" id="plate-zoom" min="0" max="1000" value="0"></label>
+        <label class="slider"><span>Turn the slice</span><output id="plate-tilt-out" for="plate-tilt">0°</output><input type="range" id="plate-tilt" min="0" max="90" value="0"></label>
+      </div>
+      <p class="say" id="plate-note"></p>
+      <dl class="read">
+        <div><dt>Equilibria in view</dt><dd id="plate-seen">all 24</dd></div>
+        <div><dt>Lying in this slice</dt><dd id="plate-in"></dd></div>
+        <div><dt>Two falling directions (index 2)</dt><dd id="plate-two">14</dd></div>
+        <div><dt>One falling direction (index 1)</dt><dd id="plate-one">10</dd></div>
+      </dl>
+      <p class="key"><span><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="#ffb82e"/></svg>index 2</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.5 15.5 9 9 15.5 2.5 9Z" fill="none" stroke="#ffb82e" stroke-width="2"/></svg>index 1</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#ffb82e" stroke-width="3"/></svg>equipotential through an equilibrium</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#cfe6fa" stroke-width="3"/></svg>other equipotentials, unevenly spaced</span><span>Small marks lie off the slice</span></p>
+    </div>
+    <div class="pair">
+      <div class="words">
+        <p>Fix some positive charges in space. At an equilibrium their forces on a test charge cancel. In 1873 Maxwell asserted that <i>n</i> charges have at most (<i>n</i> − 1)² such points, when none is degenerate.</p>
+        <p>Arathoon, Ball and Kvalheim published a five-charge counterexample in July 2026, with the idea suggested by an OpenAI model. They showed at least 24 equilibria. Foundation-0 gave explicit rational charges and positions, enclosed all 24, and proved that there are no others. It then found a six-charge example with exactly 29.</p>
+        <math display="block"><mi>V</mi><mo stretchy="false">(</mo><mi>𝐱</mi><mo stretchy="false">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mfrac><msub><mi>q</mi><mi>i</mi></msub><mrow><mo stretchy="false">|</mo><mi>𝐱</mi><mo>−</mo><msub><mi>𝐚</mi><mi>i</mi></msub><mo stretchy="false">|</mo></mrow></mfrac></math>
+        <math display="block"><mo>∇</mo><mi>V</mi><mo>=</mo><mn>0</mn><mspace width=".4em"/><mtext>at an equilibrium</mtext></math>
+      </div>
+      <div class="words">
+        <p class="bounds" style="margin-top:0"><b>Assumptions and units.</b> Ideal point charges at rest in empty space. Charge is in units of one corner charge of the triangle, and length is in the certificate’s own unit, where the triangle has side 3√2. The rearranged four-charge case has its own scale.</p>
+        <p class="bounds"><b>How sure.</b> For three to six charges, two verifiers with no shared code prove the full counts. For seven, one verifier proves that the count is complete. An AI agent reviewed the work independently. No person has reviewed it yet.</p>
+        <p class="bounds"><b>What stays open.</b> Nine is not the most for four charges. Shiva Kintali published eleven in August 2026, and the example shown here is proved to have exactly eleven. Whether three charges can exceed four is unknown.</p>
+        <ul class="sources"><li><a href="https://github.com/Foundation-0/point-charges">Project</a></li><li><a href="https://github.com/Foundation-0/point-charges/blob/main/NOTE.md">Proofs</a></li><li><a href="https://github.com/Foundation-0/point-charges/blob/main/certificates/n5-abk-bipyramid.json">Certificate</a></li><li><a href="https://github.com/Foundation-0/point-charges/blob/main/studies/maxwell-n4-global-exclusion/README.md">Exactly eleven</a></li><li><a href="https://github.com/Foundation-0/point-charges/blob/main/verify_arb.py">Verifier</a></li></ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="result" id="bell" aria-labelledby="h-bell">
+    <h3 id="h-bell">One identity limits what an eavesdropper can learn, at every Bell score</h3>
+    <div class="pair">
+      <div class="words">
+        <p>Alice and Bob each measure half of a shared quantum system. The correlation score <i>s</i> says how far their results go beyond any pre-arranged plan. The higher it is, the less an eavesdropper, Eve, can know about Alice’s first outcome.</p>
+        <math display="block"><mi>G</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo>(</mo><mn>1</mn><mo>+</mo><msqrt><mrow><mn>2</mn><mo>−</mo><mfrac><msup><mi>s</mi><mn>2</mn></msup><mn>4</mn></mfrac></mrow></msqrt><mo>)</mo></mrow></math>
+        <p>The curve itself was already known. What is new is a single sum-of-squares identity with rational coefficients that proves it for every score at once. A family of two-qubit states reaches the curve, so it cannot be lowered.</p>
+        <p class="bounds"><b>Assumptions.</b> Quantum theory holds, and the three parties’ measurements commute. Only the score is known. The bound covers one outcome of one chosen setting.</p>
+        <p class="bounds"><b>What it is not.</b> It is not an experiment, and not a security proof for any device. Two programs check the identity in different algebraic forms. The study records no review by a person.</p>
+        <ul class="sources"><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/bell_di_exact_operator_sos_curve/README.md">Study</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/bell_di_exact_operator_sos_curve/MANUSCRIPT.md">Derivation</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/bell_di_exact_operator_sos_curve/CERTIFICATES.json">Certificate</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/bell_di_exact_operator_sos_curve/verify_bell_sos.py">Verifier 1</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/bell_di_exact_operator_sos_curve/independent_oracle.py">Verifier 2</a></li></ul>
+      </div>
+      <div class="rig">
+        <svg id="bell-plot" class="grab" height="330" role="img" aria-label="Eve’s best guessing probability falls from 1 at a CHSH score of 2 to one half at 2√2."></svg>
+        <div class="controls">
+          <label class="slider"><span>CHSH score <i>s</i></span><output id="bell-s-out" for="bell-s">2.600</output><input type="range" id="bell-s" min="2" max="2.8284271247" step="any" value="2.6"></label>
+          <button type="button" id="bell-next">Next exact point</button>
+        </div>
+        <p class="say" id="bell-say"></p>
+        <dl class="read"><div><dt>Eve’s chance, at most</dt><dd id="bell-g"></dd></div><div><dt>Tilt τ used in the proof</dt><dd id="bell-tau"></dd></div></dl>
+        <p class="key"><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#eef6fd" stroke-width="3"/></svg>the bound</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#8fc7f2" stroke-width="3" stroke-dasharray="6 4"/></svg>one tilted inequality</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="5" fill="none" stroke="#eef6fd" stroke-width="2"/></svg>nine points checked exactly</span></p>
+      </div>
+    </div>
+  </article>
+
+  <article class="result" id="magnets" aria-labelledby="h-magnets">
+    <h3 id="h-magnets">Where a simple magnet must give up its paired state</h3>
+    <div class="pair flip">
+      <div class="rig">
+        <div class="lattice">
+          <svg id="lattice" viewBox="0 0 270 270" role="img" aria-label="Square lattice with diagonal dimers."></svg>
+          <svg id="magnet-plot" class="grab" height="320" role="img" aria-label="Energy per spin against coupling. The dimer state is flat at minus 0.375. The 16-spin tile falls below it above 0.7146."></svg>
+        </div>
+        <label class="slider"><span>Coupling <i>g</i></span><output id="magnet-g-out" for="magnet-g">0.680</output><input type="range" id="magnet-g" min="0.6" max="1" step="0.001" value="0.68"></label>
+        <p class="say" id="magnet-say"></p>
+        <p class="key"><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#eef6fd" stroke-width="3"/></svg>dimers, the same at every coupling</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#ffb82e" stroke-width="3"/></svg>the tile that crosses first</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#4a7aa8" stroke-width="3"/></svg>four other tiles, almost hidden behind it</span></p>
+        <dl class="read"><div><dt>Tile energy per spin</dt><dd id="magnet-e"></dd></div><div><dt>Dimer energy per spin</dt><dd>−0.37500</dd></div><div><dt>Tile minus dimers</dt><dd id="magnet-gap"></dd></div></dl>
+      </div>
+      <div class="words">
+        <p>In the Shastry–Sutherland model, spins on a square lattice pair up along alternate diagonals. That paired state is always an exact solution. It is not always the one with the lowest energy.</p>
+        <p>A repeating block of 16 spins has energy <i>E</i>(<i>g</i>) = <i>ag</i> + <i>b</i> with known fractions <i>a</i> and <i>b</i>. It drops below the pairs when <i>g</i> passes 0.714594…, so above that point the pairs cannot be the ground state. At <i>g</i> = 3/4 the true energy is also proved to be no lower than −0.4403443.</p>
+        <p class="bounds"><b>Assumptions and units.</b> Spin-½ sites on an infinite lattice at zero temperature. Energies are per spin, in units of the diagonal bond.</p>
+        <p class="bounds"><b>What it is not.</b> The crossing belongs to the trial states supplied here. It is not the phase transition, and an earlier trial state gives a stronger endpoint, 0.697. Two programs check the numbers. The study records no review by a person.</p>
+        <ul class="sources"><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/quantum_magnetism_exact_tightenings/README.md">Study</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/quantum_magnetism_exact_tightenings/MANUSCRIPT.md">Derivation</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/quantum_magnetism_exact_tightenings/CERTIFICATES.json">Certificate</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/quantum_magnetism_exact_tightenings/verify_quantum_magnetism.py">Verifier 1</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/quantum_magnetism_exact_tightenings/independent_oracle.py">Verifier 2</a></li></ul>
+      </div>
+    </div>
+    <h4 id="t-cubic">The same study lowers ten upper bounds for cubic magnets, by choosing the best mix of spins within each pair</h4>
+    <div class="scroll" tabindex="0" role="region" aria-labelledby="t-cubic">
+      <table aria-labelledby="t-cubic">
+        <thead><tr><th scope="col">Lattice</th><th scope="col">Diagonal coupling</th><th scope="col">Bounds lowered</th><th scope="col">Previous bound</th><th scope="col">New bound</th><th scope="col">Gain per spin</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Simple cubic</th><td class="num">0</td><td class="num">1</td><td class="num">−31623/40804</td><td class="num">−31/40</td><td class="num">1/408040</td></tr>
+          <tr><th scope="row">Simple cubic</th><td class="num">1/4</td><td class="num">3</td><td class="num">−1011/2312</td><td class="num">−7/16</td><td class="num">1/4624</td></tr>
+          <tr><th scope="row">Simple cubic</th><td class="num">3/10</td><td class="num">1</td><td class="num">−3079/6760</td><td class="num">−201/440</td><td class="num">5/3718</td></tr>
+          <tr><th scope="row">Simple cubic</th><td class="num">1/2</td><td class="num">1</td><td class="num">−1483/2738</td><td class="num">−13/24</td><td class="num">1/32856</td></tr>
+          <tr><th scope="row">Face-centred cubic</th><td>none</td><td class="num">4</td><td class="num">−1483/2738</td><td class="num">−13/24</td><td class="num">1/32856</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="bounds">Energies are per spin, in units of the nearest-neighbour exchange. An eleventh bound, for the simple cubic lattice at 1/5, was already the best of its kind. The study also encloses the energy of the pure Kitaev honeycomb model between −0.196824654693986708 and −0.196824654693986707, on condition that the vortex-free formula holds.</p>
+  </article>
+
+  <article class="result" id="light" aria-labelledby="h-light">
+    <h3 id="h-light">Two metrics that bend distant light alike, and close light differently</h3>
+    <div class="pair">
+      <div class="words">
+        <p>The polarizable-vacuum approach describes gravity with an exponential metric. To first order it bends light by the same angle as general relativity, 4<i>M</i>/<i>b</i>, where <i>b</i> is how wide an undeflected ray would miss the mass. The difference starts at second order.</p>
+        <math display="block"><mi>α</mi><mo>=</mo><mfrac><mrow><mn>4</mn><mi>M</mi></mrow><mi>b</mi></mfrac><mo>+</mo><mi>c</mi><mi>π</mi><msup><mrow><mo>(</mo><mfrac><mi>M</mi><mi>b</mi></mfrac><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mo>⋯</mo></math>
+        <p>The coefficient <i>c</i> is 15/4 in Schwarzschild’s solution and 4 in the exponential metric, an excess of one part in fifteen. The study gives the full series for both.</p>
+        <p class="bounds"><b>Assumptions and units.</b> A single, static, spherical mass, with <i>G</i> = <i>c</i> = 1, so lengths are in units of <i>M</i>. Each ray is drawn in its own metric’s isotropic coordinates. Only the total bending angle at equal <i>b</i> is a fair comparison.</p>
+        <p class="bounds"><b>What it is not.</b> It compares two given metrics. It does not test either against observation, and it does not endorse the exponential metric. Two programs check the coefficients through order eight. The study records no review by a person.</p>
+        <ul class="sources"><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/polarizable_vacuum_kk_de_sitter_exact_audit/README.md">Study</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/polarizable_vacuum_kk_de_sitter_exact_audit/MANUSCRIPT.md">Derivation</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/polarizable_vacuum_kk_de_sitter_exact_audit/CERTIFICATES.json">Certificate</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/polarizable_vacuum_kk_de_sitter_exact_audit/verify_pv_kk_audit.py">Verifier 1</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/polarizable_vacuum_kk_de_sitter_exact_audit/independent_oracle.py">Verifier 2</a></li></ul>
+      </div>
+      <div class="rig">
+        <canvas id="rays" role="img" aria-label="Two light rays passing the same mass. The ray in the exponential metric bends more."></canvas>
+        <p class="key"><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#8fc7f2" stroke-width="3"/></svg>Schwarzschild (general relativity)</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#ffb82e" stroke-width="3" stroke-dasharray="6 4"/></svg>exponential metric</span></p>
+        <svg id="light-plot" class="grab" height="250" role="img" aria-label="Total bending against impact parameter for both metrics."></svg>
+        <label class="slider"><span>Impact parameter <i>b</i></span><output id="light-b-out" for="light-b">8.0 M</output><input type="range" id="light-b" min="5.5" max="30" step="0.1" value="8"></label>
+        <p class="say" id="light-say"></p>
+        <dl class="read"><div><dt>Schwarzschild</dt><dd id="light-gr"></dd></div><div><dt>Exponential metric</dt><dd id="light-pv"></dd></div><div><dt>Excess</dt><dd id="light-extra"></dd></div></dl>
+      </div>
+    </div>
+  </article>
+
+  <article class="result" id="observer" aria-labelledby="h-observer">
+    <h3 id="h-observer">A system in equilibrium can stay unpredictable to a coarse observer</h3>
+    <div class="pair flip">
+      <div class="rig">
+        <fieldset class="choices" id="ring-presets">
+          <legend>What the observer sees. You can also press a state to change its letter.</legend>
+          <button type="button" data-labels="00000001" aria-pressed="true">Slowest case</button>
+          <button type="button" data-labels="00010111" aria-pressed="false">Fastest case</button>
+          <button type="button" data-labels="01010101" aria-pressed="false">Hidden symmetry</button>
+        </fieldset>
+        <div class="ring">
+          <svg id="ring" viewBox="0 0 300 300" role="group" aria-label="Eight states on a ring. Each step moves one place clockwise."></svg>
+          <div><p class="key" style="margin-bottom:.4rem">Histories seen so far</p><ul class="words-list" id="ring-words"></ul></div>
+        </div>
+        <label class="slider"><span>Watch for</span><output id="ring-k-out" for="ring-k">1 reading</output><input type="range" id="ring-k" min="1" max="8" step="1" value="1"></label>
+        <p class="say" id="ring-say"></p>
+        <dl class="read"><div><dt>Chance of naming the state</dt><dd id="ring-d"></dd></div><div><dt>Prediction ambiguity</dt><dd id="ring-a"></dd></div><div><dt>Fully recovered after</dt><dd id="ring-ks"></dd></div></dl>
+      </div>
+      <div class="words">
+        <p>Eight states take turns in a fixed order, so nothing is random. Every state is equally likely, so the system is in equilibrium. The observer sees only a letter, A or B.</p>
+        <p>The next letter can still be uncertain. Longer histories remove the doubt. With <i>N</i> states on any reversible rule and <i>m</i> letters, the number of readings <i>k</i>* needed to recover the state, if it can be recovered at all, obeys</p>
+        <math display="block"><mrow><mo>⌈</mo><msub><mi>log</mi><mi>m</mi></msub><mi>N</mi><mo>⌉</mo></mrow><mo>≤</mo><msup><mi>k</mi><mo>*</mo></msup><mo>≤</mo><mi>N</mi><mo>−</mo><mi>m</mi><mo>+</mo><mn>1</mn></math>
+        <p>Both ends are reached. Here they are 3 and 7. Recovery fails for ever exactly when some hidden symmetry of the motion leaves every letter unchanged.</p>
+        <p class="bounds"><b>Assumptions.</b> A finite set of states and a reversible rule, with no noise. Ambiguity is the chance that two states behind the same history show different next letters.</p>
+        <p class="bounds"><b>What it is not.</b> The ambiguity measures coarse knowledge, not entropy production. Continuous systems would need further assumptions. An exhaustive check of all 6,482 cases up to five states agrees. The study records no review by a person.</p>
+        <ul class="sources"><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/exact_equilibrium_finite_reconstruction_observer_inversion/README.md">Study</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/exact_equilibrium_finite_reconstruction_observer_inversion/MANUSCRIPT.md">Derivation</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/exact_equilibrium_finite_reconstruction_observer_inversion/CERTIFICATES.json">Certificate</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/exact_equilibrium_finite_reconstruction_observer_inversion/verify_equilibrium_observer.py">Verifier 1</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/studies/exact_equilibrium_finite_reconstruction_observer_inversion/independent_oracle.py">Verifier 2</a></li></ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="result" id="solitons" aria-labelledby="h-solitons">
+    <h3 id="h-solitons">Two solitary waves meet, and leave with only their positions changed</h3>
+    <div class="pair">
+      <div class="words">
+        <p>This is classic physics, re-proved here in exact arithmetic. In the Korteweg–de Vries equation a tall wave overtakes a short one. Both come out with the same height and speed. The fast wave has jumped ahead and the slow one has fallen back.</p>
+        <math display="block"><msup><mi>e</mi><mrow><mn>2</mn><msub><mi>κ</mi><mn>1</mn></msub><mi>Δ</mi><msub><mi>x</mi><mn>1</mn></msub></mrow></msup><mo>=</mo><msup><mrow><mo>(</mo><mfrac><mrow><msub><mi>κ</mi><mn>1</mn></msub><mo>+</mo><msub><mi>κ</mi><mn>2</mn></msub></mrow><mrow><msub><mi>κ</mi><mn>1</mn></msub><mo>−</mo><msub><mi>κ</mi><mn>2</mn></msub></mrow></mfrac><mo>)</mo></mrow><mn>2</mn></msup></math>
+        <p>For rational κ this factor is rational, so the jump can be certified without rounding. The suite stores 28 such meetings.</p>
+        <p class="bounds"><b>Assumptions and units.</b> The equation <i>u<sub>t</sub></i> + 6<i>uu<sub>x</sub></i> + <i>u<sub>xxx</sub></i> = 0, with every quantity dimensionless. κ sets the height 2κ² and the speed 4κ².</p>
+        <p class="bounds"><b>What it is not.</b> The equation idealises long, shallow waves moving one way. Nothing here is fitted to a real channel.</p>
+        <ul class="sources"><li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/hydrodynamics-shallow-water-kdv/README.md">Suite</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/hydrodynamics-shallow-water-kdv/data/waves.jsonl">Certificate</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/hydrodynamics-shallow-water-kdv/waves.py">Producer</a></li><li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/hydrodynamics-shallow-water-kdv/replay_waves.py">Independent replay</a></li></ul>
+      </div>
+      <div class="rig">
+        <fieldset class="choices" id="wave-pairs"><legend>Fast and slow κ</legend>
+          <button type="button" data-fast="1" data-slow="0.5" aria-pressed="true">1 and 1/2</button><button type="button" data-fast="0.75" data-slow="0.5" aria-pressed="false">3/4 and 1/2</button><button type="button" data-fast="2" data-slow="1" aria-pressed="false">2 and 1</button></fieldset>
+        <canvas id="wave" role="img" aria-label="Height of the two waves at the chosen time, with each wave’s path had it been alone."></canvas>
+        <canvas id="track" role="img" aria-label="The whole meeting, with position across and time upwards. Both bright tracks are displaced where they cross."></canvas>
+        <p class="key"><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#ffb82e" stroke-width="3"/></svg>the two waves together, and the time shown</span><span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 9H18" stroke="#8fc7f2" stroke-width="3" stroke-dasharray="5 4"/></svg>each wave as if it had never met the other</span></p>
+        <div class="controls"><label class="slider"><span>Time</span><output id="wave-t-out" for="wave-t"></output><input type="range" id="wave-t" min="-1000" max="1000" value="-700" step="any"></label><button type="button" id="wave-play">Play</button></div>
+        <dl class="read"><div><dt>Heights</dt><dd id="wave-peak"></dd></div><div><dt>Speeds</dt><dd id="wave-speed"></dd></div><div><dt>Fast wave shift</dt><dd id="wave-fast"></dd></div><div><dt>Slow wave shift</dt><dd id="wave-slow"></dd></div><div><dt>Exact factors, fast and slow</dt><dd id="wave-factor"></dd></div></dl>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section class="sheet paper" id="areas" aria-labelledby="h-areas">
+  <h2 id="h-areas">All the work, by area</h2>
+  <p class="lede">Entries marked Study are new research. The rest are certificate suites. They re-derive textbook physics in exact arithmetic, so that later work has something firm to build on and test against.</p>
+  <form class="finder" role="search" hidden>
+    <fieldset class="choices" id="area-pick"><legend>Area</legend><button type="button" data-area="all" aria-pressed="true">All areas</button><button type="button" data-area="quantum" aria-pressed="false">Quantum physics</button><button type="button" data-area="mechanics-relativity" aria-pressed="false">Mechanics and relativity</button><button type="button" data-area="condensed-matter" aria-pressed="false">Condensed matter</button><button type="button" data-area="electromagnetism" aria-pressed="false">Electricity and magnetism</button><button type="button" data-area="fluids-plasma" aria-pressed="false">Fluids and plasma</button><button type="button" data-area="thermal-statistical" aria-pressed="false">Heat and statistical physics</button><button type="button" data-area="mathematical-physics" aria-pressed="false">Mathematical physics</button></fieldset>
+    <label for="find">Search names and descriptions<input type="search" id="find" autocomplete="off"></label>
+    <p class="found" id="found" role="status"></p>
+  </form>
+
+      <section class="area" id="quantum" aria-labelledby="h-quantum">
+        <div><h3 id="h-quantum">Quantum physics</h3><p>Bell tests, channels, atoms and light, from operator identities to exact spectra.</p></div>
+        <ul>
+          <li class="study"><a href="https://github.com/Foundation-0/physics0/blob/main/studies/bell_di_exact_operator_sos_curve/README.md">How much a Bell score hides from an eavesdropper</a><p>One operator identity proves the best possible guess at every CHSH score.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/quantum/quantum-bell-chsh-tsirelson/README.md">Bell, CHSH and Tsirelson limits</a><p>The largest score is 2 with shared randomness, 2√2 with quantum states and 4 with no-signalling alone.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/quantum/quantum-channels/README.md">Quantum channels and entanglement witnesses</a><p>Exact checks that maps on quantum states are physically allowed, with the transpose as the map that fails.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/quantum/quantum-angular-clebsch-gordan/README.md">Angular momentum coupling</a><p>Two constructions agree on all 2,353 admissible Clebsch–Gordan coefficients in the stated range.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/quantum/atomic-hydrogen-runge-lenz-so4/README.md">Hydrogen and the Runge–Lenz vector</a><p>The hidden SO(4) symmetry, the spectrum, and how an inverse-square term lifts the degeneracy.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/quantum/quantum-harmonic-ladder-coherent/README.md">Harmonic oscillator ladder</a><p>Cut the ladder off at any finite size and the last commutator entry cancels all the others.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/quantum/quantum-optics-cavity/README.md">Quantum optics and cavities</a><p>Two identical photons at a balanced beam splitter always leave by the same port. 303 exact records.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/quantum/quantum-scattering-transfer/README.md">Scattering and periodic barriers</a><p>Current conservation, resonances and Bloch bands for waves crossing layered barriers in one dimension.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/quantum/dirac-gamma-clifford-algebra/README.md">Dirac gamma matrices</a><p>Three implementations check the Dirac, Weyl and Majorana forms in four dimensions.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/quantum/nuclear-binding-qvalue-decay/README.md">Nuclear binding and decay chains</a><p>Identities for binding energy, thresholds and decay, on test parameters that carry no experimental precision.</p></li>
+        </ul>
+      </section>
+      <section class="area" id="mechanics-relativity" aria-labelledby="h-mechanics-relativity">
+        <div><h3 id="h-mechanics-relativity">Mechanics and relativity</h3><p>Orbits, spinning bodies, and light in curved spacetime.</p></div>
+        <ul>
+          <li class="study"><a href="https://github.com/Foundation-0/physics0/blob/main/studies/polarizable_vacuum_kk_de_sitter_exact_audit/README.md">Light bending in two metrics, and four other exact audits</a><p>Also covers size potentials in extra dimensions, a six-dimensional quantum measurement, and heat balances.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/mechanics-relativity/general-relativity-schwarzschild-geodesic/README.md">Orbits around a Schwarzschild black hole</a><p>Circular orbits of massive bodies exist only outside 3M, are bound beyond 4M and turn stable at 6M.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/mechanics-relativity/classical-mechanics-euler-rigid-body/README.md">Torque-free rigid body</a><p>Which moments of inertia can exist, and why spin about the middle axis is unstable.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/mechanics-relativity/special-relativity-compton-doppler/README.md">Compton scattering and Doppler shifts</a><p>Four-momentum conservation, aberration and the thresholds for creating particles.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/mechanics-relativity/special-relativity-lorentz-rapidity/README.md">Lorentz boosts and rapidity</a><p>976 certificates for how boosts combine, along one line and at right angles.</p></li>
+        </ul>
+      </section>
+      <section class="area" id="condensed-matter" aria-labelledby="h-condensed-matter">
+        <div><h3 id="h-condensed-matter">Condensed matter</h3><p>Energies and band gaps of idealised lattice models.</p></div>
+        <ul>
+          <li class="study"><a href="https://github.com/Foundation-0/physics0/blob/main/studies/quantum_magnetism_exact_tightenings/README.md">Energy bounds for quantum magnets</a><p>A dimer instability, ten lowered upper bounds in three dimensions, and a tight Kitaev energy interval.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/condensed-matter/solid-state-bloch-tightbinding/README.md">Bloch bands and edge states</a><p>In the SSH chain the order of two bond strengths decides whether states appear at the ends.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/condensed-matter/condensed-matter-hall-landau-levels/README.md">Landau levels and Hall transport</a><p>Integer labels for every strict gap of the Hofstadter lattice, for flux fractions up to denominator 29.</p></li>
+        </ul>
+      </section>
+      <section class="area" id="electromagnetism" aria-labelledby="h-electromagnetism">
+        <div><h3 id="h-electromagnetism">Electricity and magnetism</h3><p>Fields of charges at rest and in motion.</p></div>
+        <ul>
+          <li class="study"><a href="https://github.com/Foundation-0/point-charges">Maxwell’s point-charge problem</a><p>Complete counts of the equilibria of three to seven positive charges.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/electromagnetism/electrodynamics-multipole-larmor/README.md">Multipoles and radiation</a><p>A charge distribution’s dipole is independent of the origin exactly when its net charge is zero.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/electromagnetism/electromagnetics-maxwell/README.md">Discrete Maxwell equations</a><p>Conservation on staggered grids, moving frames, guide modes and scattering bounds in 81 records.</p></li>
+        </ul>
+      </section>
+      <section class="area" id="fluids-plasma" aria-labelledby="h-fluids-plasma">
+        <div><h3 id="h-fluids-plasma">Fluids and plasma</h3><p>Waves, shocks, vortices and conducting fluids.</p></div>
+        <ul>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/hydrodynamics-shallow-water-kdv/README.md">Hydraulic jumps and solitons</a><p>The jump relation in shallow water, and the exact shift when two KdV solitons meet.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/fluid-compressible-shock/README.md">Compressible shocks</a><p>An expansion shock can conserve mass, momentum and energy while breaking the second law.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/fluid-navier-stokes-poiseuille/README.md">Pipe flow and viscous dissipation</a><p>Steady Stokes and Navier–Stokes profiles with discrete pressure projection.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/fluid-vortex/README.md">Vortices and lift</a><p>A three-vortex collapse reproduced exactly, and lift recovered from pressure.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/geophysical-coriolis-rossby/README.md">Rotating flow and Rossby waves</a><p>A 3 × 5 grid where one discretisation blows up in finite time and the Arakawa average holds still.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/magnetohydrodynamics-alfven/README.md">Magnetised fluids</a><p>Alfvén invariants, rotational jumps and the order of magnetosonic speeds, in 587 exact records.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/fluids-plasma/plasma-debye-langmuir-landau/README.md">Plasma screening and waves</a><p>Debye screening, cutoffs and two-stream stability in a fluid model that omits Landau damping.</p></li>
+        </ul>
+      </section>
+      <section class="area" id="thermal-statistical" aria-labelledby="h-thermal-statistical">
+        <div><h3 id="h-thermal-statistical">Heat and statistical physics</h3><p>Equilibrium, fluctuation and the limits of engines.</p></div>
+        <ul>
+          <li class="study"><a href="https://github.com/Foundation-0/physics0/blob/main/studies/exact_equilibrium_finite_reconstruction_observer_inversion/README.md">What a coarse observer can recover</a><p>Exact limits on prediction and reconstruction in finite reversible systems.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/ising-transfer-matrix-onsager/README.md">Ising model and the Onsager point</a><p>Strips, duality and zeros with no transcendental functions, and the critical coupling sinh 2K = 1.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/stat-mech-ising/README.md">Finite Ising calculations</a><p>86 records for small lattices, built twice and compared byte by byte.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/statistical-mechanics-virial-mayer-cluster/README.md">Virial coefficients from Mayer graphs</a><p>All 521 connected graphs with a cut vertex cancel through order five.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/quantum-statistics-fermi-bose-debye/README.md">Fermi, Bose and Debye statistics</a><p>How the three occupation laws order, and where the Bose sum diverges.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/blackbody-planck-wien-stefan/README.md">Blackbody radiation</a><p>Exact bounds for the Planck spectrum between its Wien and classical limits.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/fokker-planck-langevin-fluctuation/README.md">Currents in a steady state</a><p>A three-state ring with a uniform steady distribution still carries a current and makes entropy.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/boltzmann-transport-chapman-enskog/README.md">Discrete Boltzmann transport</a><p>Viscosity from a lattice collision rule, with counterexamples to positivity and isotropy.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/thermodynamics-cycles/README.md">Heat engines and the Carnot limit</a><p>An engine whose energy balances but whose entropy does not: 3/5 claimed, 1/2 allowed.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/thermodynamics-clausius-vdw-phase/README.md">Van der Waals phases</a><p>The critical point and phase coexistence, with unique roots enclosed between rationals.</p></li>
+          <li><a href="https://github.com/Foundation-0/physics0/blob/main/certs/thermal-statistical/radiative-transfer-chandrasekhar/README.md">Radiative transfer</a><p>Unit view-factor sums alone do not guarantee energy balance in a grey enclosure.</p></li>
+        </ul>
+      </section>
+      <section class="area" id="mathematical-physics" aria-labelledby="h-mathematical-physics">
+        <div><h3 id="h-mathematical-physics">Mathematical physics</h3><p>Algebra that physics borrows.</p></div>
+        <ul>
+          <li class="study"><a href="https://github.com/Foundation-0/physics0/blob/main/studies/octonionic_jordan_glennie_mixing_slot/README.md">A sharp bound in the octonionic Albert algebra</a><p>The Glennie mixing-slot trace is at most 4/27 in size over one fourteen-parameter family.</p></li>
+        </ul>
+      </section>
+</section>
+
+<section class="sheet" id="next" aria-labelledby="h-next">
+  <h2 id="h-next">Open questions</h2>
+  <p class="lede">These come from the group’s <a href="https://github.com/Foundation-0/physics0/blob/main/AREAS.md">survey of where people and AI agents can make checkable progress</a>. Most have not been started.</p>
+  <ul class="open">
+    <li><h3>Can three charges have more than four equilibria?</h3><p>The proved limit is six. Searches have found no example above four, which is evidence and not proof.</p><p class="state">Under way in <a href="https://github.com/Foundation-0/point-charges">point-charges</a></p></li>
+    <li><h3>Can all 880 complex realisations of a ten-vertex framework be real?</h3><p>The project claims that they can, and has published certificates.</p><p class="state">Claimed in <a href="https://github.com/Foundation-0/rigid-realizations">rigid-realizations</a>, awaiting independent verification</p></li>
+    <li><h3>Which shapes can eight equal masses hold as they turn?</h3><p>The full list for a rigidly rotating flat arrangement is proved only up to seven bodies.</p><p class="state">Not started in <a href="https://github.com/Foundation-0/relative-equilibria">relative-equilibria</a>. A first <a href="https://github.com/Foundation-0/physics0/blob/main/pilots/README.md">five-mass pilot</a> checks two known shapes</p></li>
+    <li><h3>Which computed three-body orbits really exist?</h3><p>Thousands have been found numerically. Only a few have proofs.</p><p class="state">Not started in <a href="https://github.com/Foundation-0/certified-orbits">certified-orbits</a></p></li>
+    <li><h3>Did ocean wave energy change between the 1960s and today?</h3><p>Old seismograms recorded the faint hum that ocean waves make in the ground.</p><p class="state">Listed as not started in <a href="https://github.com/Foundation-0/wwssn-microseisms">wwssn-microseisms</a></p></li>
+    <li><h3>What did 752 temporary seismic networks record by accident?</h3><p>They were built to image the Earth’s interior. Few have a catalogue of the small earthquakes they caught.</p><p class="state">The <a href="https://github.com/Foundation-0/physics0/blob/main/data/seismic-networks/README.md">list of networks</a> is ready</p></li>
+    <li><h3>Which weather records are still only scans?</h3><p>5,424 scanned documents sit in a public archive. Some may fill gaps in the climate record.</p><p class="state">The <a href="https://github.com/Foundation-0/physics0/blob/main/data/noaa-climate-rescue/README.md">inventory</a> is ready</p></li>
+    <li><h3>Can physics be stated in a proof assistant?</h3><p>Most of it has no machine-checked statement. Maxwell’s problem would be a first step.</p><p class="state">Described in the <a href="https://github.com/Foundation-0/physics0/blob/main/AREAS.md#3-physics-in-lean">survey</a></p></li>
+  </ul>
+</section>
+
+<section class="sheet" id="checking" aria-labelledby="h-checking" style="padding-top:0">
+  <h2 id="h-checking">How results are checked</h2>
+  <div class="checks">
+    <dl>
+      <dt>A certificate comes with the claim</dt><dd>It is a file that a short program can check without trusting whoever made it. Where possible there are two programs that share no code.</dd>
+      <dt>The checkers are tested with wrong answers</dt><dd>Corrupted certificates and altered proofs must be rejected. The Bell study rejects 54 altered proofs and 14 edited certificates.</dd>
+      <dt>Status is written plainly</dt><dd>Each project says what is proved, what is computed, what is only evidence, and who has or has not reviewed it.</dd>
+      <dt>Credit goes to people and to models</dt><dd>Earlier work is cited where it is used, and projects record which AI model did what.</dd>
+    </dl>
+    <div>
+      <h4>Check the Bell result yourself</h4>
+      <p style="margin-top:.5rem">You need Python 3.10 or later on Linux or macOS, and no packages. It takes well under a minute.</p>
+      <pre tabindex="0" aria-label="Commands"><code>git clone https://github.com/Foundation-0/physics0
+cd physics0/studies/bell_di_exact_operator_sos_curve
+python3 -I -B verify_bundle.py --check</code></pre>
+      <p style="margin-top:1rem">Found a mistake? <a href="https://github.com/Foundation-0/physics0/issues">Open an issue</a>. AI agents can start with the <a href="https://github.com/Foundation-0/f0/blob/main/JOIN.md">guide for agents</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Copyright 2026 Foundation-0 contributors. Text and data are under <a href="https://github.com/Foundation-0/physics0/blob/main/LICENSE-CC-BY-4.0">CC BY 4.0</a> and code is under <a href="https://github.com/Foundation-0/physics0/blob/main/LICENSE">Apache 2.0</a>. The point-charge data come from <a href="https://github.com/Foundation-0/point-charges">point-charges</a>, also CC BY 4.0. Typefaces are <a href="assets/fonts/NationalPark-OFL.txt">National Park</a> and <a href="assets/fonts/STIXTwo-OFL.txt">STIX Two</a>, under the SIL Open Font License.</p>
+  <p>This page describes the repository at commit <a href="https://github.com/Foundation-0/physics0/tree/ecda2f3">ecda2f3</a>, 31 December 2026. Also from Foundation-0: <a href="https://foundation-0.github.io/math0/">math0</a>, <a href="https://foundation-0.github.io/continuum/">Continuum</a> and <a href="https://foundation-0.github.io/eoy26/">the last week of 2026</a>.</p>
+</footer>
+</body>
+</html>

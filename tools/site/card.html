@@ -1,0 +1,18 @@
+<!doctype html>
+<!-- Source of docs/assets/card.jpg and docs/assets/icon-180.png. Rendered by tools/site/images.cjs. -->
+<html lang="en"><head><meta charset="utf-8"><title>physics0 share card</title>
+<link rel="stylesheet" href="../../docs/css/site.css">
+<style>
+  html, body { margin: 0; overflow: hidden; background: #08203a; }
+  #card { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #08203a; isolation: isolate; }
+  #card canvas { position: absolute; inset: 0; width: 1200px; height: 630px; z-index: -2; }
+  #card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(80deg, rgb(8 32 58 / .97) 22%, rgb(8 32 58 / .7) 44%, rgb(8 32 58 / 0) 62%); }
+  #card .name { position: absolute; left: 64px; top: 48px; font: 600 38px/1 var(--display); }
+  #card h1 { position: absolute; left: 60px; top: 208px; font-size: 122px; line-height: .96; }
+  #card p { position: absolute; left: 64px; bottom: 50px; width: 660px; margin: 0; font: 400 33px/1.32 var(--text); }
+</style></head>
+<body><div id="card"><canvas id="c"></canvas><div class="name">physics0</div><h1>Physics you<br>can check</h1>
+<p>Five charges, 24 points of balance.<br>Maxwell expected at most 16.</p></div>
+<script src="../../docs/js/data.js"></script><script src="../../docs/js/field.js"></script>
+<script>P0.drawField(document.getElementById("c"), { cfg: P0.charges.find(c => c.name === "n5-abk-bipyramid"), half: .62, tilt: 0, cx: .77, cy: .5, cell: 3, pointR: 9, chargeR: 12 });</script>
+</body></html>
