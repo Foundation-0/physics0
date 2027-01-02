@@ -1,0 +1,398 @@
+{
+  "adversarial_traps": {
+    "T01_non_surjective_shift_breaks_elementarity": {
+      "Delta0_broken_at_1_1": true,
+      "passed": true
+    },
+    "T02_pure_cylindric_no_diags_breaks_R12": {
+      "J_R12_dst": 68,
+      "R12_src": 17,
+      "all_256_relations_checked": 256,
+      "passed": true
+    },
+    "T03_ca3_all_diags_breaks_while_o3_rejects": {
+      "ca3_56_atom_trade_exists": true,
+      "o3_rejects_trade_via_Q12": true,
+      "passed": true
+    },
+    "T04_3wl_treewidth_cliff_K4_sep_vs_K44_blind": {
+      "K44_blind_at_35": true,
+      "K4_sep_round": 1,
+      "passed": true
+    },
+    "T05_wrong_pseudoscalar_sign_breaks_crawford": {
+      "passed": true,
+      "projector_and_idempotence_broken": true
+    },
+    "T06_dropping_SP_leaves_chiral_rotations_blind": {
+      "passed": true,
+      "phases_blind_in_JK": 2
+    },
+    "T07_su3_interior_ball_cubic_wall_trap": {
+      "Q2_strictly_inside_S7": "100/3",
+      "c2_positive": "8",
+      "c3_det_negative": "-16",
+      "passed": true
+    },
+    "T08_aqual_asymmetric_boundary_flux_trap": {
+      "net_external_force": "38/3",
+      "passed": true
+    },
+    "T09_p2_momentum_leak_and_tully_fisher_trap": {
+      "dP_dt": "-14",
+      "passed": true,
+      "v4_at_g_1e_3_gt_1000": true
+    },
+    "T10_scalar_bd_and_hamiltonian_metric_ppn_traps": {
+      "brans_dicke_w0_light_deflection": "3/4",
+      "hamiltonian_metric_precession": "5/6",
+      "passed": true
+    }
+  },
+  "arithmetic_mode": "pure_stdlib_exact_int_Fraction_zero_float",
+  "checks": {
+    "C01_finite_table_growth_obstruction": {
+      "non_surjective_shift_L4_to_L5_breaks_Delta0_elementarity": true,
+      "non_well_founded_2adic_cycle_tower": {
+        "C_2": {
+          "aut_order": 2,
+          "extensional": true,
+          "nonidentity_RA_actors": 1,
+          "well_founded": false
+        },
+        "C_4": {
+          "aut_order": 4,
+          "extensional": true,
+          "nonidentity_RA_actors": 3,
+          "well_founded": false
+        },
+        "C_8": {
+          "aut_order": 8,
+          "extensional": true,
+          "nonidentity_RA_actors": 7,
+          "well_founded": false
+        }
+      },
+      "passed": true,
+      "well_founded_V1_to_V4_rigid": {
+        "V1": {
+          "aut_order": 1,
+          "size": 1
+        },
+        "V2": {
+          "aut_order": 1,
+          "size": 2
+        },
+        "V3": {
+          "aut_order": 1,
+          "size": 4
+        },
+        "V4": {
+          "aut_order": 1,
+          "size": 16
+        }
+      }
+    },
+    "C02_ternary_s3_rigidity_vs_ca3_xor_trade": {
+      "ca3_n6_hom_atoms": 56,
+      "ca3_with_all_diagonals_n6_xor_trade_breaks_R12": true,
+      "passed": true,
+      "ternary_n2_all_256_Q12_and_Q23_verified": 256,
+      "unconditional_S3_rigidity_in_NOR_o3": true,
+      "variable_barrier": "Swapping coordinates of a ternary 3-relation requires a 4th witness variable (o_3 / FO^4), which CA_3 (FO^3) lacks even with all diagonals d_{ij} fixed"
+    },
+    "C03_folded_q4_and_3wl_chiral_cfi": {
+      "cfi_3wl_results": {
+        "K33": {
+          "3wl_support_blind": false,
+          "N": 24,
+          "base_treewidth": 3,
+          "stabilization_or_sep_round": 1,
+          "ternary_colors_even_odd": [
+            25,
+            25
+          ],
+          "triples_N3": 13824
+        },
+        "K4": {
+          "3wl_support_blind": false,
+          "N": 16,
+          "base_treewidth": 3,
+          "stabilization_or_sep_round": 1,
+          "ternary_colors_even_odd": [
+            15,
+            22
+          ],
+          "triples_N3": 4096
+        },
+        "K44_FoldedQ4": {
+          "3wl_support_blind": true,
+          "N": 64,
+          "base_treewidth": 4,
+          "stabilization_or_sep_round": 3,
+          "ternary_colors_even_odd": [
+            35,
+            35
+          ],
+          "triples_N3": 262144
+        },
+        "Q3": {
+          "3wl_support_blind": false,
+          "N": 32,
+          "base_treewidth": 3,
+          "stabilization_or_sep_round": 2,
+          "ternary_colors_even_odd": [
+            24,
+            26
+          ],
+          "triples_N3": 32768
+        }
+      },
+      "folded_q4_bipartition": [
+        [
+          0,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          7
+        ]
+      ],
+      "folded_q4_isomorphic_to_K44": true,
+      "passed": true
+    },
+    "C04_o3_kills_n6_xor_trade_and_tw_map": {
+      "I12_T_alt_breaks_o3_idempotence": true,
+      "Q12_true_idempotent": true,
+      "arity_treewidth_table": {
+        "tw_2_K3_C4": "Separated by binary (NOR, ;) / 2-WL",
+        "tw_3_K4_K33_Q3": "Blind to 2-WL, separated by ternary (NOR, o_3) / 3-WL",
+        "tw_4_K44_FoldedQ4": "Blind to 3-WL (stabilizes at 35 identical ternary colors); requires >= 4-WL / 5-variable logic"
+      },
+      "passed": true
+    },
+    "C05_dirac16_crawford_projector": {
+      "P": "-16",
+      "S": "-2",
+      "crawford_16bilinear_projector_exact_match": true,
+      "exact_rank1_spinor_recovery_up_to_U1": true,
+      "fierz_idempotence_rhoD2_eq_S_rhoD": true,
+      "passed": true
+    },
+    "C06_chiral_angle_and_bivector_closure": {
+      "algebraic_M_reconstruction_exact": true,
+      "chiral_phase_recoveries": {
+        "pythagorean_3_4_5": {
+          "JK_blind": true,
+          "hodge_rotation_exact": true,
+          "recovered_cos_sin": [
+            "3/5",
+            "4/5"
+          ]
+        },
+        "pythagorean_5_12_13": {
+          "JK_blind": true,
+          "hodge_rotation_exact": true,
+          "recovered_cos_sin": [
+            "5/13",
+            "12/13"
+          ]
+        },
+        "quarter_turn_i": {
+          "JK_blind": true,
+          "hodge_rotation_exact": true,
+          "recovered_cos_sin": [
+            "0",
+            "1"
+          ]
+        }
+      },
+      "minimal_generator_set": "(J^mu, K^mu, S, P) -> 10 bilinears, 7 independent DOF, algebraically reconstructs M^{mu nu} and Psi bar{Psi}",
+      "passed": true
+    },
+    "C07_su3_9metric_positivity_oracle": {
+      "classified_witnesses": {
+        "boundary_mixed_diag_2_1_0": {
+          "C3": "0",
+          "G": "3",
+          "Q2": "4",
+          "c2": "2",
+          "c3_det": "0",
+          "cubic_wall": "0",
+          "regime": "BOUNDARY_MIXED_RANK2"
+        },
+        "interior_ball_negative_diag_4_4_m1": {
+          "C3": "-1000/9",
+          "G": "7",
+          "Q2": "100/3",
+          "c2": "8",
+          "c3_det": "-16",
+          "cubic_wall": "728/9",
+          "regime": "UNPHYSICAL_NEGATIVE_EIGENVALUE"
+        },
+        "interior_mixed_diag_3_2_1": {
+          "C3": "0",
+          "G": "6",
+          "Q2": "4",
+          "c2": "11",
+          "c3_det": "6",
+          "cubic_wall": "-72",
+          "regime": "INTERIOR_MIXED_RANK3"
+        },
+        "pure_CP2_qutrit": {
+          "C3": "64000/9",
+          "G": "20",
+          "Q2": "1600/3",
+          "c2": "0",
+          "c3_det": "0",
+          "cubic_wall": "64000/9",
+          "regime": "PURE_CP2_RANK1"
+        },
+        "s7_unphysical_all_real": {
+          "C3": "12",
+          "G": "3",
+          "Q2": "12",
+          "c2": "0",
+          "c3_det": "-1",
+          "cubic_wall": "24",
+          "regime": "UNPHYSICAL_NEGATIVE_EIGENVALUE"
+        },
+        "s7_unphysical_zero_cubic": {
+          "C3": "0",
+          "G": "3",
+          "Q2": "12",
+          "c2": "0",
+          "c3_det": "-2",
+          "cubic_wall": "24",
+          "regime": "UNPHYSICAL_NEGATIVE_EIGENVALUE"
+        }
+      },
+      "descartes_positivity_conditions": "G >= 0, Q_2 <= (4/3) G^2, C_3 >= G Q_2 - (4/9) G^3",
+      "passed": true,
+      "s7_boundary_theorem": "On S^7 (Q_2 = (4/3)G^2), C_3 <= (8/9)G^3 always; equality iff CP^2, strict < forces det(rho) < 0"
+    },
+    "C08_variational_aqual_momentum_conservation": {
+      "aqual_2body_unequal_5_13": {
+        "F1": "38/3",
+        "F2": "-38/3",
+        "dP_dt": "0"
+      },
+      "aqual_3body_unequal_5_3_10": {
+        "F1": "38/3",
+        "F2": "14/3",
+        "F3": "-52/3",
+        "dP_dt": "0"
+      },
+      "non_variational_mihsc_dP_dt": "-46",
+      "non_variational_p2_dP_dt": "-14",
+      "passed": true
+    },
+    "C09_qumond_p1_vs_p2_tully_fisher": {
+      "exact_asymptotic_separation": "p = 1 gives exact flat v^4 = G M a_0 (1 + g -> 1); p = 2 gives divergent v^4 = (1+g)^2/g and rising v^6 = G M a_0^2 r (v ~ r^(1/6))",
+      "p1_qumond_aqual_flat_v4": [
+        {
+          "g": "1/10",
+          "r2": "110",
+          "v4_over_GMa0": "11/10"
+        },
+        {
+          "g": "1/100",
+          "r2": "10100",
+          "v4_over_GMa0": "101/100"
+        },
+        {
+          "g": "1/1000",
+          "r2": "1001000",
+          "v4_over_GMa0": "1001/1000"
+        }
+      ],
+      "p2_hamiltonian_rising_v6_eq_GMa02_r": [
+        {
+          "g": "1/10",
+          "r2": "1210",
+          "v4_diverges": "121/10",
+          "v6_over_r_squared": "14641/10000"
+        },
+        {
+          "g": "1/100",
+          "r2": "1020100",
+          "v4_diverges": "10201/100",
+          "v6_over_r_squared": "104060401/100000000"
+        },
+        {
+          "g": "1/1000",
+          "r2": "1002001000",
+          "v4_diverges": "1002001/1000",
+          "v6_over_r_squared": "1004006004001/1000000000000"
+        }
+      ],
+      "passed": true
+    },
+    "C10_covariant_ppn_tradeoff_matrix": {
+      "models": {
+        "GR_schwarzschild": {
+          "beta": "1",
+          "c_GW_eq_c": true,
+          "conservation": true,
+          "gamma": "1",
+          "light_deflection_over_GR": "1",
+          "perihelion_precession_over_GR": "1",
+          "wep": true
+        },
+        "aqual_nonrel_variational": {
+          "dP_dt": "0",
+          "flat_v4_TF": true,
+          "relativistic_completion_needs": "tensor-vector-scalar obeying c_GW = c (GW170817)"
+        },
+        "exponential_exp_neg2u": {
+          "beta": "1",
+          "conservation": true,
+          "differs_2PN": "+1/6 u^3",
+          "gamma": "1",
+          "light_deflection_over_GR": "1",
+          "no_horizon": true,
+          "perihelion_precession_over_GR": "1",
+          "wep": true
+        },
+        "hamiltonian_metric_1_plus_u_neg2": {
+          "beta": "3/2",
+          "conservation": true,
+          "fails_1PN_beta": true,
+          "gamma": "1",
+          "light_deflection_over_GR": "1",
+          "perihelion_precession_over_GR": "5/6",
+          "wep": true
+        },
+        "scalar_only_brans_dicke_w0": {
+          "beta": "1",
+          "conservation": true,
+          "fails_1PN_gamma": true,
+          "gamma": "1/2",
+          "light_deflection_over_GR": "3/4",
+          "perihelion_precession_over_GR": "2/3",
+          "wep": true
+        },
+        "scalar_only_brans_dicke_w10": {
+          "beta": "1",
+          "conservation": true,
+          "fails_1PN_gamma": true,
+          "gamma": "11/12",
+          "light_deflection_over_GR": "23/24",
+          "perihelion_precession_over_GR": "17/18",
+          "wep": true
+        }
+      },
+      "passed": true
+    }
+  },
+  "checks_passed": 10,
+  "checks_total": 10,
+  "payload_sha256_12": "790163a4e28a",
+  "traps_passed": 10,
+  "traps_total": 10,
+  "verdict": "CERTIFIED_EXACT_RECORD"
+}
