@@ -1,0 +1,226 @@
+{
+  "checks": {
+    "C01_watt_ccc_transport_duality_and_eos_involution": {
+      "aeon_count_no_odometer_20_cycles": true,
+      "conserved_charge_I_eq_A_HL2_exact": true,
+      "eos_duality_table": {
+        "curvature_self_dual": {
+          "power_p": "2",
+          "power_p_check": "2",
+          "sum_w_plus_w_check": "-2/3",
+          "w": "-1/3",
+          "w_check": "-1/3"
+        },
+        "matter_to_w_minus_2_3": {
+          "power_p": "1",
+          "power_p_check": "3",
+          "sum_w_plus_w_check": "-2/3",
+          "w": "0",
+          "w_check": "-2/3"
+        },
+        "radiation_vs_Lambda": {
+          "power_p": "0",
+          "power_p_check": "4",
+          "sum_w_plus_w_check": "-2/3",
+          "w": "1/3",
+          "w_check": "-1"
+        },
+        "stiff_to_phantom_minus_5_3": {
+          "power_p": "-2",
+          "power_p_check": "6",
+          "sum_w_plus_w_check": "-2/3",
+          "w": "1",
+          "w_check": "-5/3"
+        }
+      },
+      "friedmann_reciprocal_transport_exact": true,
+      "lambda_inheritance_exact_fixed_point": true,
+      "passed": true,
+      "universal_eos_involution_w_plus_wcheck_eq_minus_2_3": true
+    },
+    "C02_watt_taub_nut_ds_nogo_and_erasure_identity": {
+      "exact_unity_obstruction_k1_identity": true,
+      "gibbons_hawking_W_eq_rhoL_VH_exact_ratio_1": true,
+      "impossibility_all_k_1_to_10": true,
+      "injection_fossil_hollow_threshold_rs_144": true,
+      "passed": true,
+      "taub_nut_ds_exact_factorization": true
+    },
+    "C03_singlet_tower_swap_circle_beta0_and_1024_census": {
+      "heisenberg_swap_singlet_m1_triplet_p1": true,
+      "missing_states_1024_census": [
+        1024,
+        168,
+        856,
+        384,
+        48,
+        336,
+        640,
+        120,
+        520
+      ],
+      "n2_exact_coeff_128_over_27_pi2_enclosure": [
+        "46.7891",
+        "46.7894"
+      ],
+      "n4_sym_beta0_terms": [
+        "-11/3",
+        "8/3",
+        "1"
+      ],
+      "passed": true,
+      "tower_exponents_2k_minus_1": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "unitary_swap_phase_circle_4_pythagorean_pts": true
+    },
+    "C04_openwave_derrick_sextic_director_eb0_and_pmns_tbm": {
+      "derrick_3D_curvatures": {
+        "covariant_sextic_M5_34_E2": "56",
+        "pure_scalar_E1": "-11",
+        "sextic_stiffness_ratio_over_skyrme": "28/17",
+        "skyrme_quartic_E2": "34"
+      },
+      "director_S2_pullback_E_dot_B_identically_0": true,
+      "non_trivial_E_B_probes_tested": 3,
+      "passed": true,
+      "tbm_pmns_doubly_stochastic_exact": true
+    },
+    "C05_chai_go_compute_factorization_and_scaling_decay": {
+      "exact_9x9_total_reduction": "105645.16",
+      "exact_compounding_threshold_1p1_pow_k_gt_1e5": 121,
+      "exact_forward_pass_count_reduction": "158.46",
+      "exact_pass_reduction_2000_over_3": "2000/3",
+      "exact_search_reduction_400_over_6": "200/3",
+      "lookup_table_accounting": {
+        "core_params": 635000,
+        "lut_fraction_of_total": "0.8482",
+        "lut_params": 3550000,
+        "total_over_core_ratio": "837/127",
+        "total_params": 4185000
+      },
+      "passed": true,
+      "pow_120_vs_121_floor": [
+        "92709.06",
+        "101979.97"
+      ],
+      "scale_19x19_decomposition": {
+        "pass_eff_decay_ratio": "23/3",
+        "search_eff_growth": [
+          "75/2",
+          "55"
+        ],
+        "total_mult_decay_ratio": "50/7"
+      }
+    },
+    "C06_chai_mcts_tree_reuse_q_target_and_board_extrapolation": {
+      "board_9x9_to_19x19_geometry": {
+        "border_plus_interior_19x19": [
+          240,
+          121
+        ],
+        "chebyshev_dist_gt_8_pair_dec": "0.5165",
+        "chebyshev_dist_gt_8_pair_fraction": "67320/130321",
+        "tokens_9_to_19": [
+          81,
+          361
+        ]
+      },
+      "mcts_tree_reuse": {
+        "N_eff": 16,
+        "N_new": 6,
+        "amplification_factor": "8/3",
+        "exact_survival_rho": "5/8",
+        "residual_at_t12": "244140625/4294967296"
+      },
+      "passed": true,
+      "q_value_vs_visit_count_inversion": {
+        "EV_q": "291/475",
+        "EV_visit": "29/50",
+        "pi_q_reweighted": [
+          "13/38",
+          "10/19",
+          "5/38"
+        ],
+        "pi_visit": [
+          "1/2",
+          "1/3",
+          "1/6"
+        ]
+      }
+    },
+    "C07_cross_source_koide_circulant_and_sensitivity_hierarchy": {
+      "koide_circulant_exact_b2_eq_2a2_12_of_12": true,
+      "passed": true,
+      "sensitivity_1pct_shift_Singlet_MW_exp23": "0.2571",
+      "sensitivity_1pct_shift_Singlet_invR5_exp31": "-0.2654",
+      "sensitivity_1pct_shift_Watt_CCC_I_exp1": "0.0100"
+    },
+    "C08_cross_source_lift_remedy": {
+      "Fsum_Pfaffian_E_dot_B": "-5962/21",
+      "Fsum_det_eq_Pf_squared": true,
+      "cross_source_links": {
+        "chai_LUT_3p55M_O1_lookup_tables": "O1_LUT_84p8pct_weights_vs_scale_decay_pass_eff",
+        "openwave_M5_EB0_two_sector_Sp2_lift": "dim_S2_lt_4_null_EM_cured_by_2sector_or_Sp2_lift",
+        "singlet_M5_koide_bridge": "exact_Z3_circulant_Q_2_3_iff_b2_eq_2a2",
+        "watt_ccc_horizon_erasure": "horizon_erasure_ratio_1_and_eos_involution_minus_2_3"
+      },
+      "passed": true,
+      "two_sector_S2_lift_breaks_EB0_wall": true
+    }
+  },
+  "checks_passed": "8/8",
+  "mission": "Exact-rational verification of conformal-cyclic cosmology involution and Taub-NUT-dS no-go (Watt), singlet scale tower and N=4 SYM beta function (Brito), S^2 director Pfaffian obstruction and sextic Derrick stability (OpenWave), MCTS and lookup-table efficiency decomposition (Chai), and the Z_3-circulant Koide criterion",
+  "payload_sha256_12": "6ed4fa126b69",
+  "traps": {
+    "T01_watt_ccc_matter_no_carry_and_phantom_trap": {
+      "fired": true,
+      "matter_image_eos": "-2/3",
+      "stiff_image_eos": "-5/3"
+    },
+    "T02_watt_taub_nut_ds_unity_obstruction_trap": {
+      "fired": true,
+      "impossible_for_k_1_to_10": true,
+      "k1_exact_polynomial_gap": "1"
+    },
+    "T03_singlet_exp31_sensitivity_and_real_swap_nonunitary_trap": {
+      "fired": true,
+      "invR5_1pct_u_shift_amplification": "-0.2654",
+      "real_a_3_10_unitarity_defect_a2_minus_a": "-21/100"
+    },
+    "T04_openwave_derrick_collapse_and_director_eb0_trap": {
+      "fired": true,
+      "pure_scalar_E_prime_1": "-11",
+      "single_S2_director_Pf_F": "0"
+    },
+    "T05_openwave_tbm_theta13_zero_cp_trap": {
+      "fired": true,
+      "requires_SO3_breaking_for_measured_0p0224": true,
+      "tbm_J_CP": "0",
+      "tbm_sin2_theta13": "0"
+    },
+    "T06_chai_compute_reduction_decay_and_hidden_lut_trap": {
+      "fired": true,
+      "multiplier_decay_1p1e16_to_1e19": "50/7",
+      "total_over_core_params_with_LUT": "837/127"
+    },
+    "T07_chai_6search_visit_count_policy_regression_trap": {
+      "EV_gain_Q_over_visit": "31/950",
+      "fired": true,
+      "visit_target_picks_wrong_move_A": true
+    },
+    "T08_off_cone_koide_circulant_break_trap": {
+      "Q_at_b2_eq_a2": "1/2",
+      "Q_democratic_b0": "1/3",
+      "Q_koide_cone_b2_eq_2a2": "2/3",
+      "fired": true
+    }
+  },
+  "traps_fired": "8/8",
+  "verdict": "PASS"
+}
