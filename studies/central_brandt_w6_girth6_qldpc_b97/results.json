@@ -1,0 +1,809 @@
+{
+  "checks": [
+    {
+      "D_K_cubic": 49,
+      "D_K_quartic": 2777,
+      "D_K_quartic_prime": true,
+      "W_diag": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "axioms": {
+        "all_ok": true,
+        "comm_ok": true,
+        "mass_ok": true,
+        "rowsum_ok": true,
+        "strict_sym": true,
+        "wsym_ok": true
+      },
+      "check": "C01_b97_from_scratch_wi8_and_c3_s4_decomposition",
+      "decomposition": {
+        "11": {
+          "cubic_Wplus_desc": [
+            1,
+            7,
+            14,
+            7
+          ],
+          "cubic_disc": 49,
+          "quartic_Wminus_desc": [
+            1,
+            -5,
+            -14,
+            47,
+            92
+          ],
+          "quartic_disc": 2335457,
+          "quartic_disc_over_2777_sq": true
+        },
+        "2": {
+          "cubic_Wplus_desc": [
+            1,
+            4,
+            3,
+            -1
+          ],
+          "cubic_disc": 49,
+          "quartic_Wminus_desc": [
+            1,
+            -3,
+            -1,
+            6,
+            -1
+          ],
+          "quartic_disc": 2777,
+          "quartic_disc_over_2777_sq": true
+        },
+        "3": {
+          "cubic_Wplus_desc": [
+            1,
+            4,
+            3,
+            -1
+          ],
+          "cubic_disc": 49,
+          "quartic_Wminus_desc": [
+            1,
+            0,
+            -5,
+            -1,
+            4
+          ],
+          "quartic_disc": 2777,
+          "quartic_disc_over_2777_sq": true
+        },
+        "5": {
+          "cubic_Wplus_desc": [
+            1,
+            3,
+            -4,
+            1
+          ],
+          "cubic_disc": 49,
+          "quartic_Wminus_desc": [
+            1,
+            -1,
+            -4,
+            1,
+            2
+          ],
+          "quartic_disc": 2777,
+          "quartic_disc_over_2777_sq": true
+        },
+        "7": {
+          "cubic_Wplus_desc": [
+            1,
+            7,
+            14,
+            7
+          ],
+          "cubic_disc": 49,
+          "quartic_Wminus_desc": [
+            1,
+            -3,
+            -6,
+            23,
+            -16
+          ],
+          "quartic_disc": 2777,
+          "quartic_disc_over_2777_sq": true
+        }
+      },
+      "disc_O0": 9409,
+      "frobenius_cubic": {
+        "[1, 1, 1]": [
+          13,
+          29
+        ],
+        "[3]": [
+          2,
+          3,
+          5,
+          11,
+          17,
+          19,
+          23
+        ]
+      },
+      "frobenius_quartic": {
+        "[1, 1, 2]": [
+          23,
+          37,
+          41
+        ],
+        "[1, 3]": [
+          2,
+          11,
+          31
+        ],
+        "[2, 2]": [
+          29
+        ],
+        "[4]": [
+          3,
+          5,
+          7,
+          13,
+          17,
+          19
+        ]
+      },
+      "galois_cubic": "C_3_Q_zeta7_plus",
+      "galois_quartic": "S_4",
+      "h": 8,
+      "mass": "4",
+      "passed": true,
+      "shift_to_2cos_2pi_7_exact": true
+    },
+    {
+      "check": "C02_b97_ramanujan_sturm_2d_sylvester_and_ihara_rh",
+      "ihara_bass_cusp_u": {
+        "2": {
+          "coeffs_asc": [
+            1,
+            1,
+            4,
+            4,
+            7,
+            11,
+            9,
+            29,
+            18,
+            44,
+            56,
+            64,
+            128,
+            64,
+            128
+          ],
+          "deg": 14,
+          "palindromic_ell_rh": true
+        },
+        "3": {
+          "coeffs_asc": [
+            1,
+            4,
+            19,
+            50,
+            144,
+            294,
+            643,
+            1076,
+            1929,
+            2646,
+            3888,
+            4050,
+            4617,
+            2916,
+            2187
+          ],
+          "deg": 14,
+          "palindromic_ell_rh": true
+        }
+      },
+      "joint_2d_sylvester_2_3": {
+        "commutes": true,
+        "inertia_H0": [
+          8,
+          0,
+          4
+        ],
+        "inertia_L1": [
+          7,
+          1,
+          4
+        ],
+        "inertia_L12": [
+          8,
+          0,
+          4
+        ],
+        "inertia_L2": [
+          7,
+          1,
+          4
+        ],
+        "parity_ok": true,
+        "quadrants": {
+          "mm": 1,
+          "mp": 0,
+          "pm": 0,
+          "pp": 7
+        },
+        "rank_H0": 8
+      },
+      "joint_2d_sylvester_2_5": {
+        "commutes": true,
+        "inertia_H0": [
+          8,
+          0,
+          4
+        ],
+        "inertia_L1": [
+          7,
+          1,
+          4
+        ],
+        "inertia_L12": [
+          8,
+          0,
+          4
+        ],
+        "inertia_L2": [
+          7,
+          1,
+          4
+        ],
+        "parity_ok": true,
+        "quadrants": {
+          "mm": 1,
+          "mp": 0,
+          "pm": 0,
+          "pp": 7
+        },
+        "rank_H0": 8
+      },
+      "passed": true,
+      "sturm": {
+        "11": {
+          "all_inside_ramanujan": true,
+          "deg": 7
+        },
+        "2": {
+          "all_inside_ramanujan": true,
+          "deg": 7
+        },
+        "3": {
+          "all_inside_ramanujan": true,
+          "deg": 7
+        },
+        "5": {
+          "all_inside_ramanujan": true,
+          "deg": 7
+        },
+        "7": {
+          "all_inside_ramanujan": true,
+          "deg": 7
+        }
+      }
+    },
+    {
+      "atlas": {
+        "13": {
+          "W_eq_I": true,
+          "genus": 0,
+          "h": 1,
+          "mass": "1/2",
+          "ok": true,
+          "splitting": "g=0 (trivial)",
+          "strict_sym": true
+        },
+        "37": {
+          "W_eq_I": true,
+          "genus": 2,
+          "h": 3,
+          "mass": "3/2",
+          "ok": true,
+          "splitting": "Q + Q (g=2)",
+          "strict_sym": true
+        },
+        "61": {
+          "W_eq_I": true,
+          "genus": 4,
+          "h": 5,
+          "mass": "5/2",
+          "ok": true,
+          "splitting": "Q + K_148 S_3 cubic (g=4)",
+          "strict_sym": true
+        },
+        "73": {
+          "W_eq_I": true,
+          "genus": 5,
+          "h": 6,
+          "mass": "3",
+          "ok": true,
+          "splitting": "Q + Q(sqrt(13)) + Q(sqrt(5)) (g=5)",
+          "strict_sym": true
+        },
+        "97": {
+          "W_eq_I": true,
+          "genus": 7,
+          "h": 8,
+          "mass": "4",
+          "ok": true,
+          "splitting": "K_49 C_3 cubic + K_2777 S_4 prime quartic (g=7)",
+          "strict_sym": true
+        }
+      },
+      "check": "C03_complete_wi_post_ogg_atlas",
+      "passed": true
+    },
+    {
+      "Z6_sidon_count": 0,
+      "Z7_sidon_full_cover": true,
+      "brandt_B_p_2_max_entries": {
+        "37": 2,
+        "61": 2,
+        "73": 2,
+        "97": 2
+      },
+      "check": "C04_exact_girth6_iff_characterization_and_min_group_order",
+      "clean_B37_72": {
+        "alg": {
+          "clause_A_pure_A1": true,
+          "clause_B_sidon_A2": true,
+          "clause_C_cross_disjoint": true,
+          "distinct_entries": true,
+          "girth_ge_6": true
+        },
+        "bfs_girth": 6
+      },
+      "mutation_A_only": {
+        "alg": {
+          "clause_A_pure_A1": false,
+          "clause_B_sidon_A2": true,
+          "clause_C_cross_disjoint": true,
+          "distinct_entries": true,
+          "girth_ge_6": false
+        },
+        "bfs_girth": 4
+      },
+      "mutation_B_only": {
+        "alg": {
+          "clause_A_pure_A1": true,
+          "clause_B_sidon_A2": false,
+          "clause_C_cross_disjoint": false,
+          "distinct_entries": true,
+          "girth_ge_6": false
+        },
+        "bfs_girth": 4
+      },
+      "mutation_C_only": {
+        "alg": {
+          "clause_A_pure_A1": true,
+          "clause_B_sidon_A2": true,
+          "clause_C_cross_disjoint": false,
+          "distinct_entries": true,
+          "girth_ge_6": false
+        },
+        "bfs_girth": 4
+      },
+      "passed": true
+    },
+    {
+      "check": "C05_ibm_w6_girth6_baselines_72_90_144",
+      "ibm_144": {
+        "bpt_at_ub12": "12",
+        "cert": "exact_lb7_plus_wt12_witness",
+        "d_lb": 7,
+        "d_ub_wit": 12,
+        "girth": 6,
+        "k": 12,
+        "n": 144,
+        "w": [
+          6
+        ]
+      },
+      "ibm_72": {
+        "bpt": "6",
+        "cert": "exact",
+        "d": 6,
+        "girth": 6,
+        "k": 12,
+        "n": 72,
+        "w": [
+          6
+        ]
+      },
+      "ibm_90": {
+        "bpt_at_ub10": "80/9",
+        "cert": "exact_lb7_plus_wt10_witness",
+        "d_lb": 7,
+        "d_ub_wit": 10,
+        "girth": 6,
+        "k": 8,
+        "n": 90,
+        "w": [
+          6
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B37_144_4_7to12": {
+        "bpt_lb": "49/36",
+        "bpt_ub": "4",
+        "css_ok": true,
+        "d_lb": 7,
+        "d_ub": 12,
+        "distance_exact": false,
+        "dual_sym": true,
+        "girth6_alg": true,
+        "girth_X": 6,
+        "girth_Z": 6,
+        "group": "Z3xZ8",
+        "h": 3,
+        "k": 4,
+        "mult_match": true,
+        "n": 144,
+        "p": 37,
+        "w_X": [
+          6
+        ],
+        "w_Z": [
+          6
+        ],
+        "witness_valid": true
+      },
+      "B37_72_4_8": {
+        "bpt_lb": "32/9",
+        "bpt_ub": "32/9",
+        "css_ok": true,
+        "d_lb": 8,
+        "d_ub": 8,
+        "distance_exact": true,
+        "dual_sym": true,
+        "girth6_alg": true,
+        "girth_X": 6,
+        "girth_Z": 6,
+        "group": "Z3xZ4",
+        "h": 3,
+        "k": 4,
+        "mult_match": true,
+        "n": 72,
+        "p": 37,
+        "w_X": [
+          6
+        ],
+        "w_Z": [
+          6
+        ],
+        "witness_valid": true
+      },
+      "B37_90_4_9to10": {
+        "bpt_lb": "18/5",
+        "bpt_ub": "40/9",
+        "css_ok": true,
+        "d_lb": 9,
+        "d_ub": 10,
+        "distance_exact": false,
+        "dual_sym": true,
+        "girth6_alg": true,
+        "girth_X": 6,
+        "girth_Z": 6,
+        "group": "Z3xZ5",
+        "h": 3,
+        "k": 4,
+        "mult_match": true,
+        "n": 90,
+        "p": 37,
+        "w_X": [
+          6
+        ],
+        "w_Z": [
+          6
+        ],
+        "witness_valid": true
+      },
+      "check": "C06_central_brandt_b37_w6_girth6_72_90_144",
+      "passed": true
+    },
+    {
+      "B61_150_8_7to8": {
+        "bpt_lb": "196/75",
+        "bpt_ub": "256/75",
+        "css_ok": true,
+        "d_lb": 7,
+        "d_ub": 8,
+        "distance_exact": false,
+        "dual_sym": true,
+        "girth6_alg": true,
+        "girth_X": 6,
+        "girth_Z": 6,
+        "group": "Z3xZ5",
+        "h": 5,
+        "k": 8,
+        "mult_match": true,
+        "n": 150,
+        "p": 61,
+        "w_X": [
+          6
+        ],
+        "w_Z": [
+          6
+        ],
+        "witness_valid": true
+      },
+      "B73_144_8_7to8": {
+        "bpt_lb": "49/18",
+        "bpt_ub": "32/9",
+        "css_ok": true,
+        "d_lb": 7,
+        "d_ub": 8,
+        "distance_exact": false,
+        "dual_sym": true,
+        "girth6_alg": true,
+        "girth_X": 6,
+        "girth_Z": 6,
+        "group": "Z3xZ4",
+        "h": 6,
+        "k": 8,
+        "mult_match": true,
+        "n": 144,
+        "p": 73,
+        "w_X": [
+          6
+        ],
+        "w_Z": [
+          6
+        ],
+        "witness_valid": true
+      },
+      "B97_192_8_6to8": {
+        "bpt_lb": "3/2",
+        "bpt_ub": "8/3",
+        "css_ok": true,
+        "d_lb": 6,
+        "d_ub": 8,
+        "distance_exact": false,
+        "dual_sym": true,
+        "girth6_alg": true,
+        "girth_X": 6,
+        "girth_Z": 6,
+        "group": "Z3xZ4",
+        "h": 8,
+        "k": 8,
+        "mult_match": true,
+        "n": 192,
+        "p": 97,
+        "w_X": [
+          6
+        ],
+        "w_Z": [
+          6
+        ],
+        "witness_valid": true
+      },
+      "check": "C07_central_brandt_b61_b73_b97_w6_girth6",
+      "passed": true
+    },
+    {
+      "check": "C08_central_scalar_ceiling_and_noncentral_pareto",
+      "pareto_n72_B73_w7": {
+        "bpt": "4",
+        "d": 6,
+        "girth": 4,
+        "k": 8,
+        "n": 72,
+        "w": [
+          7
+        ]
+      },
+      "pareto_n72_B73_w9": {
+        "bpt": "64/9",
+        "d": 8,
+        "girth": 4,
+        "k": 8,
+        "n": 72,
+        "w": [
+          9
+        ]
+      },
+      "passed": true,
+      "scalar_d_cl_table": {
+        "Z2xZ6": {
+          "a2_nullity": 4,
+          "d_cl_ker_A2": 6,
+          "m": 12
+        },
+        "Z3xZ4": {
+          "a2_nullity": 2,
+          "d_cl_ker_A2": 8,
+          "m": 12
+        },
+        "Z3xZ5": {
+          "a2_nullity": 2,
+          "d_cl_ker_A2": 10,
+          "m": 15
+        },
+        "Z3xZ8": {
+          "a2_nullity": 2,
+          "d_cl_ker_A2": 16,
+          "m": 24
+        },
+        "Z4xZ6": {
+          "a2_nullity": 4,
+          "d_cl_ker_A2": 12,
+          "m": 24
+        }
+      },
+      "single_block_ceiling_hit_B73_B97": [
+        true,
+        true
+      ]
+    },
+    {
+      "check": "C09_all_six_central_codes_zero_4cycles_dual",
+      "count_certified_w6_girth6": 6,
+      "girth_summary": {
+        "B37_144": [
+          6,
+          6,
+          6
+        ],
+        "B37_72": [
+          6,
+          6,
+          6
+        ],
+        "B37_90": [
+          6,
+          6,
+          6
+        ],
+        "B61_150": [
+          6,
+          6,
+          6
+        ],
+        "B73_144": [
+          6,
+          6,
+          6
+        ],
+        "B97_192": [
+          6,
+          6,
+          6
+        ]
+      },
+      "passed": true
+    },
+    {
+      "check": "C10_unified_w6_girth6_scoreboard",
+      "honest_gaps": {
+        "IBM144_beats_central_B73_144_on_k_and_scalar_capped_d": true,
+        "IBM72_beats_central_B37_72_on_k_and_bpt": true,
+        "IBM90_beats_central_B37_90_on_k_and_bpt": true
+      },
+      "passed": true,
+      "wins": {
+        "B37_72_beats_IBM72_distance_at_equal_n72_w6_girth6": true,
+        "B37_90_matches_IBM90_n90_w6_girth6_with_d_ge_9": true,
+        "noncentral_B73_w9_beats_IBM72_d_and_bpt": true
+      }
+    }
+  ],
+  "exact_arithmetic": "int_and_Fraction_only",
+  "suite": "central_brandt_w6_girth6_qldpc_b97",
+  "summary": {
+    "all_passed": true,
+    "core_passed": 10,
+    "core_total": 10,
+    "traps_caught": 8,
+    "traps_total": 8
+  },
+  "traps": {
+    "T01_clause_A_pure_A1_4cycle_collapses_girth_6_to_4": {
+      "caught": true,
+      "detail": {
+        "alg": {
+          "clause_A_pure_A1": false,
+          "clause_B_sidon_A2": true,
+          "clause_C_cross_disjoint": true,
+          "distinct_entries": true,
+          "girth_ge_6": false
+        },
+        "bfs_girth": 4
+      }
+    },
+    "T02_clause_B_non_sidon_A2_collapses_girth_6_to_4": {
+      "caught": true,
+      "detail": {
+        "alg": {
+          "clause_A_pure_A1": true,
+          "clause_B_sidon_A2": false,
+          "clause_C_cross_disjoint": false,
+          "distinct_entries": true,
+          "girth_ge_6": false
+        },
+        "bfs_girth": 4
+      }
+    },
+    "T03_clause_C_cross_multi_edge_4cycle_collapses_girth_6_to_4": {
+      "caught": true,
+      "detail": {
+        "alg": {
+          "clause_A_pure_A1": true,
+          "clause_B_sidon_A2": true,
+          "clause_C_cross_disjoint": false,
+          "distinct_entries": true,
+          "girth_ge_6": false
+        },
+        "bfs_girth": 4
+      }
+    },
+    "T04_small_group_Z6_Z7_impossibility_for_multi_edge_brandt": {
+      "caught": true,
+      "detail": {
+        "Z6_sidon_count": 0,
+        "Z7_sidon_full_cover": true
+      }
+    },
+    "T05_nonsingular_sidon_Z9_collapses_k_to_zero": {
+      "caught": true,
+      "detail": {
+        "a2_z9_nullity": 0,
+        "css_ok": true,
+        "girth_Z9": 6,
+        "k": 0
+      }
+    },
+    "T06_central_scalar_codeword_caps_B73_B97_at_d8": {
+      "caught": true,
+      "detail": {
+        "Z3xZ4_d_cl": 8,
+        "single_block_witnesses_valid": [
+          true,
+          true
+        ]
+      }
+    },
+    "T07_b97_quartic_frobenius_eliminates_C4_V4_D4_A4": {
+      "caught": true,
+      "detail": {
+        "has_3cycle_kills_C4_V4_D4": true,
+        "has_odd_perms_kills_A4": true
+      }
+    },
+    "T08_b97_sized_2d_sylvester_perturbation_caught": {
+      "caught": true,
+      "detail": {
+        "double_corner_violation": {
+          "mm": 2,
+          "mp": 0,
+          "pm": 0,
+          "pp": 6
+        },
+        "ramanujan": {
+          "mm": 1,
+          "mp": 0,
+          "pm": 0,
+          "pp": 7
+        },
+        "single_axis_violation": {
+          "mm": 1,
+          "mp": 1,
+          "pm": 0,
+          "pp": 6
+        }
+      }
+    }
+  }
+}
