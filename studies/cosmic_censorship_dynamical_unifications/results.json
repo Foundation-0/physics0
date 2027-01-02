@@ -1,0 +1,172 @@
+{
+  "checks": [
+    {
+      "amgm_block_balance_exact": true,
+      "beats_hpv_by_131x_squared_at_2_20": true,
+      "cook_mertz_catalytic_restore_4of4": true,
+      "id": "C01",
+      "pass": true,
+      "title": "2502.17779v1 Williams Sqrt-Space: AM-GM Optimal b*=1024 & Exact Cook-Mertz Catalytic F_101 Eval"
+    },
+    {
+      "all_volume_preserving_det1": true,
+      "elliptic_order4_and_parabolic_linear_exact": true,
+      "hyperbolic_fibonacci_A1_to_A8_exact": true,
+      "id": "C02",
+      "pass": true,
+      "title": "2612.45457v1 Rodriguez Hertz SL(2,Z) Dichotomy: Hyperbolic Cat (F_17=1597) vs Elliptic/Parabolic"
+    },
+    {
+      "id": "C03",
+      "mod64_odd_classes_certified_of_32": 23,
+      "pass": true,
+      "title": "Collatz Descent Door: Exact x0=27 Affine Syracuse (41 odd / 111 raw) & 2-Adic Majority Descent",
+      "x27_all_41_affine_identities_exact": true,
+      "x27_odd_and_raw_steps": [
+        41,
+        111
+      ]
+    },
+    {
+      "buchdahl_8_over_9_exact_wall": true,
+      "compton_to_planck_gt_2p38e22": true,
+      "id": "C04",
+      "kerr_exact_rational_horizons": [
+        9,
+        1
+      ],
+      "pass": true,
+      "title": "lukehutch Cosmic Censorship: Exact (lambda_Ce/l_P)^2 > 5.66e44 (>22 OOM), Kerr (9,1) & Buchdahl 8/9"
+    },
+    {
+      "brownian_green_and_trace_L1_to_16": true,
+      "charpoly_eq_PL_L1_to_8": true,
+      "det_4I_minus_Heq_L1_to_8": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17
+      ],
+      "exact_similarity_L1_to_16": true,
+      "id": "C05",
+      "lyapunov_strict_contraction_at_alpha_half": true,
+      "pass": true,
+      "title": "Unification I: All-L H_eq(L)==S R J_Cat(L) R S (L=1..16), det(4I-H)=2L+1, tr(H^-1)=L(L+1)/2"
+    },
+    {
+      "F_and_V_idempotent": [
+        true,
+        true
+      ],
+      "all_5_global_R_abs_identities_hold": true,
+      "id": "C06",
+      "pass": true,
+      "title": "Unification II: Exact 2x2 Global R_abs over F_2[eta]/(eta^2) (All 5 Matrix Laws + Idempotent F,V)"
+    },
+    {
+      "cayley_circle_identity_Q_i_5points": true,
+      "eisenstein_order6_unitary_reflection": true,
+      "id": "C07",
+      "pass": true,
+      "pythagorean_unitary_attention_and_singlet_double": true,
+      "title": "Unification III: Universal T_g(Pi)=I-g*Pi Cayley-Circle Law over Q(i) & Q(omega) (Attention/Singlet/Eisenstein/S_2)"
+    },
+    {
+      "id": "C08",
+      "pass": true,
+      "su2_cayley_unitary_and_det1": true,
+      "title": "Structure-Preserving SU(2) State Evolution: Exact Cayley Unitary (0/1 Norm Drift Over 20 Steps)",
+      "zero_norm_drift_20_steps": true
+    },
+    {
+      "all_12_depths_exact_bridge": true,
+      "id": "C09",
+      "pass": true,
+      "title": "Grand Unification Link: PC det(4I_L - H_eq(L)) == Catalan P_L(4) == Rosati det H_{L-1}(RC) == 2L+1"
+    }
+  ],
+  "core_summary": "9/9 PASS",
+  "payload_sha256_12": "488d2eb632a3",
+  "study": "Cosmic Censorship, Dynamical Systems, and Three Cross-Domain Unification Theorems (PC==Catalan, 2x2 R_abs, Cayley-Circle T_g)",
+  "trap_summary": "8/8 FIRED",
+  "traps": [
+    {
+      "fired": true,
+      "id": "T01",
+      "neg_collatz_cycle": [
+        -5,
+        -7,
+        -5
+      ],
+      "pos_5x_plus_1_cycle": [
+        13,
+        33,
+        83,
+        13
+      ],
+      "title": "Trap: Collatz cycle eq admits -5 -> -7 -> -5 & 5x+1 admits 13 -> 33 -> 83 -> 13 (density != proof)"
+    },
+    {
+      "fired": true,
+      "id": "T02",
+      "kerr_disc_and_buchdahl_sq": [
+        "-1/4",
+        "9/10"
+      ],
+      "title": "Trap: Super-extremal Kerr-Newman disc=-1/4<0 (no horizon) & 2M/R=9/10 violates Buchdahl (9/10<1)"
+    },
+    {
+      "fired": true,
+      "id": "T03",
+      "initial_vs_clobbered": [
+        83,
+        14
+      ],
+      "title": "Trap: Non-catalytic overwrite destroys dirty work register (83 -> 14), breaking Cook-Mertz space reuse"
+    },
+    {
+      "fired": true,
+      "id": "T04",
+      "title": "Trap: eps=+-1/1000 SL(2,Q) perturbation breaks parabolic shear tr=2 into hyperbolic (2001/1000) & elliptic (1999/1000)",
+      "traces_hyp_and_ell": [
+        "2001/1000",
+        "1999/1000"
+      ]
+    },
+    {
+      "P2_at_2_and_energy_blowup_floor": [
+        "-1",
+        102845
+      ],
+      "fired": true,
+      "id": "T05",
+      "title": "Trap: PC step alpha=1 > 1/2 hits P_2(2)=-1<0 and explodes Lyapunov energy >10^4x in 12 steps"
+    },
+    {
+      "fired": true,
+      "id": "T06",
+      "old_4x4_V_nilpotent_and_fails_global_FdV": true,
+      "title": "Trap: Nilpotent-V Fitting No-Go (V^2=0 => d_0=F_0^2 d_0 V_0^2=0 => d^2=0); old 4x4 fails global FdV=d+eta*I"
+    },
+    {
+      "det_T1_and_overrelax_sq": [
+        "0",
+        "9/4"
+      ],
+      "fired": true,
+      "id": "T07",
+      "title": "Trap: T_g(Pi) collapses to singular sink at g=1 (det=0) & expands at g=5/2 (|1-g|^2=9/4 > 1)"
+    },
+    {
+      "fired": true,
+      "id": "T08",
+      "title": "Trap: Non-idempotent (3/2)*Pi breaks Cayley-circle unitarity at g=(2-4i)/5 (defect^2 = 9/25 > 0)",
+      "unitarity_defect_sq": "9/25"
+    }
+  ],
+  "verdict": "ALL_CHECKS_PASSED"
+}
