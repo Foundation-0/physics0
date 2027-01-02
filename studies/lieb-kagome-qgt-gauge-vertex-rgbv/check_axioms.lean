@@ -1,0 +1,53 @@
+import LiebKagomeQgtGaugeCore
+
+open LiebKagomeQgtGaugeCore
+
+#print axioms LiebKagomeQgtGaugeCore.gauss_norm_mul
+#print axioms LiebKagomeQgtGaugeCore.gauss_conj_mul_self
+#print axioms LiebKagomeQgtGaugeCore.qHxx_det
+#print axioms LiebKagomeQgtGaugeCore.qHxy_det
+#print axioms LiebKagomeQgtGaugeCore.qgt_det_zero
+#print axioms LiebKagomeQgtGaugeCore.qgt_det_g_eq_f_half_sq
+#print axioms LiebKagomeQgtGaugeCore.qgt_det_g_eq_zero_iff_f_half_zero
+#print axioms LiebKagomeQgtGaugeCore.real_qgt_f_half_zero
+#print axioms LiebKagomeQgtGaugeCore.real_qgt_det_g_zero
+#print axioms LiebKagomeQgtGaugeCore.complex_qgt_positive_witness
+#print axioms LiebKagomeQgtGaugeCore.lieb_qgt_det_zero_coords
+#print axioms LiebKagomeQgtGaugeCore.lieb_qgt_det_g_coords
+#print axioms LiebKagomeQgtGaugeCore.inner3_liebEmbed
+#print axioms LiebKagomeQgtGaugeCore.norm3G_liebEmbed
+#print axioms LiebKagomeQgtGaugeCore.q3HxxG_liebEmbed
+#print axioms LiebKagomeQgtGaugeCore.q3HxyG_liebEmbed
+#print axioms LiebKagomeQgtGaugeCore.lieb_cp1_qgt_det_zero
+#print axioms LiebKagomeQgtGaugeCore.quad_complete_square
+#print axioms LiebKagomeQgtGaugeCore.quad_difference_of_cross_zero
+#print axioms LiebKagomeQgtGaugeCore.quad_minimal_of_cross_zero
+#print axioms LiebKagomeQgtGaugeCore.quad_vertex_unique
+#print axioms LiebKagomeQgtGaugeCore.quad_vertex_neg_tau
+#print axioms LiebKagomeQgtGaugeCore.quad_vertex_neg_tau_unique
+#print axioms LiebKagomeQgtGaugeCore.quad_periodic_to_embedding
+#print axioms LiebKagomeQgtGaugeCore.quad_embedding_even
+#print axioms LiebKagomeQgtGaugeCore.quad_stationary_iff_cross_zero
+#print axioms LiebKagomeQgtGaugeCore.quadRatNum_vertex_difference
+#print axioms LiebKagomeQgtGaugeCore.quadRatNum_sub_vertex
+#print axioms LiebKagomeQgtGaugeCore.quad_rational_minimal_iff_cross_zero
+#print axioms LiebKagomeQgtGaugeCore.quad_vertex_eq_neg_div
+#print axioms LiebKagomeQgtGaugeCore.quad_minimal_at_neg_div
+#print axioms LiebKagomeQgtGaugeCore.metric_row_sum_zero
+#print axioms LiebKagomeQgtGaugeCore.metric_det_zero
+#print axioms LiebKagomeQgtGaugeCore.metric_minor_formula
+#print axioms LiebKagomeQgtGaugeCore.metric_rank_two_of_active
+#print axioms LiebKagomeQgtGaugeCore.metric_lieb_a0_outer
+#print axioms LiebKagomeQgtGaugeCore.metric_lieb_a0_nonzero
+#print axioms LiebKagomeQgtGaugeCore.metric_lieb_a0_minor_zero
+#print axioms LiebKagomeQgtGaugeCore.kagome_escape_witness
+#print axioms LiebKagomeQgtGaugeCore.kagome_cosine_identity_witness
+#print axioms LiebKagomeQgtGaugeCore.kagome_metric_rank_two_witness
+#print axioms LiebKagomeQgtGaugeCore.lieb_contrast_qgt_witness
+#print axioms LiebKagomeQgtGaugeCore.rgbv_null_cone
+#print axioms LiebKagomeQgtGaugeCore.rgbv_GB
+#print axioms LiebKagomeQgtGaugeCore.rgbv_universal_quartic
+#print axioms LiebKagomeQgtGaugeCore.rgbv_quartic_of_signs
+#print axioms LiebKagomeQgtGaugeCore.rgbv_signs_force_zero
+#print axioms LiebKagomeQgtGaugeCore.purple_star_no_integer
+#print axioms LiebKagomeQgtGaugeCore.purple_star_cleared_quartic
