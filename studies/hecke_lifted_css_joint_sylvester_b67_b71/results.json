@@ -1,0 +1,1610 @@
+{
+  "checks": [
+    {
+      "check": "C01_hecke_commuting_lifted_css_b61",
+      "codes": {
+        "m2_1_2_1_5": {
+          "beats_hgp_16_9": false,
+          "bpt": "8/5",
+          "css_ok": true,
+          "d": 4,
+          "d_X": 4,
+          "d_Z": 4,
+          "k": 2,
+          "k_match": true,
+          "n": 20,
+          "sym_A1": true,
+          "sym_A2": true,
+          "w_X": [
+            5,
+            7,
+            9
+          ],
+          "w_Z": [
+            5,
+            7,
+            9
+          ]
+        },
+        "m3_2_61_5_3": {
+          "beats_hgp_16_9": false,
+          "bpt": "5/3",
+          "css_ok": true,
+          "d": 5,
+          "d_X": 5,
+          "d_Z": 5,
+          "k": 2,
+          "k_match": true,
+          "n": 30,
+          "sym_A1": false,
+          "sym_A2": false,
+          "w_X": [
+            6,
+            8
+          ],
+          "w_Z": [
+            6,
+            8
+          ]
+        },
+        "m4_1_2_1_5": {
+          "beats_hgp_16_9": true,
+          "bpt": "16/5",
+          "css_ok": true,
+          "d": 4,
+          "d_X": 4,
+          "d_Z": 4,
+          "k": 8,
+          "k_match": true,
+          "n": 40,
+          "sym_A1": false,
+          "sym_A2": true,
+          "w_X": [
+            5,
+            7,
+            9
+          ],
+          "w_Z": [
+            5,
+            7,
+            9
+          ]
+        },
+        "m5_1_2_1_5": {
+          "beats_hgp_16_9": false,
+          "bpt": "36/25",
+          "css_ok": true,
+          "d": 6,
+          "d_X": 6,
+          "d_Z": 6,
+          "k": 2,
+          "k_match": true,
+          "n": 50,
+          "sym_A1": false,
+          "sym_A2": false,
+          "w_X": [
+            5,
+            7,
+            9
+          ],
+          "w_Z": [
+            5,
+            7,
+            9
+          ]
+        },
+        "m6_1_2_1_5": {
+          "beats_hgp_16_9": true,
+          "bpt": "12/5",
+          "css_ok": true,
+          "d": 6,
+          "d_X": 6,
+          "d_Z": 6,
+          "k": 4,
+          "k_match": true,
+          "n": 60,
+          "sym_A1": false,
+          "sym_A2": false,
+          "w_X": [
+            5,
+            7,
+            9
+          ],
+          "w_Z": [
+            5,
+            7,
+            9
+          ]
+        }
+      },
+      "hgp_reference_bpt": "16/9",
+      "passed": true
+    },
+    {
+      "check": "C02_hecke_bivariate_bicycle_b37_8regular",
+      "codes": {
+        "Z2xZ3": {
+          "beats_or_matches_hgp_16_9": true,
+          "bpt": "16/9",
+          "css_ok": true,
+          "d": 4,
+          "d_X": 4,
+          "d_Z": 4,
+          "k": 4,
+          "k_match": true,
+          "n": 36,
+          "strictly_8_regular": true,
+          "sym_A1": false,
+          "sym_A2": false,
+          "w_X": [
+            8
+          ],
+          "w_Z": [
+            8
+          ]
+        },
+        "Z2xZ4": {
+          "beats_or_matches_hgp_16_9": true,
+          "bpt": "8/3",
+          "css_ok": true,
+          "d": 4,
+          "d_X": 4,
+          "d_Z": 4,
+          "k": 8,
+          "k_match": true,
+          "n": 48,
+          "strictly_8_regular": true,
+          "sym_A1": false,
+          "sym_A2": false,
+          "w_X": [
+            8
+          ],
+          "w_Z": [
+            8
+          ]
+        },
+        "Z3xZ4": {
+          "beats_or_matches_hgp_16_9": true,
+          "bpt": "3",
+          "css_ok": true,
+          "d": 6,
+          "d_X": 6,
+          "d_Z": 6,
+          "k": 6,
+          "k_match": true,
+          "n": 72,
+          "strictly_8_regular": true,
+          "sym_A1": false,
+          "sym_A2": false,
+          "w_X": [
+            8
+          ],
+          "w_Z": [
+            8
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "b67_nonsym_n36": {
+        "bpt": "1",
+        "css_ok": true,
+        "d": 3,
+        "d_X": 4,
+        "d_Z": 3,
+        "k": 4,
+        "k_match": true,
+        "n": 36,
+        "sym_A1": false,
+        "sym_A2": false,
+        "w_X": [
+          3,
+          7,
+          9
+        ],
+        "w_Z": [
+          6,
+          7,
+          8
+        ]
+      },
+      "b71_nonsym_n42": {
+        "bpt": "1/21",
+        "css_ok": true,
+        "d": 1,
+        "d_X": 1,
+        "d_Z": 6,
+        "k": 2,
+        "k_match": true,
+        "n": 42,
+        "sym_A1": false,
+        "sym_A2": false,
+        "w_X": [
+          2,
+          6,
+          8
+        ],
+        "w_Z": [
+          5,
+          6,
+          7
+        ]
+      },
+      "barbell_q3_closed_twin_2_3": true,
+      "barbell_q3_n40": {
+        "bpt": "24/5",
+        "css_ok": true,
+        "d": 4,
+        "d_X": 4,
+        "d_Z": 4,
+        "k": 12,
+        "k_match": true,
+        "n": 40,
+        "sym_A1": true,
+        "sym_A2": true,
+        "w_X": [
+          10
+        ],
+        "w_Z": [
+          10
+        ]
+      },
+      "barbell_q3_n60": {
+        "bpt": "16/5",
+        "css_ok": true,
+        "d": 4,
+        "d_X": 4,
+        "d_Z": 4,
+        "k": 12,
+        "k_match": true,
+        "n": 60,
+        "sym_A1": false,
+        "sym_A2": false,
+        "w_X": [
+          10
+        ],
+        "w_Z": [
+          10
+        ]
+      },
+      "barbell_q4_n72": {
+        "bpt": "32/9",
+        "css_ok": true,
+        "d": 4,
+        "d_X": 4,
+        "d_Z": 4,
+        "k": 16,
+        "k_match": true,
+        "n": 72,
+        "sym_A1": false,
+        "sym_A2": false,
+        "w_X": [
+          12
+        ],
+        "w_Z": [
+          12
+        ]
+      },
+      "check": "C03_barbell_head_to_head_paley_repair_and_nonsym_brandt",
+      "paley5_repaired_n60": {
+        "bpt": "24/5",
+        "css_ok": true,
+        "d": 6,
+        "d_X": 6,
+        "d_Z": 6,
+        "k": 8,
+        "k_match": true,
+        "n": 60,
+        "sym_A1": false,
+        "sym_A2": false,
+        "w_X": [
+          10
+        ],
+        "w_Z": [
+          10
+        ]
+      },
+      "passed": true
+    },
+    {
+      "L12_alone_psd_on_double_corner": true,
+      "box_bounds_sq": [
+        16,
+        16
+      ],
+      "cases": {
+        "anticorrelated_single_out": {
+          "commutes": true,
+          "inertia_H0": [
+            4,
+            0,
+            2
+          ],
+          "inertia_L1": [
+            2,
+            2,
+            2
+          ],
+          "inertia_L12": [
+            0,
+            4,
+            2
+          ],
+          "inertia_L2": [
+            2,
+            2,
+            2
+          ],
+          "parity_ok": true,
+          "quadrants": {
+            "mm": 0,
+            "mp": 2,
+            "pm": 2,
+            "pp": 0
+          },
+          "rank_H0": 4
+        },
+        "correlated_double_corner": {
+          "commutes": true,
+          "inertia_H0": [
+            4,
+            0,
+            2
+          ],
+          "inertia_L1": [
+            2,
+            2,
+            2
+          ],
+          "inertia_L12": [
+            4,
+            0,
+            2
+          ],
+          "inertia_L2": [
+            2,
+            2,
+            2
+          ],
+          "parity_ok": true,
+          "quadrants": {
+            "mm": 2,
+            "mp": 0,
+            "pm": 0,
+            "pp": 2
+          },
+          "rank_H0": 4
+        },
+        "mixed_all_4_quadrants": {
+          "commutes": true,
+          "inertia_H0": [
+            4,
+            0,
+            2
+          ],
+          "inertia_L1": [
+            2,
+            2,
+            2
+          ],
+          "inertia_L12": [
+            2,
+            2,
+            2
+          ],
+          "inertia_L2": [
+            2,
+            2,
+            2
+          ],
+          "parity_ok": true,
+          "quadrants": {
+            "mm": 1,
+            "mp": 1,
+            "pm": 1,
+            "pp": 1
+          },
+          "rank_H0": 4
+        }
+      },
+      "check": "C04_joint_2d_sylvester_hankel_quadrant_inversion",
+      "passed": true
+    },
+    {
+      "check": "C05_joint_2d_sylvester_brandt_six_primes",
+      "passed": true,
+      "primes": {
+        "37": {
+          "h": 3,
+          "ok_2_3": true,
+          "pair_2_3": {
+            "commutes": true,
+            "inertia_H0": [
+              3,
+              0,
+              9
+            ],
+            "inertia_L1": [
+              2,
+              1,
+              9
+            ],
+            "inertia_L12": [
+              3,
+              0,
+              9
+            ],
+            "inertia_L2": [
+              2,
+              1,
+              9
+            ],
+            "parity_ok": true,
+            "quadrants": {
+              "mm": 1,
+              "mp": 0,
+              "pm": 0,
+              "pp": 2
+            },
+            "rank_H0": 3
+          }
+        },
+        "41": {
+          "h": 4,
+          "ok_2_3": true,
+          "pair_2_3": {
+            "commutes": true,
+            "inertia_H0": [
+              4,
+              0,
+              8
+            ],
+            "inertia_L1": [
+              3,
+              1,
+              8
+            ],
+            "inertia_L12": [
+              4,
+              0,
+              8
+            ],
+            "inertia_L2": [
+              3,
+              1,
+              8
+            ],
+            "parity_ok": true,
+            "quadrants": {
+              "mm": 1,
+              "mp": 0,
+              "pm": 0,
+              "pp": 3
+            },
+            "rank_H0": 4
+          }
+        },
+        "53": {
+          "h": 5,
+          "ok_2_3": true,
+          "pair_2_3": {
+            "commutes": true,
+            "inertia_H0": [
+              5,
+              0,
+              7
+            ],
+            "inertia_L1": [
+              4,
+              1,
+              7
+            ],
+            "inertia_L12": [
+              5,
+              0,
+              7
+            ],
+            "inertia_L2": [
+              4,
+              1,
+              7
+            ],
+            "parity_ok": true,
+            "quadrants": {
+              "mm": 1,
+              "mp": 0,
+              "pm": 0,
+              "pp": 4
+            },
+            "rank_H0": 5
+          }
+        },
+        "61": {
+          "h": 5,
+          "ok_2_3": true,
+          "pair_2_3": {
+            "commutes": true,
+            "inertia_H0": [
+              5,
+              0,
+              7
+            ],
+            "inertia_L1": [
+              4,
+              1,
+              7
+            ],
+            "inertia_L12": [
+              5,
+              0,
+              7
+            ],
+            "inertia_L2": [
+              4,
+              1,
+              7
+            ],
+            "parity_ok": true,
+            "quadrants": {
+              "mm": 1,
+              "mp": 0,
+              "pm": 0,
+              "pp": 4
+            },
+            "rank_H0": 5
+          }
+        },
+        "67": {
+          "h": 6,
+          "ok_2_3": true,
+          "ok_2_5": true,
+          "pair_2_3": {
+            "commutes": true,
+            "inertia_H0": [
+              6,
+              0,
+              6
+            ],
+            "inertia_L1": [
+              5,
+              1,
+              6
+            ],
+            "inertia_L12": [
+              6,
+              0,
+              6
+            ],
+            "inertia_L2": [
+              5,
+              1,
+              6
+            ],
+            "parity_ok": true,
+            "quadrants": {
+              "mm": 1,
+              "mp": 0,
+              "pm": 0,
+              "pp": 5
+            },
+            "rank_H0": 6
+          },
+          "pair_2_5": {
+            "commutes": true,
+            "inertia_H0": [
+              6,
+              0,
+              6
+            ],
+            "inertia_L1": [
+              5,
+              1,
+              6
+            ],
+            "inertia_L12": [
+              6,
+              0,
+              6
+            ],
+            "inertia_L2": [
+              5,
+              1,
+              6
+            ],
+            "parity_ok": true,
+            "quadrants": {
+              "mm": 1,
+              "mp": 0,
+              "pm": 0,
+              "pp": 5
+            },
+            "rank_H0": 6
+          }
+        },
+        "71": {
+          "h": 7,
+          "ok_2_3": true,
+          "ok_2_5": true,
+          "pair_2_3": {
+            "commutes": true,
+            "inertia_H0": [
+              7,
+              0,
+              5
+            ],
+            "inertia_L1": [
+              6,
+              1,
+              5
+            ],
+            "inertia_L12": [
+              7,
+              0,
+              5
+            ],
+            "inertia_L2": [
+              6,
+              1,
+              5
+            ],
+            "parity_ok": true,
+            "quadrants": {
+              "mm": 1,
+              "mp": 0,
+              "pm": 0,
+              "pp": 6
+            },
+            "rank_H0": 7
+          },
+          "pair_2_5": {
+            "commutes": true,
+            "inertia_H0": [
+              7,
+              0,
+              5
+            ],
+            "inertia_L1": [
+              6,
+              1,
+              5
+            ],
+            "inertia_L12": [
+              7,
+              0,
+              5
+            ],
+            "inertia_L2": [
+              6,
+              1,
+              5
+            ],
+            "parity_ok": true,
+            "quadrants": {
+              "mm": 1,
+              "mp": 0,
+              "pm": 0,
+              "pp": 6
+            },
+            "rank_H0": 7
+          }
+        }
+      }
+    },
+    {
+      "check": "C06_paley_barbell_sylvester_and_robin_kalman_commutation",
+      "paley_barbells": {
+        "13": {
+          "V": 26,
+          "bound_sq": 44,
+          "degree": 12,
+          "inertia_H0": [
+            5,
+            0,
+            0
+          ],
+          "inertia_L": [
+            4,
+            1,
+            0
+          ],
+          "max_nontrivial_sq": 13,
+          "ramanujan_certified": true
+        },
+        "17": {
+          "V": 34,
+          "bound_sq": 60,
+          "degree": 16,
+          "inertia_H0": [
+            5,
+            0,
+            0
+          ],
+          "inertia_L": [
+            4,
+            1,
+            0
+          ],
+          "max_nontrivial_sq": 17,
+          "ramanujan_certified": true
+        },
+        "5": {
+          "V": 10,
+          "bound_sq": 12,
+          "degree": 4,
+          "inertia_H0": [
+            5,
+            0,
+            0
+          ],
+          "inertia_L": [
+            4,
+            1,
+            0
+          ],
+          "max_nontrivial_sq": 5,
+          "ramanujan_certified": true
+        }
+      },
+      "passed": true,
+      "robin_kalman_all_exact": true,
+      "robin_kalman_pairs_verified": 9
+    },
+    {
+      "B67_fixed_count": 2,
+      "B67_swap_count": 2,
+      "axioms": {
+        "all_ok": true,
+        "comm_ok": true,
+        "mass_ok": true,
+        "rowsum_ok": true,
+        "wsym_ok": true
+      },
+      "check": "C07_b67_from_scratch_twin_sqrt5_and_rh",
+      "decomposition": {
+        "11": {
+          "a_ell_67a1": -4,
+          "sturm_inside_ramanujan": true,
+          "surface_67b_Wminus": {
+            "disc": 0,
+            "poly_desc": [
+              1,
+              -2,
+              1
+            ]
+          },
+          "surface_67c_Wplus": {
+            "disc": 20,
+            "poly_desc": [
+              1,
+              0,
+              -5
+            ]
+          }
+        },
+        "2": {
+          "a_ell_67a1": 2,
+          "sturm_inside_ramanujan": true,
+          "surface_67b_Wminus": {
+            "disc": 5,
+            "poly_desc": [
+              1,
+              1,
+              -1
+            ]
+          },
+          "surface_67c_Wplus": {
+            "disc": 5,
+            "poly_desc": [
+              1,
+              3,
+              1
+            ]
+          }
+        },
+        "3": {
+          "a_ell_67a1": -2,
+          "sturm_inside_ramanujan": true,
+          "surface_67b_Wminus": {
+            "disc": 5,
+            "poly_desc": [
+              1,
+              -1,
+              -1
+            ]
+          },
+          "surface_67c_Wplus": {
+            "disc": 5,
+            "poly_desc": [
+              1,
+              3,
+              1
+            ]
+          }
+        },
+        "5": {
+          "a_ell_67a1": 2,
+          "sturm_inside_ramanujan": true,
+          "surface_67b_Wminus": {
+            "disc": 20,
+            "poly_desc": [
+              1,
+              -4,
+              -1
+            ]
+          },
+          "surface_67c_Wplus": {
+            "disc": 0,
+            "poly_desc": [
+              1,
+              6,
+              9
+            ]
+          }
+        },
+        "7": {
+          "a_ell_67a1": -2,
+          "sturm_inside_ramanujan": true,
+          "surface_67b_Wminus": {
+            "disc": 5,
+            "poly_desc": [
+              1,
+              -1,
+              -1
+            ]
+          },
+          "surface_67c_Wplus": {
+            "disc": 45,
+            "poly_desc": [
+              1,
+              1,
+              -11
+            ]
+          }
+        }
+      },
+      "disc_O0": 4489,
+      "h": 6,
+      "ihara_bass_cusp_u": {
+        "2": {
+          "coeffs_asc": [
+            1,
+            2,
+            5,
+            8,
+            13,
+            18,
+            26,
+            32,
+            40,
+            32,
+            32
+          ],
+          "deg": 10,
+          "palindromic_ell_rh": true
+        },
+        "3": {
+          "coeffs_asc": [
+            1,
+            4,
+            16,
+            38,
+            90,
+            154,
+            270,
+            342,
+            432,
+            324,
+            243
+          ],
+          "deg": 10,
+          "palindromic_ell_rh": true
+        }
+      },
+      "mass": "11/4",
+      "passed": true,
+      "twin_sqrt5_non_isogenous": true,
+      "units_sorted": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "axioms": {
+        "all_ok": true,
+        "comm_ok": true,
+        "mass_ok": true,
+        "rowsum_ok": true,
+        "wsym_ok": true
+      },
+      "check": "C08_b71_ogg_monster_from_scratch_twin_257_and_rh",
+      "decomposition": {
+        "11": {
+          "cubic_factors_desc": [
+            [
+              1,
+              0,
+              -20,
+              24
+            ],
+            [
+              1,
+              2,
+              -16,
+              -24
+            ]
+          ],
+          "cusp_desc": [
+            1,
+            2,
+            -36,
+            -40,
+            368,
+            96,
+            -576
+          ],
+          "disc_over_257_is_sq": [
+            true,
+            true
+          ],
+          "discriminants": [
+            16448,
+            16448
+          ],
+          "sturm_inside_ramanujan": true
+        },
+        "2": {
+          "cubic_factors_desc": [
+            [
+              1,
+              0,
+              -5,
+              3
+            ],
+            [
+              1,
+              1,
+              -4,
+              -3
+            ]
+          ],
+          "cusp_desc": [
+            1,
+            1,
+            -9,
+            -5,
+            23,
+            3,
+            -9
+          ],
+          "disc_over_257_is_sq": [
+            true,
+            true
+          ],
+          "discriminants": [
+            257,
+            257
+          ],
+          "sturm_inside_ramanujan": true
+        },
+        "3": {
+          "cubic_factors_desc": [
+            [
+              1,
+              -1,
+              -4,
+              3
+            ],
+            [
+              1,
+              1,
+              -8,
+              -3
+            ]
+          ],
+          "cusp_desc": [
+            1,
+            0,
+            -13,
+            4,
+            38,
+            -12,
+            -9
+          ],
+          "disc_over_257_is_sq": [
+            true,
+            true
+          ],
+          "discriminants": [
+            257,
+            2313
+          ],
+          "sturm_inside_ramanujan": true
+        },
+        "5": {
+          "cubic_factors_desc": [
+            [
+              1,
+              -5,
+              -2,
+              25
+            ],
+            [
+              1,
+              3,
+              -2,
+              -7
+            ]
+          ],
+          "cusp_desc": [
+            1,
+            -2,
+            -19,
+            22,
+            114,
+            -36,
+            -175
+          ],
+          "disc_over_257_is_sq": [
+            true,
+            true
+          ],
+          "discriminants": [
+            257,
+            257
+          ],
+          "sturm_inside_ramanujan": true
+        },
+        "7": {
+          "cubic_factors_desc": [
+            [
+              1,
+              -2,
+              -16,
+              24
+            ],
+            [
+              1,
+              -2,
+              -16,
+              24
+            ]
+          ],
+          "cusp_desc": [
+            1,
+            -4,
+            -28,
+            112,
+            160,
+            -768,
+            576
+          ],
+          "disc_over_257_is_sq": [
+            true,
+            true
+          ],
+          "discriminants": [
+            16448,
+            16448
+          ],
+          "sturm_inside_ramanujan": true
+        }
+      },
+      "disc_O0": 5041,
+      "fermat_prime_D_K": 257,
+      "galois_group": "S_3",
+      "h": 7,
+      "ihara_bass_cusp_u": {
+        "2": {
+          "coeffs_asc": [
+            1,
+            1,
+            3,
+            5,
+            11,
+            13,
+            27,
+            26,
+            44,
+            40,
+            48,
+            32,
+            64
+          ],
+          "deg": 12,
+          "palindromic_ell_rh": true
+        },
+        "3": {
+          "coeffs_asc": [
+            1,
+            0,
+            5,
+            4,
+            17,
+            24,
+            57,
+            72,
+            153,
+            108,
+            405,
+            0,
+            729
+          ],
+          "deg": 12,
+          "palindromic_ell_rh": true
+        }
+      },
+      "mass": "35/12",
+      "ogg_monster_B71_eq_I7": true,
+      "passed": true,
+      "twin_exact_collision_at_ell7": true,
+      "twin_non_isogenous_at_ell2": true,
+      "units_sorted": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "bijections": {
+        "B53_2_to_B41_3": {
+          "bijective_iso": true,
+          "bwd_zero": true,
+          "dst_desc": [
+            1,
+            0,
+            -4,
+            2
+          ],
+          "f_asc": [
+            -2,
+            1,
+            1
+          ],
+          "fg_eq_id": true,
+          "fwd_zero": true,
+          "g_asc": [
+            -3,
+            1,
+            1
+          ],
+          "gf_eq_id": true,
+          "src_desc": [
+            1,
+            1,
+            -3,
+            -1
+          ]
+        },
+        "B53_2_to_B61_2": {
+          "bijective_iso": true,
+          "bwd_zero": true,
+          "dst_desc": [
+            1,
+            -1,
+            -3,
+            1
+          ],
+          "f_asc": [
+            0,
+            -1,
+            0
+          ],
+          "fg_eq_id": true,
+          "fwd_zero": true,
+          "g_asc": [
+            0,
+            -1,
+            0
+          ],
+          "gf_eq_id": true,
+          "src_desc": [
+            1,
+            1,
+            -3,
+            -1
+          ]
+        },
+        "B71a_2_to_B71b_2": {
+          "bijective_iso": true,
+          "bwd_zero": true,
+          "dst_desc": [
+            1,
+            0,
+            -5,
+            3
+          ],
+          "f_asc": [
+            -3,
+            0,
+            1
+          ],
+          "fg_eq_id": true,
+          "fwd_zero": true,
+          "g_asc": [
+            3,
+            -1,
+            -1
+          ],
+          "gf_eq_id": true,
+          "src_desc": [
+            1,
+            1,
+            -4,
+            -3
+          ]
+        }
+      },
+      "check": "C09_tschirnhaus_148_triple_and_257_twin_bijections",
+      "embeddings_into_K257": {
+        "71a2_to_71a3": {
+          "dst_desc": [
+            1,
+            1,
+            -8,
+            -3
+          ],
+          "exact_zero": true,
+          "f_asc": [
+            -3,
+            1,
+            1
+          ],
+          "src_desc": [
+            1,
+            1,
+            -4,
+            -3
+          ]
+        },
+        "71a2_to_71a5": {
+          "dst_desc": [
+            1,
+            3,
+            -2,
+            -7
+          ],
+          "exact_zero": true,
+          "f_asc": [
+            2,
+            0,
+            -1
+          ],
+          "src_desc": [
+            1,
+            1,
+            -4,
+            -3
+          ]
+        },
+        "71a2_to_71ab7_scale_neg2": {
+          "dst_desc": [
+            1,
+            -2,
+            -16,
+            24
+          ],
+          "exact_zero": true,
+          "f_asc": [
+            0,
+            -2,
+            0
+          ],
+          "src_desc": [
+            1,
+            1,
+            -4,
+            -3
+          ]
+        },
+        "71a2_to_71b3": {
+          "dst_desc": [
+            1,
+            -1,
+            -4,
+            3
+          ],
+          "exact_zero": true,
+          "f_asc": [
+            0,
+            -1,
+            0
+          ],
+          "src_desc": [
+            1,
+            1,
+            -4,
+            -3
+          ]
+        }
+      },
+      "passed": true,
+      "triple_collision_148_discs": [
+        148,
+        148,
+        148
+      ]
+    },
+    {
+      "check": "C10_six_prime_spectral_and_field_landscape",
+      "landscape": {
+        "37": {
+          "ell2_cusp_factor_degrees": [
+            1,
+            1
+          ],
+          "field_signature": "Q + Q",
+          "genus": 2,
+          "h": 3,
+          "mass": "3/2",
+          "ogg_genus0_B_p_eq_I": false,
+          "symmetric_W_eq_I": true,
+          "units_sorted": [
+            2,
+            2,
+            2
+          ],
+          "verified": true
+        },
+        "41": {
+          "ell2_cusp_factor_degrees": [
+            3
+          ],
+          "field_signature": "K_148 (S_3 cubic)",
+          "genus": 3,
+          "h": 4,
+          "mass": "5/3",
+          "ogg_genus0_B_p_eq_I": true,
+          "symmetric_W_eq_I": false,
+          "units_sorted": [
+            2,
+            2,
+            2,
+            6
+          ],
+          "verified": true
+        },
+        "53": {
+          "ell2_cusp_factor_degrees": [
+            1,
+            3
+          ],
+          "field_signature": "Q + K_148 (S_3 cubic)",
+          "genus": 4,
+          "h": 5,
+          "mass": "13/6",
+          "ogg_genus0_B_p_eq_I": false,
+          "symmetric_W_eq_I": false,
+          "units_sorted": [
+            2,
+            2,
+            2,
+            2,
+            6
+          ],
+          "verified": true
+        },
+        "61": {
+          "ell2_cusp_factor_degrees": [
+            1,
+            3
+          ],
+          "field_signature": "Q + K_148 (S_3 cubic)",
+          "genus": 4,
+          "h": 5,
+          "mass": "5/2",
+          "ogg_genus0_B_p_eq_I": false,
+          "symmetric_W_eq_I": true,
+          "units_sorted": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "verified": true
+        },
+        "67": {
+          "ell2_cusp_factor_degrees": [
+            1,
+            2,
+            2
+          ],
+          "field_signature": "Q + Q(sqrt(5)) + Q(sqrt(5))",
+          "genus": 5,
+          "h": 6,
+          "mass": "11/4",
+          "ogg_genus0_B_p_eq_I": false,
+          "symmetric_W_eq_I": false,
+          "units_sorted": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "verified": true
+        },
+        "71": {
+          "ell2_cusp_factor_degrees": [
+            3,
+            3
+          ],
+          "field_signature": "K_257 + K_257 (twin S_3 cubics)",
+          "genus": 6,
+          "h": 7,
+          "mass": "35/12",
+          "ogg_genus0_B_p_eq_I": true,
+          "symmetric_W_eq_I": false,
+          "units_sorted": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            4,
+            6
+          ],
+          "verified": true
+        }
+      },
+      "passed": true
+    }
+  ],
+  "exact_arithmetic": "int_and_Fraction_only",
+  "suite": "hecke_lifted_css_b67_b71_joint_sylvester",
+  "summary": {
+    "all_passed": true,
+    "core_passed": 10,
+    "core_total": 10,
+    "traps_caught": 8,
+    "traps_total": 8
+  },
+  "traps": {
+    "T01_noncommuting_broken_lift_fails_css": {
+      "caught": true,
+      "detail": {
+        "css_ok": false,
+        "n": 40,
+        "nonzero_overlap_entries": 48
+      }
+    },
+    "T02_barbell_clique_twin_weight4_ceiling": {
+      "caught": true,
+      "detail": {
+        "m2_n40": {
+          "explicit_twin_logical_weight": 4,
+          "in_ker_HZ": true,
+          "n": 40,
+          "outside_rowspace_HX": true
+        },
+        "m3_n60": {
+          "explicit_twin_logical_weight": 4,
+          "in_ker_HZ": true,
+          "n": 60,
+          "outside_rowspace_HX": true
+        },
+        "m4_n80": {
+          "explicit_twin_logical_weight": 4,
+          "in_ker_HZ": true,
+          "n": 80,
+          "outside_rowspace_HX": true
+        }
+      }
+    },
+    "T03_1d_marginal_and_L12_alone_blindness": {
+      "caught": true,
+      "detail": {
+        "anticorrelated_L1_L2_L12": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            0,
+            4,
+            2
+          ]
+        ],
+        "correlated_L1_L2_L12": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    "T04_rank_deficient_2d_basis_undercount": {
+      "caught": true,
+      "detail": {
+        "deficient_quadrants": {
+          "mm": 1,
+          "mp": 0,
+          "pm": 0,
+          "pp": 2
+        },
+        "deficient_rank_H0": 3,
+        "full_quadrants": {
+          "mm": 2,
+          "mp": 0,
+          "pm": 0,
+          "pp": 2
+        },
+        "full_rank_H0": 4
+      }
+    },
+    "T05_non_ramanujan_perturbed_2d_violations_caught": {
+      "caught": true,
+      "detail": {
+        "double_corner_violation": {
+          "mm": 2,
+          "mp": 0,
+          "pm": 0,
+          "pp": 5
+        },
+        "ramanujan": {
+          "mm": 1,
+          "mp": 0,
+          "pm": 0,
+          "pp": 6
+        },
+        "single_axis_violation": {
+          "mm": 1,
+          "mp": 1,
+          "pm": 0,
+          "pp": 5
+        }
+      }
+    },
+    "T06_cross_discriminant_148_vs_257_non_isomorphic": {
+      "caught": true,
+      "detail": {
+        "box_hits": 0,
+        "disc_product_148_x_257_is_square": false,
+        "gcd_148_257": 1
+      }
+    },
+    "T07_non_ogg_b67_vs_ogg_monster_b71": {
+      "caught": true,
+      "detail": {
+        "B67_eq_I6": false,
+        "B71_eq_I7": true
+      }
+    },
+    "T08_truncated_b71_h6_fails_eichler_mass": {
+      "caught": true,
+      "detail": {
+        "missing_mass": "1/6",
+        "target_mass": "35/12",
+        "truncated_h": 6,
+        "truncated_mass": "11/4"
+      }
+    }
+  }
+}
