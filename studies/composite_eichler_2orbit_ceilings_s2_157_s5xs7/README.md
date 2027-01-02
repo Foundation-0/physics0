@@ -1,0 +1,100 @@
+# Composite Eichler 2-Orbit Ceilings at n=288 and the Dual S_5 x S_7 Galois Split at p=157
+
+Exact-arithmetic verification study. Pure Python standard library only
+(exact `int`/`Fraction`/bit-packed `F_2`): zero floats, zero complex
+numbers, zero raw int true-division, zero negative int powers, zero bare
+`assert` statements, zero hardcoded Brandt or Eichler-Brandt matrices.
+
+All claims regenerate from the committed verifier
+`verify_composite_eichler_k4_gross144_siege_s2_157_galois.py`, which
+recomputes every check from scratch, writes `results.json` next to itself,
+and prints a PASS/FAIL summary to stdout.
+
+## Reproduction
+
+```
+cd studies/composite_eichler_2orbit_ceilings_s2_157_s5xs7
+python3 -I -B verify_composite_eichler_k4_gross144_siege_s2_157_galois.py
+```
+
+Expected output: `CORE CHECKS: 10/10 PASS`, `ADVERSARIAL TRAPS: 8/8 PASS`,
+exit code 0, empty stderr. The run was verified byte-identical (same
+stdout SHA256) across three interpreter modes: `python3 -I -B`,
+`python3 -I -O -B`, and `python3 -I -B -W error`.
+
+## Pillar 1 - Composite Eichler FPF Survey, Forced K_4 Obstruction, and Exact 2-Orbit Ceilings
+
+- Survey of 16 squarefree Eichler orders `O(p,q)` plus 5 live
+  from-scratch constructions, including two simple loop-free 3-regular
+  fixed-point-free (FPF, `Tr(W) = 0`) Ramanujan graphs: `O(19,3)`
+  (`h = 6`, `Tr(W_19) = 0`) and `O(17,5)` (`h = 8`, `Tr(W_17) = 0`,
+  non-Cayley).
+- Forced `K_4` 4-cycle obstruction: on `K_4`-equivariant `O(13,5)`, the
+  `K_{2,2} = {0,2} x {4,5}` orbit collapse forces `girth(A_1) == 4` for
+  every group `G`; splitting the equivariance to `<W_13>` restores
+  girth 6.
+- Exhaustive 2-orbit distance ceilings over all 12 abelian groups of
+  orders `{12, 15, 18, 24, 36}`: order-12 `nu2 = 8` gives exact
+  `max_d = 6` (the `n = 144` ceiling), and order-36 `nu2 = 8` gives exact
+  `max_d = 18` (the `n = 288` ceiling, attained by `Z_6 x Z_6`,
+  `Z_2 x Z_18`, and `Z_3 x Z_12`).
+- Non-Cayley `O(13,3)` FPF lifts `O(13,3) x (Z_6 x Z_6)` and
+  `O(13,3) x (Z_2 x Z_18)` hit `[[288, 12, d <= 18]]` at exact `w = 6`,
+  `girth = 6`, with an explicit 6-cycle witness and a surviving weight-18
+  2-orbit witness that falsifies the naive `d = 20` bound. This matches
+  the IBM two-Gross `[[288, 12, 18]]` code (`BPT = 27/2 = 13.50`) and
+  saturates the exact order-36 ceiling of 18.
+
+### Abelian vs non-Cayley classification (explicit)
+
+- IBM Gross `[[144, 12, 12]]` and IBM two-Gross `[[288, 12, 18]]` are
+  certified **abelian bivariate bicycle (BB)** codes
+  (`Z_12 x Z_6` and `Z_12 x Z_12` respectively).
+- The composite Eichler lifts in this study are certified **non-Cayley**:
+  `O(13,3) [[120, 8, 12, 12]]`, `O(13,3) [[288, 12, <= 18]]`,
+  `O(17,5) [[144, 8, <= 12]]`, and the `h = 9` `C_3`-FPF `[[90, 8, <= 8]]`
+  lift. Classification integrity is itself round-trip checked.
+
+### Honest n = 144 gap
+
+The abelian BB benchmark IBM Gross `[[144, 12, 12]]` (`BPT = 12`) remains
+**unbeaten** at `n = 144`: every non-Cayley composite Eichler lift tried
+(`O(17,5) x Z_3 x Z_3`, `O(13,3) x Z_18` with pinned `d2 = 18`, and the
+non-abelian `O(13,3) x (S_3 x Z_3)`) plateaus at `[[144, 8, d <= 12]]`
+with `BPT = 8`. The `n = 288` match above does not close the `n = 144`
+gap.
+
+## Pillar 2 - n = 90 Semisimple/Odd Obstruction and Compact Decoder Blueprints
+
+- Every divisor `h | 45` is odd, so there are 0 FPF involutions; the
+  semisimple `F_2[G]` blocks `k`-double, and every connected `C_3`/`C_5`-FPF
+  3-regular graph on `h = 3, 5` is forced Cayley. A non-Cayley order-3 FPF
+  `h = 9` lift over `Z_5` reaches only `[[90, 8, d <= 8]]`
+  (`BPT = 256/45`).
+- Compact 6-column `H_X`, `H_Z` row-support matrices, exact 6-cycle
+  witnesses, and minimum-weight logicals are exported under
+  `results.json["decoder_blueprints"]` for `O(13,3)` `[[120, 8, 12, 12]]`
+  (exact `d_X = d_Z = 12`) and `O(13,3)` `[[288, 12, <= 18]]`, and are
+  round-trip verified (recovered `k = 8` and `k = 12`).
+
+## Pillar 3 - First Single-Prime Dual Unsolvable Monogenic S_5 x S_7 Split at p = 157
+
+- `S_2(Gamma_0(157))^-` splits into two monogenic newforms: `f_5` with
+  `Gal = S_5` and squarefree `D_K = 24217 = 61 * 397`, and `f_7` with
+  `Gal = S_7` and `D_K = 390366232 = 2^3 * 48795779` (Stickelberger
+  forbids index 2 since `disc/4 == 2 mod 4`, proving monogenicity).
+  Dedekind Frobenius cycle types, Bareiss resultants, and a `12/12`
+  exact Q-Sturm Ramanujan bound certify the split.
+- Exact Eisenstein modulus localization: `m_f = 8` on the irreducible
+  `U = +1` factor `97b` (0 violations in `(-5000, 0)`; hits `-2739` with
+  `h = 16` and `-4767` with `h = 32`) versus `m_f = 1` on `97a`; and odd
+  `m_f = 9` on `109c` (4/4 pure-prime hits `-199, -367, -419, -1423` all
+  have `h = 9`) versus `m_f = 1` on `109a1`.
+
+## Files
+
+- `verify_composite_eichler_k4_gross144_siege_s2_157_galois.py` - the
+  exact-Q verifier (10 core checks, 8 adversarial traps).
+- `results.json` - machine-readable certificate generated by the verifier
+  (byte-identical across the three replay modes).
+- `README.md` - this file.
