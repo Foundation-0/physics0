@@ -1,0 +1,783 @@
+{
+  "checks": {
+    "C01_eichler_prime_obstruction_three_matrices": {
+      "all_tr_ge_1": true,
+      "atlas": [
+        {
+          "Eichler_formula": 2,
+          "Tr_U_p": 2,
+          "U_p_eq_I_Ogg": true,
+          "W_wt_eq_I": false,
+          "h": 2,
+          "mod12": 11,
+          "p": 11
+        },
+        {
+          "Eichler_formula": 1,
+          "Tr_U_p": 1,
+          "U_p_eq_I_Ogg": true,
+          "W_wt_eq_I": true,
+          "h": 1,
+          "mod12": 1,
+          "p": 13
+        },
+        {
+          "Eichler_formula": 2,
+          "Tr_U_p": 2,
+          "U_p_eq_I_Ogg": true,
+          "W_wt_eq_I": false,
+          "h": 2,
+          "mod12": 7,
+          "p": 19
+        },
+        {
+          "Eichler_formula": 3,
+          "Tr_U_p": 3,
+          "U_p_eq_I_Ogg": true,
+          "W_wt_eq_I": false,
+          "h": 3,
+          "mod12": 11,
+          "p": 23
+        },
+        {
+          "Eichler_formula": 3,
+          "Tr_U_p": 3,
+          "U_p_eq_I_Ogg": true,
+          "W_wt_eq_I": false,
+          "h": 3,
+          "mod12": 7,
+          "p": 31
+        },
+        {
+          "Eichler_formula": 1,
+          "Tr_U_p": 1,
+          "U_p_eq_I_Ogg": false,
+          "W_wt_eq_I": true,
+          "h": 3,
+          "mod12": 1,
+          "p": 37
+        },
+        {
+          "Eichler_formula": 4,
+          "Tr_U_p": 4,
+          "U_p_eq_I_Ogg": true,
+          "W_wt_eq_I": false,
+          "h": 4,
+          "mod12": 5,
+          "p": 41
+        },
+        {
+          "Eichler_formula": 3,
+          "Tr_U_p": 3,
+          "U_p_eq_I_Ogg": false,
+          "W_wt_eq_I": false,
+          "h": 5,
+          "mod12": 5,
+          "p": 53
+        },
+        {
+          "Eichler_formula": 3,
+          "Tr_U_p": 3,
+          "U_p_eq_I_Ogg": false,
+          "W_wt_eq_I": true,
+          "h": 5,
+          "mod12": 1,
+          "p": 61
+        },
+        {
+          "Eichler_formula": 2,
+          "Tr_U_p": 2,
+          "U_p_eq_I_Ogg": false,
+          "W_wt_eq_I": false,
+          "h": 6,
+          "mod12": 7,
+          "p": 67
+        },
+        {
+          "Eichler_formula": 7,
+          "Tr_U_p": 7,
+          "U_p_eq_I_Ogg": true,
+          "W_wt_eq_I": false,
+          "h": 7,
+          "mod12": 11,
+          "p": 71
+        },
+        {
+          "Eichler_formula": 2,
+          "Tr_U_p": 2,
+          "U_p_eq_I_Ogg": false,
+          "W_wt_eq_I": true,
+          "h": 6,
+          "mod12": 1,
+          "p": 73
+        },
+        {
+          "Eichler_formula": 2,
+          "Tr_U_p": 2,
+          "U_p_eq_I_Ogg": false,
+          "W_wt_eq_I": true,
+          "h": 8,
+          "mod12": 1,
+          "p": 97
+        },
+        {
+          "Eichler_formula": 3,
+          "Tr_U_p": 3,
+          "U_p_eq_I_Ogg": false,
+          "W_wt_eq_I": true,
+          "h": 9,
+          "mod12": 1,
+          "p": 109
+        }
+      ],
+      "p157_Tr_B157": 3,
+      "p157_eichler_h_neg628_half": 3,
+      "p157_manin_Tr_W_S2": -2,
+      "p71_ogg_U71_eq_I_while_Wwt_ne_I": true,
+      "passed": true,
+      "primes_certified": 15,
+      "repeated_edge_central_girth6_counts": {
+        "Z_2^3": 0,
+        "Z_4xZ_2": 0,
+        "Z_8": 0,
+        "Z_9": 36
+      },
+      "three_matrix_clarification": {
+        "U_p": "B_p(p) ramified Atkin-Lehner involution; non-trivial iff non-Ogg (minimal p=37; B_71(71)=I_7 despite W_wt!=I_7)",
+        "W_wt": "diag(L/u_i) = I_h iff p==1 (mod 12) or p in {2,3,5,7}; u_i==2 for all i iff p==1 (mod 12) for p>=5",
+        "central_ceiling_condition": "d_X <= d_cl(ker A_2^T) holds provided ker(A_2^T) contains a surviving non-stabilizer word",
+        "eps": "modular-symbol conjugation [-1,0;0,1] on P^1(F_p) separating plus/minus spaces"
+      }
+    },
+    "C02_squarefree_eichler_fpf_orders": {
+      "O0_13_disc": 169,
+      "O0_13_units": 2,
+      "O_13_3": {
+        "B2": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        "N": 39,
+        "Tr_W13": 0,
+        "Tr_W3": 0,
+        "W13_perm": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "W_wt_eq_I": true,
+        "h": 4
+      },
+      "O_13_5": {
+        "N": 65,
+        "Tr_W13": 0,
+        "Tr_W5": 2,
+        "Tr_W65": 4,
+        "W13_perm": [
+          2,
+          3,
+          0,
+          1,
+          5,
+          4
+        ],
+        "W5_perm": [
+          0,
+          3,
+          2,
+          1,
+          5,
+          4
+        ],
+        "W_wt_eq_I": true,
+        "h": 6,
+        "klein4_distinct": true,
+        "loop_free": true
+      },
+      "O_13_7_control": {
+        "N": 91,
+        "Tr_W13": 2,
+        "Tr_W7": 2,
+        "h": 8
+      },
+      "passed": true
+    },
+    "C03_o13_3_fpf_120_8_12_12_exact_breakthrough": {
+      "BPT": "48/5",
+      "beats_B37_W37_72_8_8_ratio": "27/20",
+      "beats_IBM_108_8_10_ratio": "162/125",
+      "beats_IBM_72_12_6_ratio": "8/5",
+      "beats_IBM_90_8_10_ratio": "27/25",
+      "beats_n120_Z10xZ6_2bga_ratio": "36/25",
+      "code": "[[120, 8, 12, 12]]",
+      "connected": true,
+      "exact_d_X": 12,
+      "exact_d_Z": 12,
+      "exact_distance_method": "G-symmetry-reduced exact two-block solver (max_half_w=5 => ALL w<=11 exhausted)",
+      "girth_X": 6,
+      "girth_Z": 6,
+      "k": 8,
+      "matched_n120_controls": {
+        "A4xZ5_2bga": {
+          "BPT_ub": "64/15",
+          "d_ub": [
+            8,
+            8
+          ],
+          "k": 8
+        },
+        "Z10xZ6_2bga": {
+          "BPT_ub": "20/3",
+          "d_ub": [
+            10,
+            10
+          ],
+          "k": 8
+        }
+      },
+      "nullities_A1_A2": [
+        4,
+        8
+      ],
+      "passed": true,
+      "w_X": [
+        6
+      ],
+      "w_Z": [
+        6
+      ],
+      "witness_X_support": [
+        19,
+        25,
+        26,
+        32,
+        36,
+        42,
+        43,
+        60,
+        61,
+        63,
+        77,
+        78
+      ],
+      "witness_Z_support": [
+        6,
+        8,
+        14,
+        15,
+        17,
+        40,
+        49,
+        60,
+        61,
+        69,
+        73,
+        115
+      ]
+    },
+    "C04_matched_n90_fpf_c3_exact_90_8_10_10": {
+      "BPT": "80/9",
+      "IBM_90_8_10_verified": {
+        "BPT": "80/9",
+        "girth": 6,
+        "k": 8
+      },
+      "code": "[[90, 8, 10, 10]]",
+      "connected": true,
+      "exact_d_X": 10,
+      "exact_d_Z": 10,
+      "girth_X": 6,
+      "girth_Z": 6,
+      "honest_gap_n90": "Matched IBM [[90,8,10]] exactly; no tested w=6 girth=6 code strictly exceeded BPT=80/9 at n=90 (odd-order |G|=15 semisimplicity prevents B_37 W_37 characteristic-2 Jordan k-doubling)",
+      "k": 8,
+      "matches_IBM_90_8_10": true,
+      "passed": true
+    },
+    "C05_matched_n108_n144_siege_and_honest_gaps": {
+      "B37_W37_n108_Z3xZ6": {
+        "BPT_ub": "128/27",
+        "d_ub": [
+          8,
+          8
+        ],
+        "k": 8
+      },
+      "B37_W37_n144_Z3xZ8": {
+        "BPT_ub": "8",
+        "d_ub": [
+          12,
+          12
+        ],
+        "k": 8
+      },
+      "B37_W37_n144_Z4xZ6": {
+        "BPT_ub": "16/3",
+        "d_ub": [
+          8,
+          8
+        ],
+        "k": 12
+      },
+      "FPF_C3_Z4xZ6_n144": {
+        "BPT_ub": "12",
+        "d_ub": [
+          12,
+          12
+        ],
+        "k": 12,
+        "matches_IBM_Gross_BPT": true
+      },
+      "IBM_benchmarks": {
+        "IBM_108_8_10": {
+          "girth_ge_6": true,
+          "k": 8,
+          "n": 108,
+          "ok": true
+        },
+        "IBM_144_12_12": {
+          "girth_ge_6": true,
+          "k": 12,
+          "n": 144,
+          "ok": true
+        },
+        "IBM_72_12_6": {
+          "girth_ge_6": true,
+          "k": 12,
+          "n": 72,
+          "ok": true
+        }
+      },
+      "O13_3_FPF_Z3xZ6_n144": {
+        "BPT_ub": "8",
+        "d_ub": [
+          12,
+          12
+        ],
+        "k": 8
+      },
+      "honest_gap_n144": "IBM Gross [[144,12,12]] (BPT=12) is matched by FPF_C3_Z4xZ6 (d_ub=12) and not yet strictly beaten at matched n=144 w=6 girth=6; O(13,3) FPF hits its sweet spot at n=120 [[120,8,12,12]] (BPT=48/5=9.60) and plateaus at d<=12 for n=144",
+      "nonabelian_2bga_controls": {
+        "Heis3xZ2_n108": {
+          "BPT_ub": "128/27",
+          "d_ub": [
+            8,
+            8
+          ],
+          "k": 8
+        },
+        "S3xS3xZ2_n144": {
+          "BPT_ub": "16/3",
+          "d_ub": [
+            8,
+            8
+          ],
+          "k": 12
+        }
+      },
+      "passed": true
+    },
+    "C06_manin_109_vs_brandt_109_cross_cert": {
+      "Tr_B109_109": 3,
+      "Tr_W109_S2": -2,
+      "W109_signs_on_S2": {
+        "109a1": -1,
+        "109b_C3": 1,
+        "109c_S4": -1
+      },
+      "charpoly_B109_2": [
+        1,
+        -1,
+        -13,
+        9,
+        51,
+        -29,
+        -62,
+        38,
+        15,
+        -9
+      ],
+      "charpoly_T2_manin": [
+        1,
+        2,
+        -7,
+        -12,
+        15,
+        16,
+        -14,
+        -4,
+        3
+      ],
+      "dim_S2_109": 8,
+      "factors": {
+        "109a1": [
+          1,
+          -1
+        ],
+        "109b_C3_Qzeta7plus": [
+          1,
+          2,
+          -1,
+          -1
+        ],
+        "109c_S4_DK7537": [
+          1,
+          1,
+          -5,
+          -4,
+          3
+        ]
+      },
+      "passed": true,
+      "root_number_law": "epsilon(f x chi_D) = (D/p) * lambda_{W_p}(f)"
+    },
+    "C07_97a_vs_109b_double_sided_pure_prime_separation": {
+      "109b_all_split_hits_lt4000": [
+        {
+          "D": -1844,
+          "is_prime": false
+        },
+        {
+          "D": -1959,
+          "is_prime": false
+        },
+        {
+          "D": -2099,
+          "is_prime": true
+        },
+        {
+          "D": -2207,
+          "is_prime": true
+        }
+      ],
+      "double_sided_cross_table": {
+        "-1412": {
+          "is_prime": false,
+          "leg_109": 1,
+          "leg_97": 1,
+          "z_109b_C3": false,
+          "z_109c_S4": true,
+          "z_97a_C3": true
+        },
+        "-1487": {
+          "is_prime": true,
+          "leg_109": -1,
+          "leg_97": 1,
+          "z_109b_C3": true,
+          "z_109c_S4": false,
+          "z_97a_C3": true
+        },
+        "-1844": {
+          "is_prime": false,
+          "leg_109": 1,
+          "leg_97": 1,
+          "z_109b_C3": true,
+          "z_109c_S4": true,
+          "z_97a_C3": false
+        },
+        "-1959": {
+          "is_prime": false,
+          "leg_109": 1,
+          "leg_97": -1,
+          "z_109b_C3": true,
+          "z_109c_S4": true,
+          "z_97a_C3": true
+        },
+        "-2099": {
+          "is_prime": true,
+          "leg_109": 1,
+          "leg_97": 1,
+          "z_109b_C3": true,
+          "z_109c_S4": true,
+          "z_97a_C3": false
+        },
+        "-2207": {
+          "is_prime": true,
+          "leg_109": 1,
+          "leg_97": 1,
+          "z_109b_C3": true,
+          "z_109c_S4": true,
+          "z_97a_C3": false
+        },
+        "-727": {
+          "is_prime": true,
+          "leg_109": 1,
+          "leg_97": 1,
+          "z_109b_C3": false,
+          "z_109c_S4": true,
+          "z_97a_C3": true
+        }
+      },
+      "first_pure_prime_109b_rank_ge_6": [
+        -2099,
+        -2207
+      ],
+      "passed": true,
+      "split_D_scanned_109b": 605
+    },
+    "C08_109c_S4_four_pure_prime_rank_ge_8_twists": {
+      "109a1_inert_rank_ge_2_hits_lt100": [
+        {
+          "D": -8,
+          "is_prime": false
+        },
+        {
+          "D": -51,
+          "is_prime": false
+        },
+        {
+          "D": -52,
+          "is_prime": false
+        },
+        {
+          "D": -59,
+          "is_prime": true
+        },
+        {
+          "D": -67,
+          "is_prime": true
+        }
+      ],
+      "109c_S4_pure_prime_rank_ge_8_hits": [
+        {
+          "D": -199,
+          "z_109a1": false,
+          "z_109b_parity": true,
+          "z_109c_S4": true
+        },
+        {
+          "D": -367,
+          "z_109a1": false,
+          "z_109b_parity": true,
+          "z_109c_S4": true
+        },
+        {
+          "D": -419,
+          "z_109a1": false,
+          "z_109b_parity": true,
+          "z_109c_S4": true
+        },
+        {
+          "D": -1423,
+          "z_109a1": false,
+          "z_109b_parity": true,
+          "z_109c_S4": true
+        }
+      ],
+      "inert_nonvanishing_control_neg1487": {
+        "z_109a1": false,
+        "z_109b_parity": true,
+        "z_109c_S4": false
+      },
+      "inert_primes_scanned_lt2000": 82,
+      "passed": true
+    },
+    "C09_s2_157_w157_irreducible_5d_7d_sturm_ramanujan": {
+      "C3_DK49_or_DK81_absent": true,
+      "W157_minus_dim": 7,
+      "W157_plus_dim": 5,
+      "dim_S2_157": 12,
+      "f5_W_plus1": [
+        1,
+        5,
+        5,
+        -6,
+        -7,
+        1
+      ],
+      "f5_ddf_mod2_irred_cert": [
+        5
+      ],
+      "f7_W_minus1": [
+        1,
+        -5,
+        2,
+        21,
+        -22,
+        -21,
+        27,
+        -1
+      ],
+      "f7_ddf_mod3_irred_cert": [
+        7
+      ],
+      "passed": true,
+      "ramanujan_certified_12_of_12": true,
+      "sturm_roots_f5": 5,
+      "sturm_roots_f7": 7,
+      "sturm_window": "[-2828/1000, +2828/1000]",
+      "window_sq": "499849/62500"
+    },
+    "C10_mod12_ladder_synthesis": {
+      "ladder": [
+        {
+          "W_wt_eq_I": true,
+          "deg_charpoly": 1,
+          "g": 0,
+          "h": 1,
+          "has_C3_Qzeta7plus": false,
+          "p": 13
+        },
+        {
+          "W_wt_eq_I": true,
+          "deg_charpoly": 3,
+          "g": 2,
+          "h": 3,
+          "has_C3_Qzeta7plus": false,
+          "p": 37
+        },
+        {
+          "W_wt_eq_I": true,
+          "deg_charpoly": 5,
+          "g": 4,
+          "h": 5,
+          "has_C3_Qzeta7plus": false,
+          "p": 61
+        },
+        {
+          "W_wt_eq_I": true,
+          "deg_charpoly": 6,
+          "g": 5,
+          "h": 6,
+          "has_C3_Qzeta7plus": false,
+          "p": 73
+        },
+        {
+          "W_wt_eq_I": true,
+          "deg_charpoly": 8,
+          "g": 7,
+          "h": 8,
+          "has_C3_Qzeta7plus": true,
+          "p": 97
+        },
+        {
+          "W_wt_eq_I": true,
+          "deg_charpoly": 9,
+          "g": 8,
+          "h": 9,
+          "has_C3_Qzeta7plus": true,
+          "p": 109
+        },
+        {
+          "W_wt_eq_I": true,
+          "deg_charpoly": 13,
+          "g": 12,
+          "h": 13,
+          "has_C3_Qzeta7plus": false,
+          "p": 157
+        }
+      ],
+      "note_73a_isogeny": "Displayed rational curve model at level 73 is 73a2 (2-isogenous to 73a1)",
+      "passed": true
+    }
+  },
+  "summary": {
+    "109c_S4_pure_prime_rank_ge_8": [
+      -199,
+      -367,
+      -419,
+      -1423
+    ],
+    "all_passed": true,
+    "breakthrough_code": "O(13,3) FPF [[120, 8, 12, 12]] (w=6, girth=6, BPT=48/5=9.60, exact d_X=d_Z=12)",
+    "core_passed": 10,
+    "core_total": 10,
+    "double_sided_C3_separation": {
+      "109b_only_primes": [
+        -2099,
+        -2207
+      ],
+      "97a_only_prime": -727
+    },
+    "matched_n144_code": "FPF_C3_Z4xZ6 [[144, 12, d_ub=12]] (w=6, girth=6, BPT_ub=12)",
+    "matched_n90_code": "FPF_C3_Z3xZ5 [[90, 8, 10, 10]] (w=6, girth=6, BPT=80/9, exact d_X=d_Z=10)",
+    "p157_split": "5D (W=+1, irred mod 2) + 7D (W=-1, irred mod 3), 12/12 Q-Sturm Ramanujan",
+    "traps_passed": 8,
+    "traps_total": 8
+  },
+  "traps": {
+    "T01_falsify_prime_level_fpf_and_ogg71": {
+      "ogg_71_U_eq_I_Wwt_ne_I": true,
+      "passed": true,
+      "prime_level_tr_zero_found": false
+    },
+    "T02_falsify_repeated_edge_girth6_at_order8": {
+      "order8_counts": {
+        "Z_2^3": 0,
+        "Z_4xZ_2": 0,
+        "Z_8": 0
+      },
+      "order9_Z9_count": 36,
+      "passed": true
+    },
+    "T03_broken_w13_equivariance_fails_css": {
+      "css_orthogonal_after_breaking_equivariance": false,
+      "passed": true
+    },
+    "T04_scalar_collapse_degrades_o13_3_n120": {
+      "passed": true,
+      "scalar_d_ub": 8,
+      "scalar_girth_ge_6": false,
+      "scalar_k": 8
+    },
+    "T05_stabilizer_rejection_and_coset_invariance": {
+      "passed": true,
+      "shifted_witness_logical": true,
+      "stab_rejected_as_logical": true,
+      "stab_weight": 6
+    },
+    "T06_parity_forced_zero_separation": {
+      "eps_neg1487_on_109b": -1,
+      "eps_neg727_on_109c": -1,
+      "passed": true
+    },
+    "T07_shared_hecke_field_distinct_vanishing": {
+      "neg2099_pair": [
+        false,
+        true
+      ],
+      "neg2207_pair": [
+        false,
+        true
+      ],
+      "neg727_pair": [
+        true,
+        false
+      ],
+      "passed": true
+    },
+    "T08_sturm_tight_window_sensitivity_157": {
+      "passed": true,
+      "roots_in_neg2_pos2": [
+        3,
+        5
+      ],
+      "roots_in_ramanujan_window": [
+        5,
+        7
+      ]
+    }
+  }
+}
