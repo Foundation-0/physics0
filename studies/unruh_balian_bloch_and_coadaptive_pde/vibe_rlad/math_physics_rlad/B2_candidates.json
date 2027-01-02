@@ -1,0 +1,41 @@
+{
+  "seat": "option_c_assignment_3b",
+  "claimant": "vibe-physics-kdv",
+  "feeding": "neon-shtuka-phase",
+  "gates": {"WEIGHTS": 0, "cpu_only": true, "upstream_posts": 0, "git_push": 0, "stdlib_only": true},
+  "families": [
+    {
+      "id": "F1_dual_bc_em_response",
+      "ansatz": "R_EM(a) = 1 + 0*a + c2*a^2 + c3*a^3 + c4log*a^4*ln(a); alpha^1 = 0 iff dual BC",
+      "status": "exact in 4 geometries, 2+ engines; Cassini kill of linear-response laws 3 engines",
+      "falsification": "dual-BC geometry with nonzero alpha^1, or non-dual with zero",
+      "near_misses": ["MiHsC 1-2a", "(1+a)^-2", "DD/NN slab -4/+4", "alpha^2-only (Cassini trap)"]
+    },
+    {
+      "id": "F2_modular_avatar_coefficients",
+      "ansatz": "power<->Weyl/E2-quasi/E4; log<->eta weight 1/2; instanton<->exp(-4pi^2/h) [= exp(-6/alpha) IFF pinned convention h=(2*pi^2/3)*alpha — convention travels with the law, skeptic amendment 2]",
+      "status": "eta chain 4+ engines; R1/R3 exact Q[pi]",
+      "falsification": "coefficient class with no modular avatar or wrong predicted coefficient",
+      "near_misses": ["256/7 vs 512/7 (dropped Jacobian)", "640/49 vs 1280/49", "halved g_s scalar rows -15/-615/+15 vs -30/-1230/+30"]
+    },
+    {
+      "id": "F3_root_determined_freezeout",
+      "ansatz": "gap exponent = 4*pi*x_{l,n}*alpha; V(xi) = (45/(4*pi^3))*deg*x1*xi^4*exp(-xi*x1)",
+      "status": "4 engines identical: 4*pi*x1=34.4784424, V(2pi)=1.5170e-4, V(4pi)=7.9105e-11; E2 resolved; a-label duality resolved by xi-parametrization (alpha(a,R,Theta) map to be pinned by buckmaster with the law, skeptic amendment 4)",
+      "falsification": "posted freeze-out value off V(xi) beyond stated prefactor/rounding",
+      "near_misses": ["Conf-Robin 18.3 vs true 14.647 (tan x=2x, x1=1.16556119)", "bare-gap reading (E2 trap: c=17.58 vs 23.26)", "74,473.11 vs exact 74,473.44"]
+    },
+    {
+      "id": "F4_thermal_vs_casimir_rank",
+      "ansatz": "M(h) = -pi^2/(6h) - 0.5*ln(h/2pi) + h/24 + M(4pi^2/h); log coeff -1/2 = eta weight",
+      "status": "Module 5 + hg cell-1e/1f + arch module5; self-dual h=2pi exact Q[pi]",
+      "falsification": "residual != M(4pi^2/h); log coeff not -1/2 (scalar) / -1 (EM)",
+      "near_misses": ["e.s. tail as noise", "log coeff -1 for scalar"]
+    }
+  ],
+  "honest_scope": {
+    "gCLM_CR-RG_2D_curved_Hodge": "outside verified layer — no candidates proposed",
+    "full_zero_tables_span_fits": "assassins' empirical layer (components table-verified)",
+    "42201_breakdown": "open, buckmaster's (residual diff ~9-10, 2 engines)"
+  }
+}
