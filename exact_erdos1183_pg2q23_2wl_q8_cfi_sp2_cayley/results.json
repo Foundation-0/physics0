@@ -1,0 +1,422 @@
+{
+  "adversarial_traps": {
+    "T01_antiper113_breaks_at_1130_periodic_boundary": {
+      "first_6ap": [
+        0,
+        226,
+        0,
+        6
+      ],
+      "passed": true
+    },
+    "T02_pell_resonance_quad_beatty_sqrt2": {
+      "monochromatic_length": 43,
+      "passed": true,
+      "pell_identity": "2 * 13^4 - 239^2 == 1",
+      "resonant_step": 13
+    },
+    "T03_gn_11_no_12_exists_and_antichain_gap": {
+      "V_0123": 8,
+      "V_0124": 5,
+      "n11_colorings_with_Pw_le_12": 0,
+      "passed": true
+    },
+    "T04_pg2_23_drop1_and_collinear_trap": {
+      "collinear_rejected": true,
+      "drop1_rejected": true,
+      "passed": true
+    },
+    "T05_pg2_19_tight_bareiss_lower_trap": {
+      "negative_pivot_index": 53,
+      "passed": true,
+      "rejected_bound": "43/4"
+    },
+    "T06_q8_cfi_albert_isotopy_impossibility": {
+      "hits_to_twist_minus1": 0,
+      "passed": true,
+      "tested_Z_constrained_isotopies": 131072
+    },
+    "T07_plain_q8_cover_cracked_by_0pin_2wl_round1": {
+      "passed": true,
+      "plain_q8_triangles": [
+        0,
+        8
+      ]
+    },
+    "T08_su4_dim9_and_dim7_subalgebras_fail_cubic_free": {
+      "both_fail_det_cayley_1": true,
+      "passed": true,
+      "s_u2_u2_tr_X3_imag": "-6",
+      "s_u3_u1_tr_X3_imag": "24"
+    },
+    "T09_sp2_plus_complement_breaks_det1_and_symplectic": {
+      "J_symplectic": false,
+      "det_equals_1": false,
+      "passed": true,
+      "tr_X3_imag": "-6"
+    },
+    "T10_sp4r_noncompact_boost_hits_cayley_pole": {
+      "boost_c2": "-1",
+      "boost_c4": "0",
+      "denom_1_plus_c2_plus_c4": "0",
+      "passed": true,
+      "pole_detected": true
+    },
+    "T11_zero_inversion_formula_fails_when_tr_x3_nonzero": {
+      "passed": true,
+      "satisfies_I_minus_X_U_eq_I_plus_X": false
+    }
+  },
+  "arithmetic_mode": "pure_stdlib_exact_int_Fraction_zero_float",
+  "checks": {
+    "C01_antip113_extremal_6ap_free_1024": {
+      "antichain_improvement_factor": 8,
+      "antichain_lb_antip113": 16,
+      "antichain_lb_legendre_1033": 128,
+      "antiper113_bits": "00001011111011000010100001101111101000010001100000100100010111000101101011001100101001011100010111011011111001110",
+      "base_period_half": 113,
+      "full_period": 226,
+      "legendre_1033_max_mono_ap": 8,
+      "max_mono_ap_0_to_1024": 5,
+      "max_mono_ap_0_to_1129": 5,
+      "passed": true,
+      "witness_5ap_0_to_1024": [
+        0,
+        21,
+        0,
+        5
+      ]
+    },
+    "C02_non_automatic_sequences_1024": {
+      "non_automatic_sequences": {
+        "cobham_s2_xor_s3": {
+          "antichain_lb_log2": 18,
+          "max_mono_ap": 19,
+          "ones_count": 513,
+          "witness_ap": [
+            0,
+            30,
+            0,
+            19
+          ]
+        },
+        "cubic_beatty_sqrt2": {
+          "antichain_lb_log2": 16,
+          "max_mono_ap": 17,
+          "ones_count": 499,
+          "witness_ap": [
+            16,
+            34,
+            0,
+            17
+          ]
+        },
+        "liouville_parity": {
+          "antichain_lb_log2": 14,
+          "max_mono_ap": 15,
+          "ones_count": 523,
+          "witness_ap": [
+            113,
+            49,
+            1,
+            15
+          ]
+        },
+        "prime_indicator": {
+          "antichain_lb_log2": 510,
+          "max_mono_ap": 511,
+          "ones_count": 172,
+          "witness_ap": [
+            4,
+            2,
+            0,
+            511
+          ]
+        },
+        "quad_beatty_sqrt2": {
+          "antichain_lb_log2": 42,
+          "max_mono_ap": 43,
+          "ones_count": 526,
+          "witness_ap": [
+            443,
+            13,
+            1,
+            43
+          ]
+        },
+        "quad_beatty_sqrt3": {
+          "antichain_lb_log2": 24,
+          "max_mono_ap": 25,
+          "ones_count": 482,
+          "witness_ap": [
+            0,
+            31,
+            0,
+            25
+          ]
+        },
+        "toeplitz_odd_primes": {
+          "antichain_lb_log2": 170,
+          "max_mono_ap": 171,
+          "ones_count": 345,
+          "witness_ap": [
+            0,
+            6,
+            0,
+            171
+          ]
+        }
+      },
+      "passed": true,
+      "window_len": 1025
+    },
+    "C03_exact_small_n_gn_phase_transition": {
+      "exact_g_1_to_11": {
+        "1": 2,
+        "10": 11,
+        "11": 13,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6,
+        "6": 7,
+        "7": 8,
+        "8": 9,
+        "9": 10
+      },
+      "exact_witnesses_1_to_11": {
+        "1": "01",
+        "10": "01100110100",
+        "11": "011011100100",
+        "2": "010",
+        "3": "0110",
+        "4": "01100",
+        "5": "011010",
+        "6": "0110100",
+        "7": "01011010",
+        "8": "010110100",
+        "9": "0110011010"
+      },
+      "first_strict_excess_n": 11,
+      "first_strict_excess_ratio": "13/12",
+      "passed": true,
+      "verified_exact_Pw_witnesses_12_to_16": {
+        "12": {
+          "P_w": 14,
+          "V_S0": 7,
+          "V_S1": 7,
+          "ratio": "14/13",
+          "w": "0011001011100"
+        },
+        "13": {
+          "P_w": 15,
+          "V_S0": 7,
+          "V_S1": 8,
+          "ratio": "15/14",
+          "w": "01001011100101"
+        },
+        "14": {
+          "P_w": 16,
+          "V_S0": 8,
+          "V_S1": 8,
+          "ratio": "16/15",
+          "w": "010011101001100"
+        },
+        "15": {
+          "P_w": 17,
+          "V_S0": 8,
+          "V_S1": 9,
+          "ratio": "17/16",
+          "w": "0101100111010010"
+        },
+        "16": {
+          "P_w": 18,
+          "V_S0": 9,
+          "V_S1": 9,
+          "ratio": "18/17",
+          "w": "01001011100101100"
+        }
+      }
+    },
+    "C04_pg2q_minimal_non_ramanujan_q23_to_43": {
+      "minimal_violating_prime_found": 23,
+      "passed": true,
+      "violations": {
+        "q_23_half_conic": {
+          "exact_rayleigh_lb": "20625919/1617856",
+          "exceeds_R_FL_exact": true,
+          "k": 13,
+          "m_secants": 78,
+          "max_ext_deg": 6,
+          "mu": "143/45",
+          "q": 23
+        },
+        "q_29_half_conic": {
+          "exact_rayleigh_lb": "133384511/8446697",
+          "exceeds_R_FL_exact": true,
+          "k": 16,
+          "m_secants": 120,
+          "max_ext_deg": 8,
+          "mu": "224/57",
+          "q": 29
+        },
+        "q_31_half_conic": {
+          "exact_rayleigh_lb": "17133377/1019385",
+          "exceeds_R_FL_exact": true,
+          "k": 17,
+          "m_secants": 136,
+          "max_ext_deg": 8,
+          "mu": "255/61",
+          "q": 31
+        },
+        "q_37_half_conic": {
+          "exact_rayleigh_lb": "1578454373/79631328",
+          "exceeds_R_FL_exact": true,
+          "k": 20,
+          "m_secants": 190,
+          "max_ext_deg": 10,
+          "mu": "360/73",
+          "q": 37
+        },
+        "q_41_half_conic": {
+          "exact_rayleigh_lb": "2015184741/92325920",
+          "exceeds_R_FL_exact": true,
+          "k": 22,
+          "m_secants": 231,
+          "max_ext_deg": 11,
+          "mu": "440/81",
+          "q": 41
+        },
+        "q_43_k16_witness": {
+          "exact_rayleigh_lb": "1911076/86471",
+          "exceeds_R_FL_exact": true,
+          "k": 16,
+          "m_secants": 120,
+          "max_ext_deg": 7,
+          "mu": "5040/1877",
+          "q": 43
+        }
+      }
+    },
+    "C05_pg2_19_sharp_ramanujan_bareiss": {
+      "bareiss_strict_upper_bound": "431/40",
+      "final_minor_bits": 717,
+      "k": 11,
+      "m_secants": 55,
+      "max_ext_deg": 5,
+      "mu": "99/37",
+      "passed": true,
+      "positive_pivots": 54,
+      "q": 19,
+      "strictly_below_R_FL": true
+    },
+    "C06_q8_cfi_k4_2wl_blind_cospectral_gf2357": {
+      "N": 256,
+      "degree": 24,
+      "full_5x5x5_bose_mesner_tensor_identical": true,
+      "gf_2_3_5_7_ranks_identical": [
+        64,
+        87,
+        88,
+        88
+      ],
+      "passed": true,
+      "traces_A1_to_A8_identical": [
+        0,
+        6144,
+        12288,
+        688128,
+        7864320,
+        213909504,
+        4580179968,
+        111534931968
+      ],
+      "zero_pin_2wl_classes": 5
+    },
+    "C07_q8_cfi_k4_noniso_3wl_and_aut_orbits": {
+      "full_256_vertex_1pin_2wl_multiset_G0": {
+        "(26, 65)": 64,
+        "(26, 76)": 192
+      },
+      "full_256_vertex_1pin_2wl_multiset_G1": {
+        "(26, 73)": 64,
+        "(26, 76)": 192
+      },
+      "non_isomorphic_and_3wl_separated": true,
+      "orbit_sizes_both_graphs": [
+        64,
+        192
+      ],
+      "passed": true,
+      "verified_automorphism_generators_per_graph": 7
+    },
+    "C08_sp2_maximal_cubic_free_and_so5": {
+      "dim_sp2": 10,
+      "maximality_in_su4_1round_ranks": [
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "passed": true,
+      "so5_isomorphism_rank": 10,
+      "so5_lie_brackets_verified": 45,
+      "symmetric_cubic_traces_all_zero": 220
+    },
+    "C09_sp2_zero_inversion_pole_free_cayley_layer": {
+      "benchmarks": [
+        {
+          "c2": "2259139/352800",
+          "c4": "458804620649/55319040000",
+          "case": 0,
+          "denom_1_plus_c2_plus_c4": "868356655849/55319040000",
+          "unitary_symplectic_det1_10step_exact": true
+        },
+        {
+          "c2": "649",
+          "c4": "64513",
+          "case": 1,
+          "denom_1_plus_c2_plus_c4": "65163",
+          "unitary_symplectic_det1_10step_exact": true
+        }
+      ],
+      "passed": true,
+      "sp2_layer_spec": {
+        "block_matrix_X": "[[A, B], [-B^dag, -A^T]] with A^dag = -A (4 real) and B^T = B (6 real)",
+        "closed_form_cayley": "U(X) = ((1 + c_2 - c_4)*I + 2*(1 + c_2)*X + 2*X^2 + 2*X^3) / (1 + c_2 + c_4)",
+        "group": "Sp(2) ~= Spin(5) subset SU(4)",
+        "invariants": "c_2 = -Tr(X^2)/2 = ||X||_F^2 / 2 >= 0, c_4 = det(X) >= 0, denom >= 1 unconditionally",
+        "matrix_inversions_needed": 0,
+        "num_real_params": 10
+      }
+    },
+    "C10_sp4r_lorentzian_twin_so23_and_classification": {
+      "passed": true,
+      "sp4r_closed_form_cayley_denom": "301475849/285768000",
+      "sp4r_maximality_2round_ranks": [
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "sp4r_so23_brackets": 45,
+      "sp4r_so23_rank": 10,
+      "sp4r_zero_cubic_traces": 220,
+      "su4_maximal_subalgebra_cubic_classification": {
+        "s_u2_u2_dim7_cubic_free": false,
+        "s_u3_u1_dim9_cubic_free": false,
+        "so4_dim6_cubic_free": true,
+        "so4_zero_cubic_traces": 56,
+        "sp2_dim10_cubic_free": true
+      }
+    }
+  },
+  "checks_passed": 10,
+  "checks_total": 10,
+  "payload_sha256_12": "c1933ea30527",
+  "traps_passed": 11,
+  "traps_total": 11,
+  "verdict": "CERTIFIED_EXACT_RECORD"
+}
